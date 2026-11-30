@@ -6,6 +6,7 @@ import MetaQuestPage from '../components/service/MetaQuestPage.astro';
 import GalaxyXrPage from '../components/service/GalaxyXrPage.astro';
 import ExtendedRealityPage from '../components/service/ExtendedRealityPage.astro';
 import DigitalTwinPage from '../components/service/DigitalTwinPage.astro';
+import Unity3dPage from '../components/service/Unity3dPage.astro';
 import BlogArticle from '../components/blog/BlogArticle.astro';
 import { marketingPages } from '../data/pages';
 import { isVisionProPage } from '../data/visionProPage';
@@ -13,6 +14,7 @@ import { isMetaQuestPage } from '../data/metaQuestPage';
 import { isSamsungGalaxyXrPage } from '../data/samsungGalaxyXrPage';
 import { isExtendedRealityPage } from '../data/extendedRealityPage';
 import { isDigitalTwinPage } from '../data/digitalTwinPage';
+import { isUnity3dPage } from '../data/unity3dPage';
 import { loadPosts } from '../lib/blog';
 import { absoluteUrl } from '../lib/urls';
 import { blogPostingSchema, breadcrumbSchema, serviceSchema } from '../lib/schema';
@@ -103,6 +105,8 @@ const crumbs = post
 				<ExtendedRealityPage page={page!} />
 			) : isDigitalTwinPage(page!.slug) ? (
 				<DigitalTwinPage page={page!} />
+			) : isUnity3dPage(page!.slug) ? (
+				<Unity3dPage page={page!} />
 			) : (
 				<ServicePage page={page!} />
 			)}

@@ -32,6 +32,7 @@ const serviceGroupDefs: GroupDef[] = [
 		slugs: [
 			'services/extended-reality-development',
 			'services/digital-twin-development',
+			'services/unity-3d-development',
 			'services/webar-development',
 			'services/virtual-reality-training',
 			'services/vr-simulators',

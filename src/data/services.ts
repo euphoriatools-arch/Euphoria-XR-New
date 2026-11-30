@@ -1616,4 +1616,97 @@ export const servicePages: MarketingPage[] = [
 			],
 		},
 	},
+	{
+		slug: 'services/unity-3d-development',
+		kind: 'service',
+		h1: 'Unity 3D Development Company Services',
+		title: 'Unity 3D Development Company Services | EuphoriaXR',
+		description:
+			'Build custom Unity 3D applications, immersive XR experiences, simulations and digital twins with Euphoria XR. Discuss your real-time 3D development project.',
+		summary:
+			'Custom Unity applications, XR, simulations, games and digital twins shaped around your users and devices.',
+		navLabel: 'Unity 3D development',
+		eyebrow: 'Technology / Real-Time 3D',
+		serviceType: 'Unity 3D development',
+		image: 'lab',
+		intro: [
+			'EuphoriaXR is a Unity 3D development company that designs and builds real-time 3D products for business and interactive entertainment.',
+			'Our Unity 3D development services cover Unity app development, Unity XR development, Unity simulation development, Unity digital twin development, Unity game development and teams that hire Unity developers for delivery.',
+		],
+		benefits: [
+			{ title: 'Business-first scoping', body: 'Define the workflow and success criteria before production expands.' },
+			{ title: 'Platform-aware delivery', body: 'Design for the devices, stores and interactions your users will actually use.' },
+			{ title: 'End-to-end craft', body: 'Plan design, engineering, content, testing and release as one path.' },
+			{ title: 'Performance discipline', body: 'Budget frames, memory and content size for real hardware early.' },
+			{ title: 'Clear ownership', body: 'You keep the project, documentation and a path to maintain it.' },
+			{ title: 'Connected capabilities', body: 'Link XR, digital twin and AI work when the product needs more than one surface.' },
+		],
+		process: [
+			{ title: 'Discover', body: 'Confirm goals, users, devices, constraints and success measures.' },
+			{ title: 'Architect', body: 'Define scenes, systems, integrations and the content pipeline.' },
+			{ title: 'Prototype', body: 'Prove interaction, performance and content approach early.' },
+			{ title: 'Build', body: 'Implement logic, UI, assets and services for the agreed scope.' },
+			{ title: 'Test & release', body: 'Validate on target devices, then ship with support for updates.' },
+		],
+		useCases: [
+			{ title: 'Enterprise training', body: 'Repeatable Unity simulation scenarios for procedures and equipment.' },
+			{ title: 'Product visualization', body: 'Interactive demos and configurators that explain complex products.' },
+			{ title: 'Immersive XR apps', body: 'Headset and mobile experiences built with Unity XR development practices.' },
+		],
+		deliverables: [
+			{ title: 'Discovery brief', body: 'Use case, platforms, architecture notes and estimate inputs.' },
+			{ title: 'Playable prototype', body: 'An early build that proves interaction and performance.' },
+			{ title: 'Production application', body: 'Unity project, builds, content pipeline and integrations.' },
+			{ title: 'Release package', body: 'Store or enterprise distribution notes plus a maintenance plan.' },
+		],
+		faqs: [
+			{
+				question: 'What does a Unity 3D development company build?',
+				answer:
+					'Interactive real-time 3D products: custom applications, XR experiences, simulations, games, configurators and digital twin interfaces—shaped around users, devices and business outcomes.',
+			},
+			{
+				question: 'What programming language does Unity use?',
+				answer:
+					'Unity development primarily uses C# for gameplay, product logic, UI and integrations, with platform SDKs added when a target device requires them.',
+			},
+			{
+				question: 'Can you hire Unity developers through Euphoria XR for an existing project?',
+				answer:
+					'Yes. Teams hire Unity developers through our studio for scoped engineering, upgrades, ports and full project delivery, with discovery used to confirm fit and ownership.',
+			},
+			{
+				question: 'Do you support Unity XR development for headsets?',
+				answer:
+					'Yes. We build for supported VR, AR and mixed reality devices with interaction design, content optimization and on-device testing.',
+			},
+			{
+				question: 'Can Unity be used for digital twin or simulation projects?',
+				answer:
+					'Yes. Unity simulation development and Unity digital twin development are common when teams need interactive 3D views connected to workflows or operational data.',
+			},
+			{
+				question: 'How long does a Unity project take?',
+				answer:
+					'Timelines depend on scope, content volume, platforms and integrations. A prototype can land in weeks; production releases are planned after discovery and architecture.',
+			},
+		],
+		related: [
+			'services/extended-reality-development',
+			'services/digital-twin-development',
+			'services/meta-quest-development',
+		],
+		keywords: {
+			primary: 'unity 3d development company',
+			secondary: [
+				'unity 3d development services',
+				'unity app development',
+				'unity xr development',
+				'unity digital twin development',
+				'unity simulation development',
+				'unity game development',
+				'hire unity developers',
+			],
+		},
+	},
 ];

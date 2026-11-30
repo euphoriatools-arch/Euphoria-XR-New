@@ -26,6 +26,7 @@ export const studioGroups: StudioGroup[] = [
 		links: [
 			{ href: '/services/extended-reality-development/', label: 'Extended reality development company' },
 			{ href: '/services/digital-twin-development/', label: 'Digital twin development company' },
+			{ href: '/services/unity-3d-development/', label: 'Unity 3D development company' },
 			{ href: '/services/augmented-reality-development-company/', label: 'Augmented reality development company' },
 			{ href: '/services/virtual-reality-development-company/', label: 'Virtual reality development company' },
 			{ href: '/services/mixed-reality-development-company/', label: 'Mixed reality development company' },

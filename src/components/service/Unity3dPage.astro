@@ -1,0 +1,718 @@
+---
+import { Image } from 'astro:assets';
+import Breadcrumbs from '../ui/Breadcrumbs.astro';
+import ContactForm from '../forms/ContactForm.astro';
+import { photoFor } from '../../data/images';
+import { clientLogos, clientNames, trustedLogos } from '../../data/clients';
+import { unity3dPage } from '../../data/unity3dPage';
+import type { MarketingPage } from '../../data/types';
+import '../../styles/service.css';
+
+interface Props {
+	page: MarketingPage;
+}
+
+const { page } = Astro.props;
+const u3 = unity3dPage;
+const crumbs = [
+	{ name: 'Home', href: '/' },
+	{ name: page.navLabel, href: `/${page.slug}/` },
+];
+const heroPhoto = photoFor(page.image);
+const talkBenefits = page.benefits.slice(0, 6);
+---
+
+<div class="svc">
+	<div class="svc-progress" data-svc-progress aria-hidden="true"></div>
+
+	<div class="svc-crumbs">
+		<Breadcrumbs items={crumbs} />
+	</div>
+
+	{/* 01 — Hero */}
+	<section class="svc-hero" aria-labelledby="svc-title">
+		<div class="svc-hero-frame dt-hero-frame">
+			<Image
+				src={heroPhoto}
+				alt={`${page.serviceType}. ${page.keywords.primary}.`}
+				widths={[800, 1280, 1800]}
+				sizes="100vw"
+				loading="eager"
+				fetchpriority="high"
+			/>
+			<div class="svc-hero-copy">
+				<p class="svc-hero-eyebrow">{u3.heroEyebrow}</p>
+				<h1 id="svc-title">
+					{u3.heroLines[0]}
+					<span>{u3.heroLines[1]}</span>
+				</h1>
+				<div class="svc-hero-foot">
+					<p>{u3.summary}</p>
+					<p class="svc-hero-cta-row">
+						{
+							u3.heroCtas.map((cta, index) => (
+								<a class:list={['svc-pill', index === 0 ? 'svc-pill-light' : 'svc-pill-ghost']} href={cta.href}>
+									{cta.label}
+								</a>
+							))
+						}
+					</p>
+					<p class="svc-mark" aria-hidden="true">Euphoria<span>XR</span></p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	{/* 02 — Introduction */}
+	<section class="svc-band svc-band-light" aria-labelledby="u3-intro-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{u3.intro.eyebrow}
+			</p>
+			<div class="u3-intro-head">
+				<h2 id="u3-intro-title" class="svc-section-title" data-reveal>{u3.intro.title}</h2>
+				<div class="u3-intro-copy" data-reveal>
+					<p>{u3.intro.body}</p>
+					<p>{u3.intro.bodyExact}</p>
+				</div>
+			</div>
+			<ul class="u3-pillar-grid">
+				{
+					u3.intro.pillars.map((item) => (
+						<li data-reveal>
+							<strong>{item.label}</strong>
+							<span>{item.body}</span>
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+
+	<section class="svc-counters" aria-label="Studio metrics">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{u3.credibility.eyebrow}
+			</p>
+			<ul class="svc-counter-grid">
+				{
+					u3.credibility.counters.map((item) => (
+						<li class="svc-counter" data-reveal>
+							<strong>{item.value}</strong>
+							<span>{item.label}</span>
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+
+	<section class="svc-trusted" aria-labelledby="u3-trusted-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label" id="u3-trusted-title">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				Trusted by
+			</p>
+			<ul class="svc-trusted-grid">
+				{
+					trustedLogos.map((logo) => (
+						<li data-reveal>
+							<img src={logo.src} alt={logo.name} width={logo.width} height={logo.height} loading="lazy" decoding="async" />
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+
+	{/* 03 — Services */}
+	<section class="svc-band svc-band-light" aria-labelledby="u3-services-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{u3.services.eyebrow}
+			</p>
+			<h2 id="u3-services-title" class="svc-section-title" data-reveal>{u3.services.title}</h2>
+			<p class="svc-lead" data-reveal>{u3.services.lead}</p>
+			<ul class="u3-service-grid">
+				{
+					u3.services.items.map((item) => (
+						<li data-reveal>
+							<article class="u3-service-card">
+								<img class="u3-service-icon" src={item.icon} alt={item.iconAlt} width="48" height="48" loading="lazy" decoding="async" />
+								<h3>{item.title}</h3>
+								<p>{item.body}</p>
+							</article>
+						</li>
+					))
+				}
+			</ul>
+			<p class="svc-cta-row">
+				<a class="svc-pill svc-pill-light" href="/contact/">Discuss your Unity project</a>
+			</p>
+		</div>
+	</section>
+
+	{/* 03 — Selected Work */}
+	<section class="svc-cases hx-featured" aria-labelledby="u3-work-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label" data-reveal>
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{u3.work.eyebrow}
+			</p>
+			<div class="hx-head">
+				<h2 id="u3-work-title">{u3.work.title}</h2>
+				{
+					u3.work.items.length >= 3 && (
+						<button class="hx-featured-next" type="button" data-svc-cases-next aria-label="Next project">
+							<span aria-hidden="true">›</span>
+						</button>
+					)
+				}
+			</div>
+			<p class="svc-lead svc-cases-lead" data-reveal>{u3.work.lead}</p>
+			<div class="swiper" data-svc-cases-swiper>
+				<div class="swiper-wrapper">
+					{
+						u3.work.items.map((item) => {
+							const photo = photoFor(item.image);
+							return (
+								<a class="hx-card swiper-slide" href={item.href} data-text={item.title.toLowerCase()}>
+									<Image
+										src={photo}
+										alt={item.title}
+										widths={[400, 800, 1200]}
+										sizes="(min-width: 1024px) 28vw, 80vw"
+										loading="lazy"
+									/>
+									<span class="hx-card-shade" aria-hidden="true"></span>
+									<span class="hx-card-hover" aria-hidden="true"></span>
+									<span class="hx-card-copy">
+										<h3>{item.title}</h3>
+										<span class="hx-card-meta">
+											<span>{item.meta} — {item.body}</span>
+											<span aria-hidden="true">→</span>
+										</span>
+									</span>
+								</a>
+							);
+						})
+					}
+				</div>
+			</div>
+			<p class="svc-cases-cta">
+				<a class="svc-pill svc-pill-light" href="/portfolio/">Explore our work</a>
+			</p>
+		</div>
+	</section>
+
+	{/* 04 — Real World Applications */}
+	<section class="svc-band svc-band-light" aria-labelledby="u3-app-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{u3.applications.eyebrow}
+			</p>
+			<h2 id="u3-app-title" class="svc-section-title" data-reveal>{u3.applications.title}</h2>
+			<p class="svc-lead" data-reveal>{u3.applications.lead}</p>
+			<div class="u3-app-rows">
+				{
+					u3.applications.items.map((item, index) => {
+						const photo = photoFor(item.image);
+						const media = (
+							<figure class="u3-app-media" data-reveal>
+								<Image
+									src={photo}
+									alt={item.imageAlt}
+									width={1920}
+									height={1080}
+									widths={[960, 1280, 1920]}
+									sizes="(min-width: 900px) 46vw, 100vw"
+									loading="lazy"
+								/>
+							</figure>
+						);
+						const copy = (
+							<div class="u3-app-copy" data-reveal>
+								<span class="u3-app-index">{String(index + 1).padStart(2, '0')}</span>
+								<h3>{item.title}</h3>
+								<p>{item.body}</p>
+								<ul>
+									{item.points.map((point) => (
+										<li>{point}</li>
+									))}
+								</ul>
+							</div>
+						);
+						return (
+							<article class:list={['u3-app-row', index % 2 === 1 && 'is-reverse']}>
+								{index % 2 === 1 ? (
+									<>
+										{media}
+										{copy}
+									</>
+								) : (
+									<>
+										{copy}
+										{media}
+									</>
+								)}
+							</article>
+						);
+					})
+				}
+			</div>
+		</div>
+	</section>
+
+	{/* Platform & Engine */}
+	<section class="svc-band svc-band-dark u3-engine-band" aria-labelledby="u3-stack-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{u3.stack.eyebrow}
+			</p>
+			<h2 id="u3-stack-title" class="svc-section-title" data-reveal>{u3.stack.title}</h2>
+			<p class="svc-lead" data-reveal>{u3.stack.lead}</p>
+			<ul class="u3-engine-features">
+				{
+					u3.stack.features.map((item) => (
+						<li data-reveal>
+							<img class="u3-engine-icon" src={item.icon} alt="" width="40" height="40" loading="lazy" decoding="async" />
+							<strong>{item.title}</strong>
+							<span>{item.body}</span>
+						</li>
+					))
+				}
+			</ul>
+			<h3 class="u3-platforms-title" data-reveal>{u3.stack.platformsTitle}</h3>
+			<dl class="u3-platforms-list">
+				{
+					u3.stack.platforms.map((item) => (
+						<div class="u3-platform-row" data-reveal>
+							<dt>{item.name}</dt>
+							<dd>{item.body}</dd>
+						</div>
+					))
+				}
+			</dl>
+			<p class="u3-platforms-note" data-reveal>{u3.stack.note}</p>
+		</div>
+	</section>
+
+	{/* Mid CTA */}
+	<section class="svc-band svc-band-light xr-mid-cta" aria-labelledby="u3-mid-cta-title">
+		<div class="svc-wrap xr-mid-cta-inner" data-reveal>
+			<div>
+				<h2 id="u3-mid-cta-title">{u3.midCta.title}</h2>
+				<p>{u3.midCta.body}</p>
+			</div>
+			<p class="svc-cta-row xr-mid-cta-actions">
+				<a class="svc-pill svc-pill-light xr-mid-cta-btn" href={u3.midCta.cta.href}>{u3.midCta.cta.label}</a>
+			</p>
+		</div>
+	</section>
+
+	{/* 05 — Industries */}
+	<section class="svc-band svc-band-light" aria-labelledby="u3-ind-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{u3.industries.eyebrow}
+			</p>
+			<h2 id="u3-ind-title" class="svc-section-title" data-reveal>{u3.industries.title}</h2>
+			<p class="svc-lead" data-reveal>{u3.industries.lead}</p>
+			<div class="u3-industries" data-u3-industries data-reveal>
+				<div class="u3-industries-nav" role="tablist" aria-label="Industries">
+					{
+						u3.industries.items.map((item, index) => (
+							<button
+								type="button"
+								class:list={['u3-industries-tab', index === 0 && 'is-active']}
+								id={`u3-ind-tab-${item.id}`}
+								role="tab"
+								aria-selected={index === 0 ? 'true' : 'false'}
+								aria-controls={`u3-ind-panel-${item.id}`}
+								tabindex={index === 0 ? 0 : -1}
+								data-u3-ind-tab={item.id}
+							>
+								<img src={item.icon} alt="" width="28" height="28" loading="lazy" decoding="async" />
+								<span>{item.title}</span>
+							</button>
+						))
+					}
+				</div>
+				<div class="u3-industries-panels">
+					{
+						u3.industries.items.map((item, index) => {
+							const parts = item.body.split(item.emphasis);
+							return (
+								<div
+									class:list={['u3-industries-panel', index === 0 && 'is-active']}
+									id={`u3-ind-panel-${item.id}`}
+									role="tabpanel"
+									aria-labelledby={`u3-ind-tab-${item.id}`}
+									hidden={index !== 0}
+									data-u3-ind-panel={item.id}
+								>
+									<p>
+										{parts.length === 2 ? (
+											<>
+												{parts[0]}
+												<strong class="u3-industries-emphasis">{item.emphasis}</strong>
+												{parts[1]}
+											</>
+										) : (
+											item.body
+										)}
+									</p>
+									<ul>
+										{item.points.map((point) => (
+											<li>{point}</li>
+										))}
+									</ul>
+								</div>
+							);
+						})
+					}
+				</div>
+			</div>
+		</div>
+	</section>
+
+	{/* Technical Foundation */}
+	<section class="svc-band svc-band-dark u3-foundation-band" aria-labelledby="u3-foundation-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{u3.foundation.eyebrow}
+			</p>
+			<h2 id="u3-foundation-title" class="svc-section-title" data-reveal>{u3.foundation.title}</h2>
+			<p class="svc-lead" data-reveal>{u3.foundation.lead}</p>
+			<ul class="u3-foundation-cards">
+				{
+					u3.foundation.cards.map((item, index) => (
+						<li data-reveal>
+							<span class="u3-foundation-num">{String(index + 1).padStart(2, '0')}</span>
+							<strong>{item.title}</strong>
+							<span>{item.body}</span>
+							{item.points.length > 0 && (
+								<ul class="u3-foundation-points">
+									{item.points.map((point) => (
+										<li>{point}</li>
+									))}
+								</ul>
+							)}
+						</li>
+					))
+				}
+			</ul>
+			<p class="svc-use-label u3-foundation-stack-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{u3.foundation.stackEyebrow}
+			</p>
+			<h3 class="u3-foundation-stack-title" data-reveal>{u3.foundation.stackTitle}</h3>
+			<ul class="u3-foundation-stack">
+				{
+					u3.foundation.stack.map((item) => (
+						<li data-reveal>
+							<img src={item.icon} alt="" width="48" height="48" loading="lazy" decoding="async" />
+							<strong>{item.name}</strong>
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+
+	{/* Delivery accordion */}
+	<section class="svc-band svc-band-dark svc-services" aria-labelledby="u3-deliver-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{u3.deliver.eyebrow}
+			</p>
+			<div class="svc-services-head">
+				<h2 id="u3-deliver-title" class="svc-giant" data-reveal>{u3.deliver.title}</h2>
+			</div>
+			<p class="svc-lead" data-reveal>{u3.deliver.lead}</p>
+			<div class="svc-acc">
+				{
+					u3.deliver.items.map((step, index) => (
+						<details name="u3-deliver" open={index === 0}>
+							<summary>
+								<span class="svc-num">{String(index + 1).padStart(2, '0')}</span>
+								<span class="svc-acc-title">{step.title}</span>
+								<span class="svc-toggle" aria-hidden="true"></span>
+							</summary>
+							<div class="svc-acc-body">
+								<p>{step.body}</p>
+							</div>
+						</details>
+					))
+				}
+			</div>
+			<p class="svc-cta-row">
+				<a class="svc-pill svc-pill-light" href={u3.deliver.cta.href}>{u3.deliver.cta.label}</a>
+			</p>
+		</div>
+	</section>
+
+	{/* Project Planning — Figma 09 */}
+	<section class="svc-band svc-band-light u3-planning-band" aria-labelledby="u3-planning-title">
+		<div class="svc-wrap">
+			<div class="u3-planning-discovery-copy" data-reveal>
+				<h2 class="u3-planning-discovery-title">{u3.planning.discovery.title}</h2>
+				<p class="svc-cta-row">
+					<a class="svc-pill svc-pill-light xr-mid-cta-btn" href={u3.planning.discovery.cta.href}>
+						{u3.planning.discovery.cta.label}
+					</a>
+				</p>
+			</div>
+
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{u3.planning.eyebrow}
+			</p>
+			<h2 id="u3-planning-title" class="svc-section-title" data-reveal>{u3.planning.title}</h2>
+			<p class="svc-lead" data-reveal>{u3.planning.lead}</p>
+			<ul class="u3-planning-rows">
+				{
+					u3.planning.items.map((item) => (
+						<li data-reveal>
+							<strong class="u3-planning-row-title">{item.title}</strong>
+							<span class="u3-planning-row-body">{item.body}</span>
+							<span class="u3-planning-row-tag">{item.tag}</span>
+						</li>
+					))
+				}
+			</ul>
+			<p class="svc-cta-row">
+				<a class="svc-pill svc-pill-light xr-mid-cta-btn" href={u3.planning.cta.href}>{u3.planning.cta.label}</a>
+			</p>
+		</div>
+	</section>
+
+	{/* Why Choose Us — Figma 10 */}
+	<section class="svc-band svc-band-dark u3-why-band" aria-labelledby="u3-why-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{u3.why.eyebrow}
+			</p>
+			<h2 id="u3-why-title" class="svc-section-title" data-reveal>{u3.why.title}</h2>
+			<p class="svc-lead" data-reveal>{u3.why.lead}</p>
+			<ul class="vp-related-grid u3-why-grid">
+				{
+					u3.why.items.map((item) => (
+						<li>
+							<article class="vp-related-card u3-why-card" data-reveal>
+								<span class="vp-related-plus" aria-hidden="true">+</span>
+								<span class="vp-related-copy">
+									<strong>{item.title}</strong>
+									<em>{item.body}</em>
+								</span>
+							</article>
+						</li>
+					))
+				}
+			</ul>
+			<p class="svc-cta-row">
+				<a class="svc-pill svc-pill-light" href={u3.why.cta.href}>{u3.why.cta.label}</a>
+			</p>
+		</div>
+	</section>
+
+	{/* FAQs */}
+	<section class="svc-band svc-band-light svc-faq-band" aria-labelledby="u3-faq-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				FAQs
+			</p>
+			<h2 id="u3-faq-title" class="svc-giant svc-giant-dark" data-reveal>Questions about Unity development</h2>
+			<p class="svc-faq-lead">Straight answers on scope, language, XR, timelines and how teams hire Unity developers with Euphoria XR.</p>
+			<div class="svc-faq">
+				{
+					page.faqs.map((faq) => (
+						<details>
+							<summary>
+								<span>{faq.question}</span>
+								<span class="svc-faq-toggle" aria-hidden="true"></span>
+							</summary>
+							<p>{faq.answer}</p>
+						</details>
+					))
+				}
+			</div>
+		</div>
+	</section>
+
+	<section class="svc-clients" aria-labelledby="u3-clients-title">
+		<div class="svc-wrap">
+			<div class="svc-clients-head" data-reveal>
+				<p class="svc-use-label">
+					<span class="svc-use-arrow" aria-hidden="true">→</span>
+					Selected clients
+				</p>
+				<div>
+					<h2 id="u3-clients-title" class="svc-clients-copy">
+						From interactive products to immersive training, EuphoriaXR builds real-time 3D experiences teams can ship and maintain.
+					</h2>
+					<p class="svc-clients-names">
+						Teams we have worked with include{' '}
+						{clientNames.map((name, index) => (
+							<>
+								<strong>{name}</strong>
+								{index < clientNames.length - 2 ? ', ' : index === clientNames.length - 2 ? ' and ' : '.'}
+							</>
+						))}
+					</p>
+				</div>
+			</div>
+			<ul class="svc-logo-grid">
+				{
+					clientLogos.map((logo) => (
+						<li>
+							<img src={logo.src} alt={logo.name} width={logo.width} height={logo.height} loading="lazy" decoding="async" />
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+
+	<section class="svc-band svc-band-dark svc-talk" aria-labelledby="u3-talk-title">
+		<div class="svc-wrap svc-talk-grid">
+			<div class="cx-panel">
+				<p class="svc-form-title">Ready to <span>build?</span></p>
+				<ContactForm layout="panel" />
+			</div>
+			<div>
+				<p class="svc-use-label">
+					<span class="svc-use-arrow" aria-hidden="true">→</span>
+					Start a project
+				</p>
+				<h2 id="u3-talk-title" class="svc-talk-heading">{u3.talk.title}</h2>
+				<p class="svc-talk-sub">
+					<span>{u3.talk.subBefore}</span>
+					{u3.talk.subAfter}
+				</p>
+				<ul class="svc-perks">
+					{talkBenefits.map((item) => (
+						<li>{item.title}</li>
+					))}
+				</ul>
+			</div>
+		</div>
+	</section>
+
+	<div class="svc-edge-blur" data-svc-edge-blur aria-hidden="true">
+		{
+			Array.from({ length: 4 }, (_, i) => (
+				<div class="svc-edge-blur__layer" style={`--i:${i};--n:4`} />
+			))
+		}
+	</div>
+</div>
+
+<script>
+	import Swiper from 'swiper';
+	import { Autoplay } from 'swiper/modules';
+
+	let casesSwiper: Swiper | undefined;
+
+	function bindProgress() {
+		const bar = document.querySelector<HTMLElement>('[data-svc-progress]');
+		if (!bar || bar.dataset.bound === 'true') return;
+		bar.dataset.bound = 'true';
+		const paint = () => {
+			const height = document.documentElement.scrollHeight - window.innerHeight;
+			const progress = height > 0 ? window.scrollY / height : 0;
+			bar.style.transform = `scaleX(${progress})`;
+		};
+		paint();
+		window.addEventListener('scroll', paint, { passive: true });
+	}
+
+	function pinEdgeBlur() {
+		const blur = document.querySelector<HTMLElement>('[data-svc-edge-blur]');
+		if (!blur) return;
+		if (blur.dataset.pinned !== 'true') {
+			document.body.appendChild(blur);
+			blur.dataset.pinned = 'true';
+		}
+	}
+
+	function mountCases() {
+		casesSwiper?.destroy(true, true);
+		casesSwiper = undefined;
+		const root = document.querySelector<HTMLElement>('[data-svc-cases-swiper]');
+		if (!root || root.classList.contains('swiper-initialized')) return;
+		const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+		const saveData = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData === true;
+		casesSwiper = new Swiper(root, {
+			modules: [Autoplay],
+			slidesPerView: 1.2,
+			spaceBetween: 30,
+			loop: true,
+			speed: motion.matches ? 0 : 300,
+			autoplay: motion.matches || saveData ? false : { delay: 4000, disableOnInteraction: false },
+			breakpoints: {
+				640: { slidesPerView: 2 },
+				1024: { slidesPerView: 2.5 },
+			},
+		});
+		document.querySelector('[data-svc-cases-next]')?.addEventListener('click', () => casesSwiper?.slideNext());
+	}
+
+	function mountIndustries() {
+		const root = document.querySelector<HTMLElement>('[data-u3-industries]');
+		if (!root || root.dataset.bound === 'true') return;
+		root.dataset.bound = 'true';
+		const tabs = Array.from(root.querySelectorAll<HTMLButtonElement>('[data-u3-ind-tab]'));
+		const panels = Array.from(root.querySelectorAll<HTMLElement>('[data-u3-ind-panel]'));
+
+		const activate = (id: string) => {
+			tabs.forEach((tab) => {
+				const active = tab.dataset.u3IndTab === id;
+				tab.classList.toggle('is-active', active);
+				tab.setAttribute('aria-selected', active ? 'true' : 'false');
+				tab.tabIndex = active ? 0 : -1;
+			});
+			panels.forEach((panel) => {
+				const active = panel.dataset.u3IndPanel === id;
+				panel.classList.toggle('is-active', active);
+				panel.hidden = !active;
+			});
+		};
+
+		tabs.forEach((tab, index) => {
+			tab.addEventListener('click', () => activate(tab.dataset.u3IndTab || ''));
+			tab.addEventListener('keydown', (event) => {
+				if (event.key !== 'ArrowDown' && event.key !== 'ArrowUp' && event.key !== 'Home' && event.key !== 'End') return;
+				event.preventDefault();
+				let next = index;
+				if (event.key === 'ArrowDown') next = (index + 1) % tabs.length;
+				if (event.key === 'ArrowUp') next = (index - 1 + tabs.length) % tabs.length;
+				if (event.key === 'Home') next = 0;
+				if (event.key === 'End') next = tabs.length - 1;
+				tabs[next]?.focus();
+				activate(tabs[next]?.dataset.u3IndTab || '');
+			});
+		});
+	}
+
+	bindProgress();
+	pinEdgeBlur();
+	mountCases();
+	mountIndustries();
+	document.addEventListener('astro:page-load', () => {
+		bindProgress();
+		pinEdgeBlur();
+		mountCases();
+		mountIndustries();
+	});
+</script>

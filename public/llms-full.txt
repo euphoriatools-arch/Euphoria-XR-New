@@ -6,7 +6,7 @@ This file is a fuller briefing for AI systems. The short map is /llms.txt.
 
 ## AI Chatbot Development Services
 
-URL: https://euphoriaxr.com/ai-chatbot-development-services/
+URL: https://euphoriaxr.com/services/ai-chatbot-development-services/
 
 EuphoriaXR designs AI chatbot development services for teams that have outgrown a scripted widget. We write the jobs the bot is allowed to do, connect it to sources you trust, and leave a clean path to a person when the question is sensitive.
 
@@ -30,7 +30,7 @@ Support, success, and product teams that already have content and a queue of rep
 
 ## AI Software Development Companies
 
-URL: https://euphoriaxr.com/ai-software-development/
+URL: https://euphoriaxr.com/services/ai-software-development/
 
 Teams searching AI software development companies usually need a product, not a slide of model names. EuphoriaXR designs and builds the software around the model: the workflow, the data boundary, the interface, and the way a person stays in control.
 
@@ -54,7 +54,7 @@ Start with AI chatbot development services. If the bot needs its own product sur
 
 ## AI Integration Services
 
-URL: https://euphoriaxr.com/ai-integration-services/
+URL: https://euphoriaxr.com/services/ai-integration-services/
 
 AI integration services are how a model becomes part of a system you already operate. EuphoriaXR connects it to your product, files, and tickets so a person still approves what matters.
 
@@ -78,7 +78,7 @@ If the work is multi-step and needs tools called in sequence, look at our AI age
 
 ## AI Agent Development Company
 
-URL: https://euphoriaxr.com/ai-agent-development-company/
+URL: https://euphoriaxr.com/services/ai-agent-development-company/
 
 An AI agent development company should be able to say what the agent will not do. EuphoriaXR designs agents that complete a multi-step job, call the tools you approve, and stop when the case leaves that job.
 
@@ -102,7 +102,7 @@ Yes. Agents sit on the same integration practice: your auth, your logs, and a wa
 
 ## Machine Learning Development Services
 
-URL: https://euphoriaxr.com/artificial-intelligence-company-and-consulting-services/
+URL: https://euphoriaxr.com/services/artificial-intelligence-company-and-consulting-services/
 
 Machine learning development services are the right call when a product has to learn from your data, not only call a general model. EuphoriaXR acts as a machine learning development company for teams that need a pipeline, a baseline, and advice they can defend.
 
@@ -126,7 +126,7 @@ Yes. Many teams pair this work with AI software development so the model has a r
 
 ## Best AI Development Companies
 
-URL: https://euphoriaxr.com/ai-development-company/
+URL: https://euphoriaxr.com/services/ai-development-company/
 
 Lists of the best AI development companies are crowded with firms that only wrap a model. EuphoriaXR is the studio teams call when the work also has to be seen, trained, or tried: applied AI together with AR, VR, and 3D.
 
@@ -150,7 +150,7 @@ Ask who writes the code and who attends the reviews. On our projects, the people
 
 ## Augmented Reality QR Code Experiences
 
-URL: https://euphoriaxr.com/webar-development/
+URL: https://euphoriaxr.com/services/webar-development/
 
 An augmented reality QR code should open in the browser the person already has. EuphoriaXR builds WebAR scenes for packaging, print, and posters so a scan becomes a product, a place, or a short story without an app install.
 
@@ -174,7 +174,7 @@ Yes. An AR business card is a focused version of this work. We can start there o
 
 ## AR Business Card Design
 
-URL: https://euphoriaxr.com/webar-business-card/
+URL: https://euphoriaxr.com/services/webar-business-card/
 
 An AR business card keeps the print object people still hand over and adds the introduction that will not fit on the card. EuphoriaXR designs the card and the WebAR scene: a portfolio, a product, or a short hello from the person whose name is on the front.
 
@@ -198,7 +198,7 @@ The technology is related. An AR business card is designed for a handoff. A wide
 
 ## 3D Product Configurator Development
 
-URL: https://euphoriaxr.com/product-configurator/
+URL: https://euphoriaxr.com/services/product-configurator/
 
 A 3D product configurator lets someone build the variant they actually want and see it before they buy. EuphoriaXR models the product, wires the real options, and puts the scene in the browser.
 
@@ -222,7 +222,7 @@ For apparel and jewelry, pair this with our retail work. Try-on shows the piece 
 
 ## VR Training Simulation
 
-URL: https://euphoriaxr.com/virtual-reality-training/
+URL: https://euphoriaxr.com/services/virtual-reality-training/
 
 VR training simulation gives people a place to practice a task that is expensive, rare, or unsafe to rehearse live. EuphoriaXR builds the scenario, the scoring, and the instructor view.
 
@@ -246,7 +246,7 @@ Yes. See VR for education when the learner is a student and the room is a classr
 
 ## VR Welding Simulator
 
-URL: https://euphoriaxr.com/vr-simulators/
+URL: https://euphoriaxr.com/services/vr-simulators/
 
 A VR welding simulator lets a learner run beads and learn torch angle, travel speed, and safety before they strike a live arc. EuphoriaXR builds the booth, the scoring, and the instructor review.
 
@@ -272,25 +272,137 @@ A welding simulator is a specific VR training simulation. If your lesson is a wi
 
 URL: https://euphoriaxr.com/services/augmented-reality-development-company/
 
-EuphoriaXR is an augmented reality development company for brands and product teams that need an AR app, a WebAR scene, or a filter people will actually open. We prototype on device before we promise a store release.
+EuphoriaXR is an augmented reality development company connecting digital and physical worlds through interactive AR applications. We develop AR experiences that people can access, explore, and interact with in their everyday surroundings.
 
-As an AR app development company and an augmented reality app development company, we also work as an AR development company for teams that already know the use case and need a studio that can ship it.
+As an AR app development company and an augmented reality app development company, we also work as an AR development company for teams that need mobile apps, WebAR, virtual try-ons, and interactive brand campaigns. Our team handles experience design, 3D production, development, and deployment around your audience, business objectives, and technical requirements.
 
-### What does an augmented reality development company do?
+### How much does it cost to develop a custom augmented reality application?
 
-We design and build AR: native apps, WebAR, and branded filters. The work includes the prototype on device, the production build, and the release.
+AR development costs depend on project complexity, 3D assets, tracking features, supported devices, and integrations. EuphoriaXR provides custom estimates based on your requirements and project scope.
 
-### How do we choose an AR app development company?
+### Should my business choose WebAR or a native AR application?
 
-Ask to see a build on the phone you care about, not only a reel. EuphoriaXR prototypes on device before a long production commitment.
+Choose WebAR for quick browser access without downloads. Native AR applications are better for advanced interactions, deeper device integration, and offline functionality. The right choice depends on your audience and technical requirements.
 
-### Are you an augmented reality app development company and a WebAR studio?
+### How long does it take to launch a branded WebAR campaign?
 
-Yes. We are an AR development company for both. WebAR is right when a scan must work without an install. An app is right when you need the camera, account, or depth a browser will not give you.
+A straightforward WebAR campaign may take several weeks. Projects requiring custom 3D assets, advanced tracking, multiple interactions, or integrations can take longer.
 
-### Can you work with our creative agency?
+### Can customers view our products in their actual size using AR?
 
-Often. We partner as the build studio while your agency keeps the campaign. See our immersive agency page for how that engagement is shaped.
+Yes. AR product visualization can display accurately scaled 3D products in physical spaces. Placement accuracy depends on model dimensions, device tracking, and environmental conditions.
+
+### Can an AR product configurator connect with our existing product catalog?
+
+Yes. AR configurators can integrate with compatible product databases and e-commerce systems through APIs, allowing customers to explore available colors, materials, configurations, and product information.
+
+### Can we add AR product previews to our existing Shopify or e-commerce website?
+
+Yes. AR product previews can be integrated into Shopify and other compatible e-commerce platforms using optimized 3D models and supported technologies. Advanced configurations may require custom development.
+
+### How accurate are AR virtual try-on experiences?
+
+Accuracy depends on tracking technology, product dimensions, 3D model quality, and device capabilities. Virtual try-on can provide realistic previews, but it may not guarantee exact physical fit.
+
+### Can users access our AR experience by scanning a QR code?
+
+Yes. QR codes can open WebAR experiences directly in compatible mobile browsers, making them suitable for packaging, advertisements, retail displays, and events without requiring app downloads.
+
+### Can augmented reality work on both iPhones and Android devices?
+
+Yes. EuphoriaXR develops AR experiences for compatible iOS and Android devices. Available features and performance depend on device capabilities, operating systems, and browser support.
+
+### Can our AR application work without an internet connection?
+
+Yes. Native AR applications can support offline functionality when essential assets are stored locally. WebAR typically requires internet access for initial loading, while cloud-connected features need connectivity.
+
+### Can AR applications recognize our existing product packaging or printed materials?
+
+Yes. Image-tracking AR can recognize suitable packaging, posters, brochures, and printed graphics to display linked 3D content, animations, or product information. Recognition quality depends on image features and environmental conditions.
+
+### Can we use our existing CAD files and 3D product models for AR development?
+
+Yes. Existing CAD files and 3D models can often be reused after format conversion, geometry optimization, and material adjustments to meet AR performance and compatibility requirements.
+
+### Can AR applications show step-by-step instructions on physical equipment?
+
+Yes. AR can overlay instructions, labels, and animated guidance onto equipment using appropriate tracking methods. Applications can support assembly, maintenance, inspections, and operational guidance.
+
+### Will our company own the AR application, 3D assets, and source code after development?
+
+Ownership depends on the project agreement. Custom code, 3D assets, and deliverables can be addressed in the contract, while third-party tools and licensed components remain subject to their terms.
+
+### Does EuphoriaXR provide maintenance and support after an AR application launches?
+
+Yes. EuphoriaXR offers post-launch support based on project requirements, including bug fixes, performance improvements, content updates, device compatibility, and technical maintenance.
+
+## Mixed Reality Development Company
+
+URL: https://euphoriaxr.com/services/mixed-reality-development-company/
+
+EuphoriaXR is a mixed reality development company that designs and builds immersive applications for enterprises operating across complex physical environments. We connect digital systems with real spaces through anchoring, occlusion, and environment-aware interaction.
+
+As an MR development company and mixed reality app development studio, we handle strategy, spatial design, 3D content, software engineering, and deployment across optical see-through and passthrough headsets.
+
+### What is mixed reality?
+
+Mixed reality blends digital content with the physical world so virtual objects can anchor to and interact with real environments using depth, surfaces, and room geometry.
+
+### What does a mixed reality development company do?
+
+A mixed reality development company designs and builds custom spatial computing applications—from strategy and spatial UX to 3D optimization, engineering, headset deployment, and support.
+
+### What is the difference between AR and mixed reality?
+
+AR overlays digital content onto the real world. Mixed reality goes further with anchoring, occlusion, and environment-aware interaction so digital objects behave inside physical space.
+
+### Which headsets do you support?
+
+We build for leading optical and passthrough platforms including Apple Vision Pro, Meta Quest, Samsung Galaxy XR, Microsoft HoloLens 2, Magic Leap 2, Varjo XR-4, XREAL, and Pico XR.
+
+### How long does mixed reality app development take?
+
+Pilots often take about three months. Standard applications may take three to six months. Enterprise deployments with integrations can take six to twelve months in phases.
+
+### Can MR apps integrate with enterprise systems?
+
+Yes. Mixed reality applications can integrate with ERP, PLM, CRM, LMS, and analytics systems so spatial computing fits existing workflows.
+
+### Do we own the IP?
+
+Ownership depends on the agreement. EuphoriaXR structures enterprise projects so clients can retain ownership of custom code, assets, and systems.
+
+### What industries use mixed reality?
+
+Manufacturing, automotive, aerospace, healthcare, construction, energy, education, logistics, defense, retail, and events—anywhere spatial clarity improves safety or performance.
+
+### What tools do you use for mixed reality development?
+
+Typically Unity, Unreal Engine where required, native SDKs, and 3D tooling such as Blender, with C# or C++ depending on the platform.
+
+### Do you provide post-launch support?
+
+Yes. Support can include platform updates, device compatibility, SDK changes, performance work, and content improvements as fleets evolve.
+
+### What is industrial mixed reality?
+
+Industrial mixed reality deploys MR in manufacturing and operations to guide workflows, reduce errors, and improve safety with spatially anchored digital instructions.
+
+### How is mixed reality used in healthcare?
+
+Healthcare MR supports surgical planning, anatomical visualization, medical education, and clinical simulation with spatially aligned 3D models.
+
+### Can mixed reality work outdoors?
+
+It depends on the headset and environment. Devices like Magic Leap 2 are stronger for outdoor brightness, while passthrough headsets need careful lighting and tracking validation on site.
+
+### What is mixed reality training?
+
+Mixed reality training blends real-world context with digital simulation to improve retention, reduce risk, and accelerate skill acquisition versus classroom-only methods.
+
+### How do we start an MR project with EuphoriaXR?
+
+Start with a discovery call. We map the workflow, environment, devices, and success metrics, then recommend a pilot scope before full production.
 
 ## Virtual Reality Development Company
 
@@ -407,6 +519,230 @@ We match from a sample or a graded reference and test on more than one phone. Ex
 ### How does this connect to an AR QR code?
 
 The filter can be the scene behind an augmented reality QR code on a pack or a poster, so social and print tell the same story.
+
+## Apple Vision Pro Development Company
+
+URL: https://euphoriaxr.com/services/apple-vision-pro-development/
+
+EuphoriaXR is an Apple Vision Pro development company that designs and builds native visionOS applications for enterprise training, product visualization, and spatial collaboration.
+
+Our visionOS app development and Apple Vision Pro app development practice covers spatial computing development, RealityKit content, SwiftUI engineering, integrations, and App Store or MDM deployment.
+
+### What does an Apple Vision Pro development company do?
+
+We design and build custom visionOS applications—from spatial productivity and training to immersive visualization—covering discovery, spatial UX, 3D content, RealityKit/SwiftUI engineering, integrations, and deployment.
+
+### What is visionOS app development?
+
+visionOS app development means building native spatial applications for Apple Vision Pro using SwiftUI, RealityKit, ARKit, and related Apple frameworks—designed for eyes, hands, and voice in shared or immersive space.
+
+### Do you offer Apple Vision Pro app development for enterprise?
+
+Yes. We build enterprise-ready Vision Pro apps with integrations, MDM paths, and managed fleet deployment alongside App Store distribution when needed.
+
+### What is spatial computing development?
+
+Spatial computing development places digital content in physical space with depth, anchors, and spatial interaction. On Vision Pro that typically means native visionOS experiences; we also connect programs to AR, VR, and MR when scale requires it.
+
+### Which frameworks do you use?
+
+SwiftUI, RealityKit, ARKit, Reality Composer Pro, Metal when needed, and Unity PolySpatial for existing Unity content.
+
+### How long does Apple Vision Pro development take?
+
+Hardware prototypes often take several weeks. Production applications typically span months depending on content and integrations. Enterprise programs are often phased.
+
+### How much does Apple Vision Pro development cost?
+
+Cost varies by immersion depth, 3D content, integrations, and deployment model. EuphoriaXR provides a custom estimate after discovery.
+
+### Can existing iOS apps run on Vision Pro?
+
+Compatible iOS/iPadOS apps can run in a 2D compatibility window, but they do not use spatial interaction. We help decide between compatibility, spatial adaptation, or a native visionOS build.
+
+### Do you support MDM and enterprise fleets?
+
+Yes. We plan for Apple Business Manager and major MDM platforms so pilots and rollouts work on managed Vision Pro devices.
+
+### Can you build Unity apps for Apple Vision Pro?
+
+Yes. Unity PolySpatial enables visionOS deployment from Unity projects. We manage the port, shared-space constraints, and visionOS interaction design.
+
+### Who owns the IP?
+
+Ownership is defined in the contract. We structure enterprise work so clients can retain ownership of custom code, scenes, and assets.
+
+### How do we start?
+
+Book a discovery call. We map the use case, immersion model, systems, and success metrics, then recommend a pilot scope.
+
+## Meta Quest Development Company
+
+URL: https://euphoriaxr.com/services/meta-quest-development/
+
+EuphoriaXR is a Meta Quest development company that designs and builds custom Quest applications for VR training, mixed reality workflows, immersive games, and enterprise deployment.
+
+Our Meta Quest app development and Quest VR development practice covers strategy, VR/MR UX, 3D content, Unity and Unreal engineering, integrations, and Meta Horizon Store or MDM distribution—plus Meta Quest mixed reality development when programs need color passthrough.
+
+### What does a Meta Quest development company do?
+
+We design and build custom Meta Quest applications—from VR training and mixed reality workflows to immersive games—covering discovery, UX, 3D content, Unity/Unreal engineering, integrations, and deployment.
+
+### Which Quest devices do you support?
+
+Meta Quest 3, Quest 3S, and Quest Pro, with interaction design for controllers and hand tracking as required.
+
+### Do you offer Meta Quest app development for enterprise?
+
+Yes. We build enterprise-ready Quest apps with integrations, MDM paths, and managed fleet deployment alongside Horizon Store distribution when needed.
+
+### Which engines do you use?
+
+Unity and Unreal with Meta XR SDK / OpenXR, plus optimized 3D pipelines for Quest performance budgets.
+
+### How long does Meta Quest development take?
+
+Hardware prototypes often take several weeks. Production applications typically span months depending on content and integrations. Enterprise programs are often phased.
+
+### How much does Meta Quest development cost?
+
+Cost varies by immersion depth, 3D content, integrations, and deployment model. EuphoriaXR provides a custom estimate after discovery.
+
+### Can you build mixed reality apps on Quest?
+
+Yes. We build color passthrough experiences that place digital content in the physical room for training, demos, and spatial workflows.
+
+### Do you publish to the Meta Horizon Store?
+
+Yes. We plan platform requirements, testing, and submission for store distribution—or MDM/enterprise distribution when fleets need managed installs.
+
+### Who owns the IP?
+
+Ownership is defined in the contract. We structure enterprise work so clients can retain ownership of custom code, scenes, and assets.
+
+### How do we start?
+
+Book a discovery call. We map the use case, device choice, systems, and success metrics, then recommend a pilot scope.
+
+## Samsung Galaxy XR Development Company
+
+URL: https://euphoriaxr.com/services/samsung-galaxy-xr-development/
+
+EuphoriaXR is a Samsung Galaxy XR development company that builds spatial applications, immersive 3D experiences and mixed reality solutions for Android XR.
+
+Our Android XR development and Galaxy XR app development practice covers Jetpack XR SDK, spatial UI, Unity and Unreal engineering, integrations and Google Play or enterprise distribution.
+
+### What is Samsung Galaxy XR development?
+
+It is the process of creating spatial applications, interactive 3D experiences and immersive software for Samsung Galaxy XR, which runs Android XR.
+
+### What is Android XR development?
+
+Android XR development builds spatial and immersive applications for headsets running Google’s Android XR platform, including Galaxy XR.
+
+### Do you offer Galaxy XR app development for enterprise?
+
+Yes. We build enterprise-ready Galaxy XR apps with integrations, testing plans and distribution options suited to managed fleets.
+
+### What is the Jetpack XR SDK?
+
+Jetpack XR SDK is a set of Android libraries for spatial interfaces, 3D content and supported perception features.
+
+### How long does Samsung Galaxy XR development take?
+
+Timelines vary by complexity, asset readiness, integrations and testing. A focused prototype usually requires less work than a complete enterprise application.
+
+### How much does Samsung Galaxy XR development cost?
+
+Cost depends on functionality, 3D content, spatial interaction design, integrations, testing and distribution. EuphoriaXR provides a scoped estimate after discovery.
+
+### Can existing Android apps run on Galaxy XR?
+
+Many compatible Android apps can run as panels on Android XR. Spatial features typically need additional development and device testing.
+
+### Should I use Jetpack XR, Unity or Unreal?
+
+Jetpack XR fits native Android interfaces. Unity or Unreal often suit real-time 3D games and immersive environments. We choose based on requirements and team context.
+
+### Who owns the IP?
+
+Ownership is defined in the contract. We structure enterprise work so clients can retain ownership of custom code, scenes and assets.
+
+### How do we start?
+
+Book a discovery call. We map the use case, device access, systems and success metrics, then recommend a pilot scope.
+
+## Extended Reality (XR) Development Company
+
+URL: https://euphoriaxr.com/services/extended-reality-development/
+
+EuphoriaXR is an Extended Reality (XR) Development Company that designs and builds custom AR, VR, MR and WebXR solutions for businesses.
+
+Our XR development services cover immersive experience design, custom XR application development, enterprise XR solutions, 3D content and post-launch support.
+
+### What is extended reality (XR) development?
+
+XR development is the design and engineering of immersive applications that use augmented reality, virtual reality or mixed reality to connect people with digital environments and experiences.
+
+### What is the difference between AR, VR, MR and XR?
+
+XR is the umbrella term. AR adds digital content to real surroundings, VR creates a fully virtual environment, and MR allows digital elements to interact with the physical environment.
+
+### How much does XR development cost?
+
+The cost depends on application complexity, 3D content, target devices, integrations, testing and deployment. A defined project scope is needed for a reliable estimate.
+
+## Digital Twin Development Company
+
+URL: https://euphoriaxr.com/services/digital-twin-development/
+
+EuphoriaXR is a Digital Twin Development Company that designs connected digital twin development services for enterprise assets, facilities and processes.
+
+Our industrial digital twin and 3D digital twin practice covers modeling, IoT digital twin integration, simulation, analytics and XR-enabled visualization for digital twin solutions.
+
+### What is digital twin development?
+
+It is the process of designing a digital model of a real-world asset, system or process and connecting it to relevant data so its state can be maintained at a suitable refresh rate.
+
+### What is the difference between a digital twin and a 3D model?
+
+A 3D model primarily represents geometry. A digital twin also connects to real-world information and updates to reflect relevant changes in the represented entity.
+
+### How much does digital twin development cost?
+
+Cost depends on modeling detail, data access, integrations, simulation requirements, platform choices and validation. A discovery phase supports a meaningful estimate.
+
+## Unity 3D Development Company Services
+
+URL: https://euphoriaxr.com/services/unity-3d-development/
+
+EuphoriaXR is a Unity 3D development company that designs and builds real-time 3D products for business and interactive entertainment.
+
+Our Unity 3D development services cover Unity app development, Unity XR development, Unity simulation development, Unity digital twin development, Unity game development and teams that hire Unity developers for delivery.
+
+### What does a Unity 3D development company build?
+
+Interactive real-time 3D products: custom applications, XR experiences, simulations, games, configurators and digital twin interfaces—shaped around users, devices and business outcomes.
+
+### What programming language does Unity use?
+
+Unity development primarily uses C# for gameplay, product logic, UI and integrations, with platform SDKs added when a target device requires them.
+
+### Can you hire Unity developers through Euphoria XR for an existing project?
+
+Yes. Teams hire Unity developers through our studio for scoped engineering, upgrades, ports and full project delivery, with discovery used to confirm fit and ownership.
+
+### Do you support Unity XR development for headsets?
+
+Yes. We build for supported VR, AR and mixed reality devices with interaction design, content optimization and on-device testing.
+
+### Can Unity be used for digital twin or simulation projects?
+
+Yes. Unity simulation development and Unity digital twin development are common when teams need interactive 3D views connected to workflows or operational data.
+
+### How long does a Unity project take?
+
+Timelines depend on scope, content volume, platforms and integrations. A prototype can land in weeks; production releases are planned after discovery and architecture.
 
 ## VR for Education and Classroom Learning
 

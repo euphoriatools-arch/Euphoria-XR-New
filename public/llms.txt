@@ -4,21 +4,28 @@
 
 ## Services
 
-- [AI chatbot development](https://euphoriaxr.com/ai-chatbot-development-services/): Chatbots grounded in your content, with a clear handoff to a person.
-- [AI software development](https://euphoriaxr.com/ai-software-development/): Custom AI software your team can own, from the first workflow to release.
-- [AI integration services](https://euphoriaxr.com/ai-integration-services/): Connect models to the product and data you already run.
-- [AI agent development](https://euphoriaxr.com/ai-agent-development-company/): Agents that finish multi-step work inside limits you set.
-- [Machine learning development](https://euphoriaxr.com/artificial-intelligence-company-and-consulting-services/): Machine learning consulting, pipelines, and a model your team can run.
-- [AI development company](https://euphoriaxr.com/ai-development-company/): Applied AI, AR, and VR delivered as one studio practice.
-- [AR QR code and WebAR](https://euphoriaxr.com/webar-development/): WebAR scenes that open from a printed QR code in the phone browser.
-- [AR business cards](https://euphoriaxr.com/webar-business-card/): A printed card that opens a spatial introduction in the browser.
-- [3D product configurators](https://euphoriaxr.com/product-configurator/): A browser 3D configurator with real options and accurate materials.
-- [VR training simulation](https://euphoriaxr.com/virtual-reality-training/): Headset practice for procedures people must get right the first time.
-- [VR welding simulator](https://euphoriaxr.com/vr-simulators/): A welding simulator that scores torch work instructors can review.
-- [Augmented reality development](https://euphoriaxr.com/services/augmented-reality-development-company/): AR apps, WebAR, and filters from prototype to release.
+- [AI chatbot development](https://euphoriaxr.com/services/ai-chatbot-development-services/): Chatbots grounded in your content, with a clear handoff to a person.
+- [AI software development](https://euphoriaxr.com/services/ai-software-development/): Custom AI software your team can own, from the first workflow to release.
+- [AI integration services](https://euphoriaxr.com/services/ai-integration-services/): Connect models to the product and data you already run.
+- [AI agent development](https://euphoriaxr.com/services/ai-agent-development-company/): Agents that finish multi-step work inside limits you set.
+- [Machine learning development](https://euphoriaxr.com/services/artificial-intelligence-company-and-consulting-services/): Machine learning consulting, pipelines, and a model your team can run.
+- [AI development company](https://euphoriaxr.com/services/ai-development-company/): Applied AI, AR, and VR delivered as one studio practice.
+- [AR QR code and WebAR](https://euphoriaxr.com/services/webar-development/): WebAR scenes that open from a printed QR code in the phone browser.
+- [AR business cards](https://euphoriaxr.com/services/webar-business-card/): A printed card that opens a spatial introduction in the browser.
+- [3D product configurators](https://euphoriaxr.com/services/product-configurator/): A browser 3D configurator with real options and accurate materials.
+- [VR training simulation](https://euphoriaxr.com/services/virtual-reality-training/): Headset practice for procedures people must get right the first time.
+- [VR welding simulator](https://euphoriaxr.com/services/vr-simulators/): A welding simulator that scores torch work instructors can review.
+- [Augmented reality development](https://euphoriaxr.com/services/augmented-reality-development-company/): Bring products, stories, and digital experiences into the real world with custom augmented reality solutions.
+- [Mixed reality development](https://euphoriaxr.com/services/mixed-reality-development-company/): Building world-class enterprise mixed reality applications for real workflows and devices.
 - [Virtual reality development](https://euphoriaxr.com/services/virtual-reality-development-company/): Building world-class VR applications for startups, enterprises, government organizations, and creative agencies.
 - [NFT and metaverse development](https://euphoriaxr.com/services/nft-makers-metaverse-development-company/): Marketplace, mint, and membership experiences tied to a real product.
 - [Branded AR filters](https://euphoriaxr.com/services/branded-ar-filters/): Face, world, and product filters for social and your own link.
+- [Apple Vision Pro development](https://euphoriaxr.com/services/apple-vision-pro-development/): Custom visionOS applications for enterprise training, product visualization, spatial collaboration, and immersive digital experiences.
+- [Meta Quest development](https://euphoriaxr.com/services/meta-quest-development/): Custom Meta Quest apps for VR training, mixed reality workflows, immersive games, and scalable enterprise deployment.
+- [Samsung Galaxy XR development](https://euphoriaxr.com/services/samsung-galaxy-xr-development/): Build spatial applications, immersive 3D experiences and mixed reality solutions for Samsung Galaxy XR.
+- [Extended Reality development](https://euphoriaxr.com/services/extended-reality-development/): Build immersive digital experiences that connect people, products and environments with custom AR, VR, MR and WebXR solutions.
+- [Digital Twin development](https://euphoriaxr.com/services/digital-twin-development/): Connect physical assets, operational data and virtual models for simulation, monitoring and informed decisions.
+- [Unity 3D development](https://euphoriaxr.com/services/unity-3d-development/): Custom Unity applications, XR, simulations, games and digital twins shaped around your users and devices.
 
 ## Industries
 
