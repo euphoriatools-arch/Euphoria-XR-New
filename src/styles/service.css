@@ -3532,3 +3532,302 @@ body:has(.svc) {
 		text-align: right;
 	}
 }
+
+/* Spatial Computing — how-it-works icons (4×1) */
+.sc-how-grid li {
+	display: grid;
+	gap: 10px;
+}
+
+.sc-how-icon {
+	width: 40px;
+	height: 40px;
+	object-fit: contain;
+}
+
+@media (min-width: 900px) {
+	.sc-how-grid {
+		grid-template-columns: repeat(4, minmax(0, 1fr));
+	}
+}
+
+/* Spatial Computing — master services (Figma four pillars) */
+.sc-master-eyebrow {
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+}
+
+.sc-master-list {
+	list-style: none;
+	margin: 40px 0 0;
+	padding: 0;
+	display: grid;
+	gap: 0;
+}
+
+.sc-master-row {
+	display: grid;
+	gap: 22px;
+	padding: 32px 0;
+	border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.sc-master-row:last-child {
+	border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.sc-master-copy {
+	display: grid;
+	gap: 10px;
+	align-content: start;
+}
+
+.sc-master-icon {
+	width: 48px;
+	height: 48px;
+	object-fit: contain;
+}
+
+.sc-master-copy h3 {
+	margin: 0;
+	font-size: clamp(1.25rem, 2.2vw, 1.55rem);
+	font-weight: 700;
+	letter-spacing: -0.03em;
+	color: #111;
+}
+
+.sc-master-copy p {
+	margin: 0;
+	max-width: 36ch;
+	font-size: 16px;
+	line-height: 1.5;
+	color: rgba(0, 0, 0, 0.62);
+}
+
+.sc-master-points {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	gap: 12px 28px;
+}
+
+.sc-master-points li {
+	position: relative;
+	padding-left: 18px;
+	font-size: 15px;
+	line-height: 1.45;
+	color: rgba(0, 0, 0, 0.78);
+}
+
+.sc-master-points li::before {
+	content: '';
+	position: absolute;
+	left: 0;
+	top: 0.55em;
+	width: 7px;
+	height: 7px;
+	border-radius: 50%;
+	background: var(--svc-red, #ff253d);
+}
+
+@media (min-width: 720px) {
+	.sc-master-points {
+		grid-template-columns: 1fr 1fr;
+	}
+}
+
+@media (min-width: 960px) {
+	.sc-master-row {
+		grid-template-columns: minmax(240px, 0.85fr) minmax(0, 1.15fr);
+		gap: 40px;
+		padding: 40px 0;
+		align-items: start;
+	}
+}
+
+/* Spatial Computing — product design section */
+.sc-design-grid {
+	display: grid;
+	gap: 36px;
+	align-items: center;
+}
+
+.sc-design-copy .svc-section-title {
+	max-width: 16ch;
+}
+
+.sc-design-copy .svc-lead {
+	max-width: 42ch;
+}
+
+.sc-design-points {
+	list-style: none;
+	margin: 28px 0 0;
+	padding: 0;
+	display: grid;
+	gap: 14px;
+}
+
+.sc-design-points li {
+	position: relative;
+	padding-left: 18px;
+	font-size: 16px;
+	line-height: 1.5;
+	color: rgba(0, 0, 0, 0.82);
+}
+
+.sc-design-points li::before {
+	content: '';
+	position: absolute;
+	left: 0;
+	top: 0.55em;
+	width: 7px;
+	height: 7px;
+	border-radius: 50%;
+	background: #111;
+}
+
+.sc-design-media {
+	margin: 0;
+	overflow: hidden;
+	border-radius: 18px;
+	background: #ecece8;
+}
+
+.sc-design-media img {
+	display: block;
+	width: 100%;
+	height: auto;
+	aspect-ratio: 4 / 3;
+	object-fit: cover;
+}
+
+.sc-design .svc-cta-row {
+	justify-content: flex-start;
+	margin-top: 28px;
+}
+
+@media (min-width: 960px) {
+	.sc-design-grid {
+		grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+		gap: 56px;
+	}
+}
+
+/* Spatial Computing — enterprise / what you can build (Figma) */
+.sc-enterprise .svc-section-title {
+	max-width: 14ch;
+}
+
+.sc-enterprise-note {
+	margin: 10px 0 0;
+	max-width: 40ch;
+	font-size: 16px;
+	font-weight: 650;
+	line-height: 1.45;
+	color: #111;
+}
+
+.sc-enterprise-list {
+	list-style: none;
+	margin: 52px 0 0;
+	padding: 0;
+	display: grid;
+	gap: 64px;
+}
+
+.sc-enterprise-card {
+	display: grid;
+	gap: 28px;
+	align-items: center;
+}
+
+.sc-enterprise-media {
+	margin: 0;
+	overflow: hidden;
+	border-radius: 24px;
+	background: #ecece8;
+	aspect-ratio: 1920 / 1080;
+}
+
+.sc-enterprise-media img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.sc-enterprise-copy {
+	display: grid;
+	gap: 14px;
+	align-content: start;
+}
+
+.sc-enterprise-tag {
+	margin: 0;
+	color: var(--svc-red, #ff253d);
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+}
+
+.sc-enterprise-copy h3 {
+	margin: 0;
+	color: #111;
+	font-size: clamp(1.45rem, 2.5vw, 2.05rem);
+	font-weight: 700;
+	letter-spacing: -0.04em;
+	line-height: 1.12;
+}
+
+.sc-enterprise-copy > p:not(.sc-enterprise-tag):not(.sc-enterprise-evaluate) {
+	margin: 0;
+	max-width: 38ch;
+	color: rgba(0, 0, 0, 0.62);
+	font-size: 16px;
+	line-height: 1.55;
+}
+
+.sc-enterprise-detail {
+	color: rgba(0, 0, 0, 0.7);
+}
+
+.sc-enterprise-evaluate {
+	margin: 6px 0 0;
+	max-width: 38ch;
+	color: #2f6fed;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 1.55;
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+.sc-enterprise .svc-cta-row {
+	margin-top: 44px;
+}
+
+@media (min-width: 900px) {
+	.sc-enterprise-list {
+		gap: 72px;
+	}
+
+	.sc-enterprise-card {
+		grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+		gap: 48px;
+	}
+
+	.sc-enterprise-card.is-reverse {
+		grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+	}
+
+	.sc-enterprise-card.is-reverse .sc-enterprise-copy {
+		order: 2;
+	}
+
+	.sc-enterprise-card.is-reverse .sc-enterprise-media {
+		order: 1;
+	}
+}

@@ -1709,4 +1709,121 @@ export const servicePages: MarketingPage[] = [
 			],
 		},
 	},
+	{
+		slug: 'services/spatial-computing',
+		kind: 'service',
+		h1: 'Spatial Computing Development Services',
+		title: 'Spatial Computing Development Services | EuphoriaXR',
+		description:
+			'Build spatial computing applications for AR, VR, MR and visionOS with Euphoria XR. Discuss enterprise spatial computing and spatial AI development.',
+		summary:
+			'Spatial applications for intuitive 3D interactions, immersive workflows and connected digital products.',
+		navLabel: 'Spatial computing',
+		eyebrow: 'Technology / Spatial Computing',
+		serviceType: 'Spatial computing development',
+		image: 'lab',
+		intro: [
+			'EuphoriaXR is a spatial computing development company that designs and builds spatial computing applications that place digital content in three-dimensional space.',
+			'Our spatial computing services cover product discovery, spatial UX, AR/VR/MR engineering, spatial AI development, enterprise spatial computing and visionOS spatial computing delivery.',
+		],
+		benefits: [
+			{ title: 'Workflow-first scoping', body: 'Start with a useful workflow, not a device, before locking platforms or SDKs.' },
+			{ title: 'People-centered spatial UX', body: 'Design for depth, comfort and real environments—not headset demos alone.' },
+			{ title: 'Hardware-aware engineering', body: 'Build reliable experiences that fit target sensors, input and performance budgets.' },
+			{ title: 'Connected to real systems', body: 'Link immersive experiences to the decisions, workflows and data that matter.' },
+			{ title: 'Clear ownership', body: 'You keep the project, documentation and a path to maintain it.' },
+			{ title: 'Cross-capability studio', body: 'Connect XR, digital twin and AI work when the product needs more than one surface.' },
+		],
+		process: [
+			{ title: 'Discover', body: 'Confirm goals, users, environments, devices and success measures.' },
+			{ title: 'Prototype', body: 'Validate spatial layout, interaction and comfort early.' },
+			{ title: 'Build', body: 'Implement content, logic, perception features and integrations.' },
+			{ title: 'Validate', body: 'Test tracking, latency, accessibility and performance on devices.' },
+			{ title: 'Deploy', body: 'Ship builds with documentation and a plan for updates.' },
+		],
+		useCases: [
+			{ title: 'Product visualization', body: 'Contextual commerce and interactive 3D product exploration.' },
+			{ title: 'Enterprise operations', body: 'Guided work, digital twins and spatial collaboration.' },
+			{ title: 'Training & learning', body: 'Repeatable spatial scenarios for skills and education.' },
+		],
+		deliverables: [
+			{ title: 'Discovery brief', body: 'Use case, platforms, architecture notes and estimate inputs.' },
+			{ title: 'Spatial prototype', body: 'An early build that proves interaction and comfort.' },
+			{ title: 'Production application', body: 'Source, builds, content pipeline and integrations.' },
+			{ title: 'Release package', body: 'Distribution notes plus a maintenance plan.' },
+		],
+		faqs: [
+			{
+				question: 'What is spatial computing?',
+				answer:
+					'Spatial computing combines digital content with three-dimensional space so people can explore, interact with or understand information in context. Experiences may use mobile AR, headsets, cameras, tracking and 3D software.',
+			},
+			{
+				question: 'What does a spatial computing development company do?',
+				answer:
+					'It designs and develops spatial applications—from discovery and spatial UX to engineering, integrations and deployment—so digital content works in real environments for business workflows.',
+			},
+			{
+				question: 'What is the difference between spatial computing and XR?',
+				answer:
+					'XR emphasizes AR, VR and MR immersive technologies. Spatial computing emphasizes working with three-dimensional environments and contextual interaction. They overlap, but spatial computing is not limited to immersive headsets.',
+			},
+			{
+				question: 'How does spatial computing work?',
+				answer:
+					'Devices sense position and orientation, understand aspects of a scene, and render digital content in context. Interactions and app logic update the experience as users move or provide input such as gestures, gaze, touch or voice.',
+			},
+			{
+				question: 'Can spatial computing work without a headset?',
+				answer:
+					'Yes. Mobile AR and certain browser-based 3D applications can enable contextual visualization without a headset. Headsets may be useful when immersion or hands-free interaction is important.',
+			},
+			{
+				question: 'Can a spatial computing solution integrate with existing systems?',
+				answer:
+					'Yes, where requirements allow. We define authentication, data freshness, offline behavior and integration scope during discovery.',
+			},
+			{
+				question: 'How much does spatial computing development cost?',
+				answer:
+					'Cost varies with devices, interaction complexity, 3D assets, integrations, testing and deployment. A scoped discovery phase helps establish a project-specific estimate.',
+			},
+			{
+				question: 'What do I need to start a spatial computing project?',
+				answer:
+					'Share your use case, users, target environment, preferred devices, available assets or data, and business goals. We can use these to plan a feasible first step.',
+			},
+			{
+				question: 'How long does it take to build a spatial application?',
+				answer:
+					'Timelines depend on feature scope, technical risks, asset production, device testing and release needs. A prototype can land in weeks; production builds are planned after discovery.',
+			},
+			{
+				question: 'Which platforms are suitable for spatial application development?',
+				answer:
+					'Apple Vision Pro, compatible Meta Quest or Android XR devices, mobile AR and supported browser experiences are options. Choose based on the task, users, sensors and distribution requirements.',
+			},
+			{
+				question: 'How can spatial AI improve an application?',
+				answer:
+					'Spatial intelligence can combine perception, real-time data and application logic to support tasks that benefit from contextual guidance. It should be evaluated for accuracy, privacy and fallback behavior.',
+			},
+		],
+		related: [
+			'services/extended-reality-development',
+			'services/apple-vision-pro-development',
+			'services/digital-twin-development',
+		],
+		keywords: {
+			primary: 'spatial computing development',
+			secondary: [
+				'spatial computing development company',
+				'spatial computing services',
+				'spatial computing applications',
+				'spatial ai development',
+				'enterprise spatial computing',
+				'visionos spatial computing',
+			],
+		},
+	},
 ];

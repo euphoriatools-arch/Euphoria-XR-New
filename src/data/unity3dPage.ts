@@ -10,7 +10,7 @@ export const unity3dPage = {
 		{ href: '/portfolio/', label: 'Explore our work' },
 	] as const,
 	intro: {
-		eyebrow: '01 / Introduction',
+		eyebrow: 'Introduction',
 		title: 'Real-time 3D, built around your business.',
 		body: 'Unity is a real-time 3D development platform with a scene editor, C# scripting, physics, animation and multi-platform deployment. Teams use it for interactive products, training systems, games and immersive experiences.',
 		bodyExact:
@@ -40,7 +40,7 @@ export const unity3dPage = {
 		],
 	},
 	services: {
-		eyebrow: '02 / Services',
+		eyebrow: 'Services',
 		title: 'Unity 3D Development Services',
 		lead: 'Choose a complete project delivery engagement or a defined engineering scope. Each service is shaped by the user, platform and technical requirements.',
 		items: [
@@ -135,7 +135,7 @@ export const unity3dPage = {
 		],
 	},
 	applications: {
-		eyebrow: '03 / Real World Applications',
+		eyebrow: 'Real World Applications',
 		title: 'Unity for real-world applications',
 		lead: 'Apply real-time 3D where it improves learning, sales, operations or product understanding.',
 		items: [
@@ -175,7 +175,7 @@ export const unity3dPage = {
 		],
 	},
 	industries: {
-		eyebrow: '04 / Industries',
+		eyebrow: 'Industries',
 		title: 'Industries using Unity 3D',
 		lead: 'Unity becomes valuable when interactive systems must visualize assets, simulate environments and scale across devices.',
 		items: [
@@ -284,7 +284,7 @@ export const unity3dPage = {
 		],
 	},
 	deliver: {
-		eyebrow: '08 / DELIVERY',
+		eyebrow: 'Delivery',
 		title: 'From discovery to deployment',
 		lead: 'A practical delivery process reduces uncertainty before committing to full production.',
 		items: [
@@ -316,7 +316,7 @@ export const unity3dPage = {
 		cta: { href: '/contact/', label: 'Discuss your Unity project' },
 	},
 	stack: {
-		eyebrow: '06 / PLATFORM & ENGINE',
+		eyebrow: 'Platform & Engine',
 		title: 'Why build with Unity?',
 		lead: 'Unity brings scene composition, scripting, rendering, physics, animation and multi-platform build tools into a single development environment.',
 		features: [
@@ -346,7 +346,7 @@ export const unity3dPage = {
 		note: 'Platform selection must account for Unity version, licensing, supported SDKs and distribution policies.',
 	},
 	foundation: {
-		eyebrow: '07 / TECHNICAL FOUNDATION',
+		eyebrow: 'Technical Foundation',
 		title: 'The tools behind your Unity project',
 		lead: 'Select the rendering pipeline, runtime packages and integrations according to the project, rather than applying one stack to every product.',
 		cards: [
@@ -366,7 +366,7 @@ export const unity3dPage = {
 				points: [],
 			},
 		],
-		stackEyebrow: '08 / Technical stack',
+		stackEyebrow: 'Technical stack',
 		stackTitle: 'Technologies we apply when they fit the build',
 		stack: [
 			{ name: 'Unity Editor + C#', icon: '/stack/galaxy-xr/unity.png' },
@@ -378,7 +378,7 @@ export const unity3dPage = {
 		],
 	},
 	why: {
-		eyebrow: '10 / YOUR DEVELOPMENT PARTNER',
+		eyebrow: 'Your Development Partner',
 		title: 'Why Euphoria XR?',
 		lead: 'A development partner should connect technical feasibility to real user needs, not simply deliver a visually impressive demo.',
 		items: [
@@ -406,7 +406,7 @@ export const unity3dPage = {
 			title: 'Start with a focused technical discovery.',
 			cta: { href: '/contact/', label: 'Discuss your project' },
 		},
-		eyebrow: '09 / PROJECT PLANNING',
+		eyebrow: 'Project Planning',
 		title: 'Unity development cost & engagement options',
 		lead: 'Pricing depends on scope, asset complexity, integrations, target devices, security and testing. We recommend defining deliverables before requesting a reliable estimate.',
 		items: [

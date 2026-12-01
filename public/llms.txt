@@ -26,6 +26,7 @@
 - [Extended Reality development](https://euphoriaxr.com/services/extended-reality-development/): Build immersive digital experiences that connect people, products and environments with custom AR, VR, MR and WebXR solutions.
 - [Digital Twin development](https://euphoriaxr.com/services/digital-twin-development/): Connect physical assets, operational data and virtual models for simulation, monitoring and informed decisions.
 - [Unity 3D development](https://euphoriaxr.com/services/unity-3d-development/): Custom Unity applications, XR, simulations, games and digital twins shaped around your users and devices.
+- [Spatial computing](https://euphoriaxr.com/services/spatial-computing/): Spatial applications for intuitive 3D interactions, immersive workflows and connected digital products.
 
 ## Industries
 

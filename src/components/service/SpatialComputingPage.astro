@@ -1,0 +1,621 @@
+---
+import Breadcrumbs from '../ui/Breadcrumbs.astro';
+import ContactForm from '../forms/ContactForm.astro';
+import { clientLogos, clientNames } from '../../data/clients';
+import { spatialComputingPage } from '../../data/spatialComputingPage';
+import type { MarketingPage } from '../../data/types';
+import '../../styles/service.css';
+
+interface Props {
+	page: MarketingPage;
+}
+
+const { page } = Astro.props;
+const sc = spatialComputingPage;
+const crumbs = [
+	{ name: 'Home', href: '/' },
+	{ name: page.navLabel, href: `/${page.slug}/` },
+];
+const talkBenefits = page.benefits.slice(0, 6);
+---
+
+<div class="svc">
+	<div class="svc-progress" data-svc-progress aria-hidden="true"></div>
+
+	<div class="svc-crumbs">
+		<Breadcrumbs items={crumbs} />
+	</div>
+
+	{/* 01 — Hero */}
+	<section class="svc-hero" aria-labelledby="svc-title">
+		<div class="svc-hero-frame dt-hero-frame">
+			<img
+				src={sc.heroImage}
+				alt={`${page.serviceType}. ${page.keywords.primary}.`}
+				width="1600"
+				height="900"
+				loading="eager"
+				fetchpriority="high"
+				decoding="async"
+			/>
+			<div class="svc-hero-copy">
+				<p class="svc-hero-eyebrow">{sc.heroEyebrow}</p>
+				<h1 id="svc-title">
+					{sc.heroLines[0]}
+					<span>{sc.heroLines[1]}</span>
+				</h1>
+				<div class="svc-hero-foot">
+					<p>{sc.summary}</p>
+					<p class="svc-hero-cta-row">
+						{
+							sc.heroCtas.map((cta, index) => (
+								<a class:list={['svc-pill', index === 0 ? 'svc-pill-light' : 'svc-pill-ghost']} href={cta.href}>
+									{cta.label}
+								</a>
+							))
+						}
+					</p>
+					<p class="svc-mark" aria-hidden="true">Euphoria<span>XR</span></p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+
+	{/* 02 — Introduction */}
+	<section class="svc-band svc-band-light" aria-labelledby="sc-intro-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{sc.intro.eyebrow}
+			</p>
+			<div class="u3-intro-head">
+				<h2 id="sc-intro-title" class="svc-section-title" data-reveal>{sc.intro.title}</h2>
+				<div class="u3-intro-copy" data-reveal>
+					<p>{sc.intro.body}</p>
+					<p>{sc.intro.bodyExact}</p>
+				</div>
+			</div>
+			<ul class="u3-pillar-grid sc-how-grid">
+				{
+					sc.intro.pillars.map((item) => (
+						<li data-reveal>
+							<img class="sc-how-icon" src={item.icon} alt="" width="40" height="40" loading="lazy" decoding="async" />
+							<strong>{item.label}</strong>
+							<span>{item.body}</span>
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+
+
+	{/* 03 — Services — Figma master pillars */}
+	<section class="svc-band svc-band-light sc-master" aria-labelledby="sc-services-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label sc-master-eyebrow">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{sc.services.eyebrow}
+			</p>
+			<h2 id="sc-services-title" class="svc-section-title" data-reveal>{sc.services.title}</h2>
+			<p class="svc-lead" data-reveal>{sc.services.lead}</p>
+			<ul class="sc-master-list">
+				{
+					sc.services.pillars.map((pillar) => (
+						<li class="sc-master-row" data-reveal>
+							<div class="sc-master-copy">
+								<img class="sc-master-icon" src={pillar.icon} alt="" width="48" height="48" loading="lazy" decoding="async" />
+								<h3>{pillar.title}</h3>
+								<p>{pillar.body}</p>
+							</div>
+							<ul class="sc-master-points">
+								{pillar.points.map((point) => (
+									<li>{point}</li>
+								))}
+							</ul>
+						</li>
+					))
+				}
+			</ul>
+			<p class="svc-cta-row">
+				<a class="svc-pill svc-pill-light" href={sc.services.cta.href}>{sc.services.cta.label}</a>
+			</p>
+		</div>
+	</section>
+
+	{/* Spatial product design — Figma */}
+	<section class="svc-band svc-band-light sc-design" aria-labelledby="sc-design-title">
+		<div class="svc-wrap sc-design-grid">
+			<div class="sc-design-copy" data-reveal>
+				<p class="svc-use-label">
+					<span class="svc-use-arrow" aria-hidden="true">→</span>
+					{sc.productDesign.eyebrow}
+				</p>
+				<h2 id="sc-design-title" class="svc-section-title">{sc.productDesign.title}</h2>
+				<p class="svc-lead">{sc.productDesign.body}</p>
+				<ul class="sc-design-points">
+					{
+						sc.productDesign.points.map((point) => (
+							<li>{point}</li>
+						))
+					}
+				</ul>
+				<p class="svc-cta-row">
+					<a class="svc-pill svc-pill-light" href={sc.productDesign.cta.href}>{sc.productDesign.cta.label}</a>
+				</p>
+			</div>
+			<figure class="sc-design-media" data-reveal>
+				<img
+					src={sc.productDesign.image}
+					alt={sc.productDesign.imageAlt}
+					width="1200"
+					height="900"
+					loading="lazy"
+					decoding="async"
+				/>
+			</figure>
+		</div>
+	</section>
+
+	{/* Enterprise / What you can build — Figma */}
+	<section class="svc-band svc-band-light sc-enterprise" aria-labelledby="sc-app-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{sc.applications.eyebrow}
+			</p>
+			<h2 id="sc-app-title" class="svc-section-title" data-reveal>{sc.applications.title}</h2>
+			<p class="svc-lead" data-reveal>{sc.applications.lead}</p>
+			<p class="sc-enterprise-note" data-reveal>{sc.applications.note}</p>
+			<ul class="sc-enterprise-list">
+				{
+					sc.applications.items.map((item, index) => (
+						<li class:list={['sc-enterprise-card', index % 2 === 1 && 'is-reverse']} data-reveal>
+							<div class="sc-enterprise-copy">
+								<p class="sc-enterprise-tag">{item.tag}</p>
+								<h3>{item.title}</h3>
+								<p>{item.body}</p>
+								{item.detail ? <p class="sc-enterprise-detail">{item.detail}</p> : null}
+								<p class="sc-enterprise-evaluate">{item.evaluate}</p>
+							</div>
+							<figure class="sc-enterprise-media">
+								<img
+									src={item.image}
+									alt={item.imageAlt}
+									width="1920"
+									height="1080"
+									loading="lazy"
+									decoding="async"
+								/>
+							</figure>
+						</li>
+					))
+				}
+			</ul>
+			<p class="svc-cta-row">
+				<a class="svc-pill svc-pill-light" href={sc.applications.cta.href}>{sc.applications.cta.label}</a>
+			</p>
+		</div>
+	</section>
+
+	{/* Platform & Engine */}
+	<section class="svc-band svc-band-dark u3-engine-band" aria-labelledby="sc-stack-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{sc.stack.eyebrow}
+			</p>
+			<h2 id="sc-stack-title" class="svc-section-title" data-reveal>{sc.stack.title}</h2>
+			<p class="svc-lead" data-reveal>{sc.stack.lead}</p>
+			<ul class="u3-engine-features">
+				{
+					sc.stack.features.map((item) => (
+						<li data-reveal>
+							<img class="u3-engine-icon" src={item.icon} alt="" width="40" height="40" loading="lazy" decoding="async" />
+							<strong>{item.title}</strong>
+							<span>{item.body}</span>
+						</li>
+					))
+				}
+			</ul>
+			<h3 class="u3-platforms-title" data-reveal>{sc.stack.platformsTitle}</h3>
+			<dl class="u3-platforms-list">
+				{
+					sc.stack.platforms.map((item) => (
+						<div class="u3-platform-row" data-reveal>
+							<dt>{item.name}</dt>
+							<dd>{item.body}</dd>
+						</div>
+					))
+				}
+			</dl>
+			<p class="u3-platforms-note" data-reveal>{sc.stack.note}</p>
+		</div>
+	</section>
+
+	{/* Mid CTA */}
+	<section class="svc-band svc-band-light xr-mid-cta" aria-labelledby="sc-mid-cta-title">
+		<div class="svc-wrap xr-mid-cta-inner" data-reveal>
+			<div>
+				<h2 id="sc-mid-cta-title">{sc.midCta.title}</h2>
+				<p>{sc.midCta.body}</p>
+			</div>
+			<p class="svc-cta-row xr-mid-cta-actions">
+				<a class="svc-pill svc-pill-light xr-mid-cta-btn" href={sc.midCta.cta.href}>{sc.midCta.cta.label}</a>
+			</p>
+		</div>
+	</section>
+
+	{/* 05 — Industries */}
+	<section class="svc-band svc-band-light" aria-labelledby="sc-ind-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{sc.industries.eyebrow}
+			</p>
+			<h2 id="sc-ind-title" class="svc-section-title" data-reveal>{sc.industries.title}</h2>
+			<p class="svc-lead" data-reveal>{sc.industries.lead}</p>
+			<div class="u3-industries" data-sc-industries data-reveal>
+				<div class="u3-industries-nav" role="tablist" aria-label="Industries">
+					{
+						sc.industries.items.map((item, index) => (
+							<button
+								type="button"
+								class:list={['u3-industries-tab', index === 0 && 'is-active']}
+								id={`sc-ind-tab-${item.id}`}
+								role="tab"
+								aria-selected={index === 0 ? 'true' : 'false'}
+								aria-controls={`sc-ind-panel-${item.id}`}
+								tabindex={index === 0 ? 0 : -1}
+								data-sc-ind-tab={item.id}
+							>
+								<img src={item.icon} alt="" width="28" height="28" loading="lazy" decoding="async" />
+								<span>{item.title}</span>
+							</button>
+						))
+					}
+				</div>
+				<div class="u3-industries-panels">
+					{
+						sc.industries.items.map((item, index) => {
+							const parts = item.body.split(item.emphasis);
+							return (
+								<div
+									class:list={['u3-industries-panel', index === 0 && 'is-active']}
+									id={`sc-ind-panel-${item.id}`}
+									role="tabpanel"
+									aria-labelledby={`sc-ind-tab-${item.id}`}
+									hidden={index !== 0}
+									data-sc-ind-panel={item.id}
+								>
+									<p>
+										{parts.length === 2 ? (
+											<>
+												{parts[0]}
+												<strong class="u3-industries-emphasis">{item.emphasis}</strong>
+												{parts[1]}
+											</>
+										) : (
+											item.body
+										)}
+									</p>
+									<ul>
+										{item.points.map((point) => (
+											<li>{point}</li>
+										))}
+									</ul>
+								</div>
+							);
+						})
+					}
+				</div>
+			</div>
+		</div>
+	</section>
+
+	{/* Technical Foundation */}
+	<section class="svc-band svc-band-dark u3-foundation-band" aria-labelledby="sc-foundation-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{sc.foundation.eyebrow}
+			</p>
+			<h2 id="sc-foundation-title" class="svc-section-title" data-reveal>{sc.foundation.title}</h2>
+			<p class="svc-lead" data-reveal>{sc.foundation.lead}</p>
+			<ul class="u3-foundation-cards">
+				{
+					sc.foundation.cards.map((item, index) => (
+						<li data-reveal>
+							<span class="u3-foundation-num">{String(index + 1).padStart(2, '0')}</span>
+							<strong>{item.title}</strong>
+							<span>{item.body}</span>
+							{item.points.length > 0 && (
+								<ul class="u3-foundation-points">
+									{item.points.map((point) => (
+										<li>{point}</li>
+									))}
+								</ul>
+							)}
+						</li>
+					))
+				}
+			</ul>
+			<p class="svc-use-label u3-foundation-stack-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{sc.foundation.stackEyebrow}
+			</p>
+			<h3 class="u3-foundation-stack-title" data-reveal>{sc.foundation.stackTitle}</h3>
+			<ul class="u3-foundation-stack">
+				{
+					sc.foundation.stack.map((item) => (
+						<li data-reveal>
+							<img src={item.icon} alt="" width="48" height="48" loading="lazy" decoding="async" />
+							<strong>{item.name}</strong>
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+
+	{/* Delivery accordion */}
+	<section class="svc-band svc-band-dark svc-services" aria-labelledby="sc-deliver-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{sc.deliver.eyebrow}
+			</p>
+			<div class="svc-services-head">
+				<h2 id="sc-deliver-title" class="svc-giant" data-reveal>{sc.deliver.title}</h2>
+			</div>
+			<p class="svc-lead" data-reveal>{sc.deliver.lead}</p>
+			<div class="svc-acc">
+				{
+					sc.deliver.items.map((step, index) => (
+						<details name="sc-deliver" open={index === 0}>
+							<summary>
+								<span class="svc-num">{String(index + 1).padStart(2, '0')}</span>
+								<span class="svc-acc-title">{step.title}</span>
+								<span class="svc-toggle" aria-hidden="true"></span>
+							</summary>
+							<div class="svc-acc-body">
+								<p>{step.body}</p>
+							</div>
+						</details>
+					))
+				}
+			</div>
+			<p class="svc-cta-row">
+				<a class="svc-pill svc-pill-light" href={sc.deliver.cta.href}>{sc.deliver.cta.label}</a>
+			</p>
+		</div>
+	</section>
+
+	{/* Project Planning — Figma 09 */}
+	<section class="svc-band svc-band-light u3-planning-band" aria-labelledby="sc-planning-title">
+		<div class="svc-wrap">
+			<div class="u3-planning-discovery-copy" data-reveal>
+				<h2 class="u3-planning-discovery-title">{sc.planning.discovery.title}</h2>
+				<p class="svc-cta-row">
+					<a class="svc-pill svc-pill-light xr-mid-cta-btn" href={sc.planning.discovery.cta.href}>
+						{sc.planning.discovery.cta.label}
+					</a>
+				</p>
+			</div>
+
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{sc.planning.eyebrow}
+			</p>
+			<h2 id="sc-planning-title" class="svc-section-title" data-reveal>{sc.planning.title}</h2>
+			<p class="svc-lead" data-reveal>{sc.planning.lead}</p>
+			<ul class="u3-planning-rows">
+				{
+					sc.planning.items.map((item) => (
+						<li data-reveal>
+							<strong class="u3-planning-row-title">{item.title}</strong>
+							<span class="u3-planning-row-body">{item.body}</span>
+							<span class="u3-planning-row-tag">{item.tag}</span>
+						</li>
+					))
+				}
+			</ul>
+			<p class="svc-cta-row">
+				<a class="svc-pill svc-pill-light xr-mid-cta-btn" href={sc.planning.cta.href}>{sc.planning.cta.label}</a>
+			</p>
+		</div>
+	</section>
+
+	{/* Why Choose Us — Figma 10 */}
+	<section class="svc-band svc-band-dark u3-why-band" aria-labelledby="sc-why-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{sc.why.eyebrow}
+			</p>
+			<h2 id="sc-why-title" class="svc-section-title" data-reveal>{sc.why.title}</h2>
+			<p class="svc-lead" data-reveal>{sc.why.lead}</p>
+			<ul class="vp-related-grid u3-why-grid">
+				{
+					sc.why.items.map((item) => (
+						<li>
+							<article class="vp-related-card u3-why-card" data-reveal>
+								<span class="vp-related-plus" aria-hidden="true">+</span>
+								<span class="vp-related-copy">
+									<strong>{item.title}</strong>
+									<em>{item.body}</em>
+								</span>
+							</article>
+						</li>
+					))
+				}
+			</ul>
+			<p class="svc-cta-row">
+				<a class="svc-pill svc-pill-light" href={sc.why.cta.href}>{sc.why.cta.label}</a>
+			</p>
+		</div>
+	</section>
+
+	{/* FAQs */}
+	<section class="svc-band svc-band-light svc-faq-band" aria-labelledby="sc-faq-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				FAQs
+			</p>
+			<h2 id="sc-faq-title" class="svc-giant svc-giant-dark" data-reveal>Spatial computing questions, answered</h2>
+			<p class="svc-faq-lead">{sc.faqLead}</p>
+			<div class="svc-faq">
+				{
+					page.faqs.map((faq) => (
+						<details>
+							<summary>
+								<span>{faq.question}</span>
+								<span class="svc-faq-toggle" aria-hidden="true"></span>
+							</summary>
+							<p>{faq.answer}</p>
+						</details>
+					))
+				}
+			</div>
+		</div>
+	</section>
+
+	<section class="svc-clients" aria-labelledby="sc-clients-title">
+		<div class="svc-wrap">
+			<div class="svc-clients-head" data-reveal>
+				<p class="svc-use-label">
+					<span class="svc-use-arrow" aria-hidden="true">→</span>
+					Selected clients
+				</p>
+				<div>
+					<h2 id="sc-clients-title" class="svc-clients-copy">
+						From spatial product design to enterprise workflows, EuphoriaXR builds immersive experiences teams can ship and maintain.
+					</h2>
+					<p class="svc-clients-names">
+						Teams we have worked with include{' '}
+						{clientNames.map((name, index) => (
+							<>
+								<strong>{name}</strong>
+								{index < clientNames.length - 2 ? ', ' : index === clientNames.length - 2 ? ' and ' : '.'}
+							</>
+						))}
+					</p>
+				</div>
+			</div>
+			<ul class="svc-logo-grid">
+				{
+					clientLogos.map((logo) => (
+						<li>
+							<img src={logo.src} alt={logo.name} width={logo.width} height={logo.height} loading="lazy" decoding="async" />
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+
+	<section class="svc-band svc-band-dark svc-talk" aria-labelledby="sc-talk-title">
+		<div class="svc-wrap svc-talk-grid">
+			<div class="cx-panel">
+				<p class="svc-form-title">Ready to <span>build?</span></p>
+				<ContactForm layout="panel" />
+			</div>
+			<div>
+				<p class="svc-use-label">
+					<span class="svc-use-arrow" aria-hidden="true">→</span>
+					Start a project
+				</p>
+				<h2 id="sc-talk-title" class="svc-talk-heading">{sc.talk.title}</h2>
+				<p class="svc-talk-sub">
+					<span>{sc.talk.subBefore}</span>
+					{sc.talk.subAfter}
+				</p>
+				<ul class="svc-perks">
+					{talkBenefits.map((item) => (
+						<li>{item.title}</li>
+					))}
+				</ul>
+			</div>
+		</div>
+	</section>
+
+	<div class="svc-edge-blur" data-svc-edge-blur aria-hidden="true">
+		{
+			Array.from({ length: 4 }, (_, i) => (
+				<div class="svc-edge-blur__layer" style={`--i:${i};--n:4`} />
+			))
+		}
+	</div>
+</div>
+
+<script>
+	function bindProgress() {
+		const bar = document.querySelector<HTMLElement>('[data-svc-progress]');
+		if (!bar || bar.dataset.bound === 'true') return;
+		bar.dataset.bound = 'true';
+		const paint = () => {
+			const height = document.documentElement.scrollHeight - window.innerHeight;
+			const progress = height > 0 ? window.scrollY / height : 0;
+			bar.style.transform = `scaleX(${progress})`;
+		};
+		paint();
+		window.addEventListener('scroll', paint, { passive: true });
+	}
+
+	function pinEdgeBlur() {
+		const blur = document.querySelector<HTMLElement>('[data-svc-edge-blur]');
+		if (!blur) return;
+		if (blur.dataset.pinned !== 'true') {
+			document.body.appendChild(blur);
+			blur.dataset.pinned = 'true';
+		}
+	}
+
+	function mountIndustries() {
+		const root = document.querySelector<HTMLElement>('[data-sc-industries]');
+		if (!root || root.dataset.bound === 'true') return;
+		root.dataset.bound = 'true';
+		const tabs = Array.from(root.querySelectorAll<HTMLButtonElement>('[data-sc-ind-tab]'));
+		const panels = Array.from(root.querySelectorAll<HTMLElement>('[data-sc-ind-panel]'));
+
+		const activate = (id: string) => {
+			tabs.forEach((tab) => {
+				const active = tab.dataset.scIndTab === id;
+				tab.classList.toggle('is-active', active);
+				tab.setAttribute('aria-selected', active ? 'true' : 'false');
+				tab.tabIndex = active ? 0 : -1;
+			});
+			panels.forEach((panel) => {
+				const active = panel.dataset.scIndPanel === id;
+				panel.classList.toggle('is-active', active);
+				panel.hidden = !active;
+			});
+		};
+
+		tabs.forEach((tab, index) => {
+			tab.addEventListener('click', () => activate(tab.dataset.scIndTab || ''));
+			tab.addEventListener('keydown', (event) => {
+				if (event.key !== 'ArrowDown' && event.key !== 'ArrowUp' && event.key !== 'Home' && event.key !== 'End') return;
+				event.preventDefault();
+				let next = index;
+				if (event.key === 'ArrowDown') next = (index + 1) % tabs.length;
+				if (event.key === 'ArrowUp') next = (index - 1 + tabs.length) % tabs.length;
+				if (event.key === 'Home') next = 0;
+				if (event.key === 'End') next = tabs.length - 1;
+				tabs[next]?.focus();
+				activate(tabs[next]?.dataset.scIndTab || '');
+			});
+		});
+	}
+
+	bindProgress();
+	pinEdgeBlur();
+	mountIndustries();
+	document.addEventListener('astro:page-load', () => {
+		bindProgress();
+		pinEdgeBlur();
+		mountIndustries();
+	});
+</script>
