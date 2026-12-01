@@ -27,6 +27,7 @@
 - [Digital Twin development](https://euphoriaxr.com/services/digital-twin-development/): Connect physical assets, operational data and virtual models for simulation, monitoring and informed decisions.
 - [Unity 3D development](https://euphoriaxr.com/services/unity-3d-development/): Custom Unity applications, XR, simulations, games and digital twins shaped around your users and devices.
 - [Spatial computing](https://euphoriaxr.com/services/spatial-computing/): Spatial applications for intuitive 3D interactions, immersive workflows and connected digital products.
+- [Smart glasses app development](https://euphoriaxr.com/services/smart-glasses-app-development/): Hands-free applications for AI glasses, AR glasses and enterprise smart glasses workflows.
 
 ## Industries
 

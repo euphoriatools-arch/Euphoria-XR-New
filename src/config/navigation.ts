@@ -34,6 +34,7 @@ const serviceGroupDefs: GroupDef[] = [
 			'services/digital-twin-development',
 			'services/unity-3d-development',
 			'services/spatial-computing',
+			'services/smart-glasses-app-development',
 			'services/webar-development',
 			'services/virtual-reality-training',
 			'services/vr-simulators',

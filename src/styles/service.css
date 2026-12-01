@@ -3831,3 +3831,1250 @@ body:has(.svc) {
 		order: 1;
 	}
 }
+
+/* Smart Glasses — hero image flipped horizontally */
+.sg-hero .sg-hero-flip {
+	transform: scaleX(-1);
+}
+
+/* Smart Glasses — overview device strip (image 03) */
+.sg-device-media {
+	margin: 40px 0 0;
+	overflow: hidden;
+	border-radius: 24px;
+	background: #ecece8;
+}
+
+.sg-device-media img {
+	display: block;
+	width: 100%;
+	height: auto;
+	object-fit: contain;
+}
+
+/* Smart Glasses — device comparison table (Figma) */
+.sg-compare {
+	padding-top: 12px;
+}
+
+.sg-compare-title {
+	margin: 0;
+	max-width: 28ch;
+	color: #111;
+	font-size: clamp(1.35rem, 2.4vw, 1.85rem);
+	font-weight: 700;
+	letter-spacing: -0.04em;
+	line-height: 1.2;
+}
+
+.sg-compare-wrap {
+	margin-top: 28px;
+	border-radius: 16px;
+}
+
+.sg-compare-table thead th {
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	font-size: 12px;
+}
+
+.sg-compare-table tbody th {
+	background: #f0f0f0;
+}
+
+.sg-compare-table tbody tr:nth-child(odd) td {
+	background: #f7f7f7;
+}
+
+.sg-compare-table tbody tr:nth-child(even) td {
+	background: #fff;
+}
+
+.sg-compare-note {
+	margin: 18px 0 0;
+	max-width: 62ch;
+	color: rgba(0, 0, 0, 0.55);
+	font-size: 14px;
+	line-height: 1.5;
+}
+
+/* Smart Glasses — dark services rows (Spatial master pattern + Figma) */
+
+
+.sg-services-head {
+	display: grid;
+	gap: 18px;
+}
+
+.sg-services-head .svc-section-title {
+	max-width: 16ch;
+	color: #fff;
+	font-size: clamp(2rem, 4vw, 3.1rem);
+	line-height: 1.05;
+	letter-spacing: -0.045em;
+}
+
+.sg-services-lead {
+	margin: 0;
+	max-width: 42ch;
+	color: rgba(255, 255, 255, 0.62);
+	font-size: 16px;
+	line-height: 1.55;
+}
+
+.sg-services-list {
+	list-style: none;
+	margin: 48px 0 0;
+	padding: 0;
+	display: grid;
+	gap: 0;
+}
+
+.sg-services-row {
+	display: grid;
+	gap: 22px;
+	padding: 36px 0;
+	border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.sg-services-row:last-child {
+	border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.sg-services-copy {
+	display: grid;
+	gap: 12px;
+	align-content: start;
+}
+
+.sg-services-icon {
+	width: 48px;
+	height: 48px;
+	object-fit: contain;
+	border-radius: 10px;
+}
+
+.sg-services-copy h3 {
+	margin: 0;
+	color: #fff;
+	font-size: clamp(1.25rem, 2.2vw, 1.55rem);
+	font-weight: 700;
+	letter-spacing: -0.03em;
+	line-height: 1.2;
+}
+
+.sg-services-copy p {
+	margin: 0;
+	max-width: 38ch;
+	color: rgba(255, 255, 255, 0.62);
+	font-size: 16px;
+	line-height: 1.5;
+}
+
+.sg-services-points {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	gap: 12px 28px;
+}
+
+.sg-services-points li {
+	position: relative;
+	padding-left: 18px;
+	color: rgba(255, 255, 255, 0.72);
+	font-size: 15px;
+	line-height: 1.45;
+}
+
+.sg-services-points li::before {
+	content: '';
+	position: absolute;
+	left: 0;
+	top: 0.55em;
+	width: 7px;
+	height: 7px;
+	border-radius: 50%;
+	background: var(--svc-red, #ff253d);
+}
+
+.sg-services-cta {
+	justify-content: flex-start;
+	margin-top: 40px !important;
+}
+
+.sg-services-cta .svc-pill {
+	border-radius: 10px;
+	padding: 14px 22px;
+	font-size: 15px;
+}
+
+@media (min-width: 720px) {
+	.sg-services-points {
+		grid-template-columns: 1fr 1fr;
+	}
+}
+
+@media (min-width: 960px) {
+	.sg-services-head {
+		grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+		gap: 64px;
+		align-items: start;
+	}
+
+	.sg-services-lead {
+		padding-top: 12px;
+	}
+
+	.sg-services-list {
+		margin-top: 56px;
+	}
+
+	.sg-services-row {
+		grid-template-columns: minmax(240px, 0.85fr) minmax(0, 1.15fr);
+		gap: 48px;
+		padding: 44px 0;
+		align-items: start;
+	}
+}
+
+/* Smart Glasses — AI glasses capability section (Figma) */
+.sg-ai.svc-band-light {
+	background: #f2f1ee;
+}
+
+
+
+.sg-ai-head {
+	display: grid;
+	gap: 18px;
+}
+
+.sg-ai-head .svc-section-title {
+	max-width: 16ch;
+	font-size: clamp(2.1rem, 4.4vw, 3.4rem);
+	line-height: 1.02;
+	letter-spacing: -0.05em;
+}
+
+.sg-ai-lead {
+	margin: 0;
+	max-width: 40ch;
+	color: rgba(0, 0, 0, 0.58);
+	font-size: 16px;
+	line-height: 1.55;
+}
+
+.sg-ai-grid {
+	display: grid;
+	gap: 32px;
+	margin-top: 44px;
+	align-items: start;
+}
+
+.sg-ai-media-col {
+	display: flex;
+	flex-direction: column;
+	min-height: 0;
+	height: 100%;
+}
+
+.sg-ai-media {
+	margin: 0;
+	overflow: hidden;
+	border-radius: 14px;
+	background: #e8e6e1;
+	aspect-ratio: 4 / 5;
+}
+
+.sg-ai-media img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	object-position: center 20%;
+}
+
+.sg-ai-features {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	gap: 26px 40px;
+}
+
+.sg-ai-features li {
+	display: grid;
+	gap: 4px;
+	align-content: start;
+}
+
+.sg-ai-features strong {
+	color: #111;
+	font-size: 16px;
+	font-weight: 700;
+	letter-spacing: -0.02em;
+	line-height: 1.25;
+}
+
+.sg-ai-features span {
+	color: rgba(0, 0, 0, 0.55);
+	font-size: 14px;
+	line-height: 1.45;
+}
+
+.sg-ai-cta {
+	justify-content: flex-start;
+	margin-top: 32px !important;
+}
+
+.sg-ai-cta .svc-pill {
+	border-radius: 10px;
+	padding: 14px 22px;
+	font-size: 15px;
+}
+
+@media (min-width: 720px) {
+	.sg-ai-features {
+		grid-template-columns: 1fr 1fr;
+	}
+}
+
+@media (min-width: 960px) {
+	.sg-ai-head {
+		grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+		gap: 64px;
+		align-items: start;
+	}
+
+	.sg-ai-lead {
+		padding-top: 10px;
+	}
+
+	.sg-ai-grid {
+		grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+		gap: 64px;
+		margin-top: 48px;
+		align-items: stretch;
+	}
+
+	.sg-ai-media {
+		flex: 1 1 auto;
+		aspect-ratio: auto;
+		min-height: 420px;
+	}
+
+	.sg-ai-features-col {
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		height: 100%;
+		gap: 28px;
+	}
+
+	.sg-ai-cta {
+		margin-top: 0 !important;
+		padding-top: 0;
+	}
+}
+
+/* Smart Glasses — AR glasses section (Figma) */
+.sg-ar-grid {
+	display: grid;
+	gap: 36px;
+	align-items: center;
+}
+
+
+
+.sg-ar-copy .svc-section-title {
+	max-width: 18ch;
+	color: #fff;
+	font-size: clamp(2rem, 4vw, 3.1rem);
+	line-height: 1.05;
+	letter-spacing: -0.045em;
+}
+
+.sg-ar-lead {
+	margin: 18px 0 0;
+	max-width: 42ch;
+	color: rgba(255, 255, 255, 0.62);
+	font-size: 16px;
+	line-height: 1.55;
+}
+
+.sg-ar-points {
+	list-style: none;
+	margin: 28px 0 0;
+	padding: 0;
+	display: grid;
+	gap: 14px;
+}
+
+.sg-ar-points li {
+	position: relative;
+	padding-left: 18px;
+	color: rgba(255, 255, 255, 0.88);
+	font-size: 16px;
+	line-height: 1.45;
+}
+
+.sg-ar-points li::before {
+	content: '';
+	position: absolute;
+	left: 0;
+	top: 0.55em;
+	width: 7px;
+	height: 7px;
+	border-radius: 50%;
+	background: var(--svc-red, #ff253d);
+}
+
+.sg-ar-link-wrap {
+	margin: 26px 0 0;
+}
+
+.sg-ar.svc-band-dark a.sg-ar-link {
+	color: var(--svc-red, #ff253d);
+	font-size: 15px;
+	font-weight: 650;
+	text-decoration: none;
+}
+
+.sg-ar.svc-band-dark a.sg-ar-link:hover,
+.sg-ar.svc-band-dark a.sg-ar-link:focus-visible {
+	opacity: 0.85;
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+.sg-ar-cta {
+	justify-content: flex-start;
+	margin-top: 22px !important;
+}
+
+.sg-ar-cta .svc-pill {
+	border-radius: 10px;
+	padding: 14px 22px;
+	font-size: 15px;
+}
+
+.sg-ar-media {
+	margin: 0;
+	overflow: hidden;
+	border-radius: 16px;
+	background: #1a1a1a;
+}
+
+.sg-ar-media img {
+	display: block;
+	width: 100%;
+	height: auto;
+	aspect-ratio: 4 / 3;
+	object-fit: cover;
+	object-position: center 35%;
+}
+
+.sg-ar-note {
+	margin: 28px 0 0;
+	max-width: 52ch;
+	color: rgba(255, 255, 255, 0.42);
+	font-size: 13px;
+	line-height: 1.5;
+}
+
+@media (min-width: 960px) {
+	.sg-ar-grid {
+		grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+		gap: 56px;
+		align-items: center;
+	}
+
+	.sg-ar-note {
+		margin-top: 36px;
+	}
+}
+
+/* Smart Glasses — engineering capabilities (Figma) */
+.sg-engineering.svc-band-light {
+	background: #fff;
+}
+
+
+
+.sg-eng-head {
+	display: grid;
+	gap: 18px;
+}
+
+.sg-eng-head .svc-section-title {
+	max-width: 14ch;
+	font-size: clamp(2rem, 4vw, 3.1rem);
+	line-height: 1.05;
+	letter-spacing: -0.045em;
+}
+
+.sg-eng-lead {
+	margin: 0;
+	max-width: 38ch;
+	color: rgba(0, 0, 0, 0.58);
+	font-size: 16px;
+	line-height: 1.55;
+}
+
+.sg-eng-grid {
+	list-style: none;
+	margin: 48px 0 0;
+	padding: 0;
+	display: grid;
+	gap: 36px 28px;
+}
+
+.sg-eng-grid li {
+	display: grid;
+	gap: 10px;
+	align-content: start;
+}
+
+.sg-eng-icon {
+	width: 48px;
+	height: 48px;
+	object-fit: contain;
+	border-radius: 10px;
+}
+
+.sg-eng-grid strong {
+	color: #111;
+	font-size: 17px;
+	font-weight: 700;
+	letter-spacing: -0.02em;
+	line-height: 1.25;
+}
+
+.sg-eng-grid span {
+	max-width: 32ch;
+	color: rgba(0, 0, 0, 0.55);
+	font-size: 15px;
+	line-height: 1.5;
+}
+
+.sg-eng-note {
+	margin: 48px 0 0;
+	padding-top: 28px;
+	border-top: 1px solid rgba(0, 0, 0, 0.1);
+	max-width: 62ch;
+	color: #1f3a5f;
+	font-size: 16px;
+	font-weight: 550;
+	line-height: 1.55;
+}
+
+@media (min-width: 720px) {
+	.sg-eng-grid {
+		grid-template-columns: 1fr 1fr;
+		gap: 40px 36px;
+	}
+}
+
+@media (min-width: 960px) {
+	.sg-eng-head {
+		grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+		gap: 64px;
+		align-items: start;
+	}
+
+	.sg-eng-lead {
+		padding-top: 12px;
+	}
+
+	.sg-eng-grid {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: 48px 40px;
+		margin-top: 56px;
+	}
+}
+
+/* Smart Glasses — enterprise solutions grid (Figma) */
+.sg-solutions.svc-band-light {
+	background: #f2f1ee;
+}
+
+
+
+.sg-solutions-head {
+	display: grid;
+	gap: 18px;
+}
+
+.sg-solutions-head .svc-section-title {
+	max-width: 12ch;
+	font-size: clamp(2rem, 4vw, 3.1rem);
+	line-height: 1.05;
+	letter-spacing: -0.045em;
+}
+
+.sg-solutions-lead {
+	margin: 0;
+	max-width: 40ch;
+	color: rgba(0, 0, 0, 0.58);
+	font-size: 16px;
+	line-height: 1.55;
+}
+
+.sg-solutions-grid {
+	list-style: none;
+	margin: 48px 0 0;
+	padding: 0;
+	display: grid;
+	gap: 40px 28px;
+}
+
+.sg-solutions-grid li {
+	display: grid;
+	gap: 12px;
+	align-content: start;
+}
+
+.sg-solutions-media {
+	margin: 0 0 6px;
+	overflow: hidden;
+	border-radius: 14px;
+	background: #e4e2dd;
+}
+
+.sg-solutions-media img {
+	display: block;
+	width: 100%;
+	height: auto;
+	aspect-ratio: 4 / 3;
+	object-fit: cover;
+}
+
+.sg-solutions-tag {
+	margin: 0;
+	color: var(--svc-red, #ff253d);
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+}
+
+.sg-solutions-grid h3 {
+	margin: 0;
+	color: #111;
+	font-size: clamp(1.15rem, 1.8vw, 1.4rem);
+	font-weight: 700;
+	letter-spacing: -0.03em;
+	line-height: 1.2;
+}
+
+.sg-solutions-body {
+	margin: 0;
+	color: rgba(0, 0, 0, 0.58);
+	font-size: 15px;
+	line-height: 1.5;
+}
+
+.sg-solutions-evaluate {
+	margin: 2px 0 0;
+	color: #1f3a5f;
+	font-size: 14px;
+	font-weight: 550;
+	line-height: 1.45;
+}
+
+.sg-solutions-note {
+	margin: 40px 0 0;
+	max-width: 58ch;
+	color: rgba(0, 0, 0, 0.45);
+	font-size: 13px;
+	line-height: 1.5;
+}
+
+.sg-solutions-cta {
+	justify-content: flex-start;
+	margin-top: 28px !important;
+}
+
+.sg-solutions-cta .svc-pill {
+	border-radius: 10px;
+	padding: 14px 22px;
+	font-size: 15px;
+}
+
+@media (min-width: 720px) {
+	.sg-solutions-grid {
+		grid-template-columns: 1fr 1fr;
+		gap: 44px 28px;
+	}
+}
+
+@media (min-width: 960px) {
+	.sg-solutions-head {
+		grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+		gap: 64px;
+		align-items: start;
+	}
+
+	.sg-solutions-lead {
+		padding-top: 12px;
+	}
+
+	.sg-solutions-grid {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: 48px 32px;
+		margin-top: 56px;
+	}
+}
+
+/* Smart Glasses — device ecosystem table (Figma, dark) */
+
+
+.sg-eco-head {
+	display: grid;
+	gap: 18px;
+}
+
+.sg-eco-head .svc-section-title {
+	max-width: 16ch;
+	color: #fff;
+	font-size: clamp(2rem, 4vw, 3.1rem);
+	line-height: 1.05;
+	letter-spacing: -0.045em;
+}
+
+.sg-eco-lead {
+	margin: 0;
+	max-width: 40ch;
+	color: rgba(255, 255, 255, 0.62);
+	font-size: 16px;
+	line-height: 1.55;
+}
+
+.sg-eco-wrap {
+	margin-top: 48px;
+	overflow-x: auto;
+	-webkit-overflow-scrolling: touch;
+}
+
+.sg-eco-table {
+	width: 100%;
+	min-width: 760px;
+	border-collapse: collapse;
+}
+
+.sg-eco-table thead th {
+	padding: 16px 22px;
+	background: #1a1a1a;
+	color: rgba(255, 255, 255, 0.9);
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	text-align: left;
+	border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.sg-eco-table tbody th,
+.sg-eco-table tbody td {
+	padding: 24px 22px;
+	vertical-align: top;
+	text-align: left;
+	border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.sg-eco-table tbody tr:nth-child(odd) th,
+.sg-eco-table tbody tr:nth-child(odd) td {
+	background: #0f0f0f;
+}
+
+.sg-eco-table tbody tr:nth-child(even) th,
+.sg-eco-table tbody tr:nth-child(even) td {
+	background: #141414;
+}
+
+.sg-eco-table tbody th {
+	font-weight: 400;
+}
+
+.sg-eco-num {
+	display: block;
+	margin-bottom: 6px;
+	color: var(--svc-red, #ff253d);
+	font-size: 13px;
+	font-weight: 700;
+	letter-spacing: 0.04em;
+}
+
+.sg-eco-device {
+	display: block;
+	color: #fff;
+	font-size: 16px;
+	font-weight: 700;
+	letter-spacing: -0.02em;
+	line-height: 1.3;
+}
+
+.sg-eco-experience,
+.sg-eco-feasibility {
+	margin: 0;
+	font-size: 15px;
+	line-height: 1.5;
+}
+
+.sg-eco-experience {
+	color: rgba(255, 255, 255, 0.82);
+}
+
+.sg-eco-tech {
+	margin: 8px 0 0;
+	color: #7eb8d4;
+	font-size: 14px;
+	font-weight: 650;
+	line-height: 1.45;
+}
+
+.sg-eco-feasibility {
+	color: rgba(255, 255, 255, 0.55);
+}
+
+.sg-eco.svc-band-dark a.sg-eco-link {
+	display: inline-block;
+	margin-top: 10px;
+	color: var(--svc-red, #ff253d);
+	font-size: 14px;
+	font-weight: 650;
+	text-decoration: none;
+}
+
+.sg-eco.svc-band-dark a.sg-eco-link:hover,
+.sg-eco.svc-band-dark a.sg-eco-link:focus-visible {
+	opacity: 0.85;
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+.sg-eco-note {
+	margin: 28px 0 0;
+	max-width: 68ch;
+	color: rgba(255, 255, 255, 0.42);
+	font-size: 13px;
+	line-height: 1.5;
+}
+
+@media (min-width: 960px) {
+	.sg-eco-head {
+		grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+		gap: 64px;
+		align-items: start;
+	}
+
+	.sg-eco-lead {
+		padding-top: 12px;
+	}
+
+	.sg-eco-table thead th:nth-child(1),
+	.sg-eco-table tbody th {
+		width: 28%;
+	}
+
+	.sg-eco-table thead th:nth-child(2),
+	.sg-eco-table tbody td:nth-child(2) {
+		width: 36%;
+	}
+}
+
+/* Smart Glasses — industries list (Figma) */
+.sg-industries.svc-band-light {
+	background: #fff;
+}
+
+
+
+.sg-ind-head {
+	display: grid;
+	gap: 18px;
+}
+
+.sg-ind-head .svc-section-title {
+	max-width: 16ch;
+	font-size: clamp(2rem, 4vw, 3.1rem);
+	line-height: 1.05;
+	letter-spacing: -0.045em;
+}
+
+.sg-ind-lead {
+	margin: 0;
+	max-width: 38ch;
+	color: rgba(0, 0, 0, 0.58);
+	font-size: 16px;
+	line-height: 1.55;
+}
+
+.sg-ind-grid {
+	list-style: none;
+	margin: 48px 0 0;
+	padding: 0;
+	display: grid;
+	gap: 28px 48px;
+}
+
+.sg-ind-grid li {
+	display: grid;
+	grid-template-columns: 36px minmax(0, 1fr);
+	gap: 4px 14px;
+	align-items: start;
+	padding-bottom: 28px;
+	border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.sg-ind-num {
+	grid-row: 1 / span 2;
+	padding-top: 2px;
+	color: var(--svc-red, #ff253d);
+	font-size: 14px;
+	font-weight: 700;
+	letter-spacing: 0.04em;
+	line-height: 1.3;
+}
+
+.sg-ind-grid strong {
+	color: #111;
+	font-size: 17px;
+	font-weight: 700;
+	letter-spacing: -0.02em;
+	line-height: 1.3;
+}
+
+.sg-ind-grid span:not(.sg-ind-num) {
+	color: rgba(0, 0, 0, 0.55);
+	font-size: 15px;
+	line-height: 1.45;
+}
+
+@media (min-width: 960px) {
+	.sg-ind-head {
+		grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+		gap: 64px;
+		align-items: start;
+	}
+
+	.sg-ind-lead {
+		padding-top: 12px;
+	}
+
+	.sg-ind-grid {
+		grid-template-columns: 1fr 1fr;
+		gap: 0 64px;
+		margin-top: 56px;
+	}
+
+	.sg-ind-grid li {
+		padding: 22px 0;
+	}
+}
+
+/* Smart Glasses — selected work (Figma) */
+
+
+.sg-work-head {
+	display: grid;
+	gap: 18px;
+	max-width: 52ch;
+}
+
+.sg-work-head .svc-section-title {
+	max-width: 16ch;
+	color: #fff;
+	font-size: clamp(2rem, 4vw, 3.1rem);
+	line-height: 1.05;
+	letter-spacing: -0.045em;
+}
+
+.sg-work-lead {
+	margin: 0;
+	color: rgba(255, 255, 255, 0.62);
+	font-size: 16px;
+	line-height: 1.55;
+}
+
+.sg-work-list {
+	list-style: none;
+	margin: 48px 0 0;
+	padding: 0;
+	border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.sg-work-row {
+	display: grid;
+	gap: 24px;
+	padding: 36px 0;
+	border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.sg-work-aside,
+.sg-work-copy {
+	display: grid;
+	gap: 10px;
+	align-content: start;
+}
+
+.sg-work-metric {
+	margin: 0;
+	color: var(--svc-red, #ff253d);
+	font-size: clamp(2.6rem, 5vw, 4rem);
+	font-weight: 700;
+	letter-spacing: -0.05em;
+	line-height: 1;
+}
+
+.sg-work-metric-title {
+	margin: 0;
+	color: #fff;
+	font-size: 18px;
+	font-weight: 700;
+	letter-spacing: -0.02em;
+	line-height: 1.25;
+}
+
+.sg-work-metric-note {
+	margin: 0;
+	max-width: 28ch;
+	color: rgba(255, 255, 255, 0.48);
+	font-size: 14px;
+	line-height: 1.45;
+}
+
+.sg-work-tag {
+	margin: 0;
+	color: var(--svc-red, #ff253d);
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+}
+
+.sg-work-aside h3,
+.sg-work-copy h3 {
+	margin: 0;
+	color: #fff;
+	font-size: clamp(1.25rem, 2vw, 1.55rem);
+	font-weight: 700;
+	letter-spacing: -0.03em;
+	line-height: 1.2;
+}
+
+.sg-work-copy p {
+	margin: 0;
+	max-width: 48ch;
+	color: rgba(255, 255, 255, 0.72);
+	font-size: 16px;
+	line-height: 1.55;
+}
+
+.sg-work.svc-band-dark a.sg-work-link {
+	color: var(--svc-red, #ff253d);
+	font-size: 15px;
+	font-weight: 650;
+	text-decoration: none;
+}
+
+.sg-work.svc-band-dark a.sg-work-link:hover,
+.sg-work.svc-band-dark a.sg-work-link:focus-visible {
+	opacity: 0.85;
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+.sg-work-portfolio {
+	margin: 28px 0 0;
+}
+
+@media (min-width: 960px) {
+	.sg-work-list {
+		margin-top: 56px;
+	}
+
+	.sg-work-row {
+		grid-template-columns: minmax(220px, 0.85fr) minmax(0, 1.15fr);
+		gap: 48px;
+		padding: 44px 0;
+		align-items: start;
+	}
+}
+
+/* Smart Glasses — technology architecture (Figma) */
+.sg-architecture.svc-band-light {
+	background: #fff;
+}
+
+
+
+.sg-arch-head {
+	display: grid;
+	gap: 18px;
+	max-width: 54ch;
+}
+
+.sg-arch-head .svc-section-title {
+	max-width: 18ch;
+	font-size: clamp(2rem, 4vw, 3.1rem);
+	line-height: 1.05;
+	letter-spacing: -0.045em;
+}
+
+.sg-arch-lead {
+	margin: 0;
+	color: rgba(0, 0, 0, 0.58);
+	font-size: 16px;
+	line-height: 1.55;
+}
+
+.sg-arch-steps {
+	list-style: none;
+	margin: 48px 0 0;
+	padding: 0;
+	display: grid;
+	gap: 28px;
+	counter-reset: none;
+}
+
+.sg-arch-steps li {
+	display: grid;
+	gap: 12px;
+	align-content: start;
+}
+
+.sg-arch-num {
+	color: var(--svc-red, #ff253d);
+	font-size: 13px;
+	font-weight: 700;
+	letter-spacing: 0.04em;
+}
+
+.sg-arch-icon {
+	width: 48px;
+	height: 48px;
+	object-fit: contain;
+	border-radius: 10px;
+}
+
+.sg-arch-steps strong {
+	color: #111;
+	font-size: 17px;
+	font-weight: 700;
+	letter-spacing: -0.02em;
+	line-height: 1.25;
+}
+
+.sg-arch-steps span:not(.sg-arch-num) {
+	max-width: 22ch;
+	color: rgba(0, 0, 0, 0.55);
+	font-size: 15px;
+	line-height: 1.45;
+}
+
+.sg-arch-options {
+	margin-top: 48px;
+	padding-top: 36px;
+	border-top: 2px solid var(--svc-red, #ff253d);
+}
+
+.sg-arch-options-title {
+	margin: 0;
+	color: #111;
+	font-size: clamp(1.25rem, 2vw, 1.5rem);
+	font-weight: 700;
+	letter-spacing: -0.03em;
+}
+
+.sg-arch-options-grid {
+	list-style: none;
+	margin: 28px 0 0;
+	padding: 0;
+	display: grid;
+	gap: 24px;
+}
+
+.sg-arch-options-grid li {
+	display: grid;
+	gap: 8px;
+	align-content: start;
+}
+
+.sg-arch-options-grid strong {
+	color: #111;
+	font-size: 16px;
+	font-weight: 700;
+	letter-spacing: -0.02em;
+}
+
+.sg-arch-options-grid span {
+	max-width: 34ch;
+	color: rgba(0, 0, 0, 0.55);
+	font-size: 15px;
+	line-height: 1.5;
+}
+
+.sg-arch-note {
+	margin: 28px 0 0;
+	max-width: 58ch;
+	color: rgba(0, 0, 0, 0.45);
+	font-size: 13px;
+	line-height: 1.5;
+}
+
+@media (min-width: 720px) {
+	.sg-arch-steps {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: 28px 24px;
+	}
+
+	.sg-arch-options-grid {
+		grid-template-columns: 1fr 1fr;
+		gap: 28px;
+	}
+}
+
+@media (min-width: 1100px) {
+	.sg-arch-steps {
+		grid-template-columns: repeat(5, minmax(0, 1fr));
+		gap: 24px;
+		margin-top: 56px;
+	}
+
+	.sg-arch-options {
+		margin-top: 56px;
+		padding-top: 40px;
+	}
+
+	.sg-arch-options-grid {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: 40px;
+	}
+}
+
+/* Smart Glasses — delivery process (Vision Pro services accordion) */
+
+
+.sg-delivery .svc-acc-body .sg-del-deliverable {
+	margin-top: 10px;
+	color: #9db8d4;
+	font-size: 15px;
+	font-weight: 650;
+	line-height: 1.4;
+}
+
+/* Smart Glasses — related XR services 3x3 */
+.sg-related .svc-section-title {
+	max-width: 12ch;
+	color: #fff;
+	font-size: clamp(2.4rem, 5vw, 4.2rem);
+	line-height: 0.98;
+	letter-spacing: -0.05em;
+}
+
+.sg-related .vp-related-grid {
+	margin-top: 48px;
+}
+

@@ -8,6 +8,7 @@ import ExtendedRealityPage from '../components/service/ExtendedRealityPage.astro
 import DigitalTwinPage from '../components/service/DigitalTwinPage.astro';
 import Unity3dPage from '../components/service/Unity3dPage.astro';
 import SpatialComputingPage from '../components/service/SpatialComputingPage.astro';
+import SmartGlassesPage from '../components/service/SmartGlassesPage.astro';
 import BlogArticle from '../components/blog/BlogArticle.astro';
 import { marketingPages } from '../data/pages';
 import { isVisionProPage } from '../data/visionProPage';
@@ -17,6 +18,7 @@ import { isExtendedRealityPage } from '../data/extendedRealityPage';
 import { isDigitalTwinPage } from '../data/digitalTwinPage';
 import { isUnity3dPage } from '../data/unity3dPage';
 import { isSpatialComputingPage } from '../data/spatialComputingPage';
+import { isSmartGlassesPage } from '../data/smartGlassesPage';
 import { loadPosts } from '../lib/blog';
 import { absoluteUrl } from '../lib/urls';
 import { blogPostingSchema, breadcrumbSchema, serviceSchema } from '../lib/schema';
@@ -111,6 +113,8 @@ const crumbs = post
 				<Unity3dPage page={page!} />
 			) : isSpatialComputingPage(page!.slug) ? (
 				<SpatialComputingPage page={page!} />
+			) : isSmartGlassesPage(page!.slug) ? (
+				<SmartGlassesPage page={page!} />
 			) : (
 				<ServicePage page={page!} />
 			)}

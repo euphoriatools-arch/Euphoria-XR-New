@@ -1826,4 +1826,127 @@ export const servicePages: MarketingPage[] = [
 			],
 		},
 	},
+	{
+		slug: 'services/smart-glasses-app-development',
+		kind: 'service',
+		h1: 'Smart Glasses App Development',
+		title: 'Smart Glasses App Development Company | EuphoriaXR',
+		description:
+			'Build smart glasses app development for AI glasses, AR glasses and enterprise wearables. Discuss hands-free smart glasses apps with Euphoria XR.',
+		summary:
+			'Hands-free applications for AI glasses, AR glasses and enterprise smart glasses workflows.',
+		navLabel: 'Smart glasses',
+		eyebrow: 'Wearables / Smart Glasses',
+		serviceType: 'Smart glasses app development',
+		image: 'lab',
+		intro: [
+			'EuphoriaXR is a smart glasses development company that designs and builds hands-free smart glasses apps for workplace and field workflows.',
+			'Our practice covers wearable app development, ai glasses app development, ar glasses app development and enterprise smart glasses delivery across supported devices.',
+		],
+		benefits: [
+			{ title: 'Workflow-first scoping', body: 'Define the job, environment and success measures before locking hardware.' },
+			{ title: 'Wearable UX craft', body: 'Design for glanceability, voice and limited input—not phone UI on a lens.' },
+			{ title: 'Hardware-aware engineering', body: 'Build within battery, sensor and thermal limits of target glasses.' },
+			{ title: 'Enterprise integrations', body: 'Connect apps to identity, work systems and knowledge sources.' },
+			{ title: 'Clear ownership', body: 'You keep the project, documentation and a path to maintain it.' },
+			{ title: 'Cross-capability studio', body: 'Combine AI, AR, digital twin and XR when the product needs more than glasses alone.' },
+		],
+		process: [
+			{ title: 'Discover', body: 'Confirm users, tasks, devices, constraints and success measures.' },
+			{ title: 'Prototype', body: 'Validate wearable UX, interaction and device fit early.' },
+			{ title: 'Build', body: 'Implement app logic, vision features, overlays and integrations.' },
+			{ title: 'Validate', body: 'Test comfort, latency, offline behavior and field conditions.' },
+			{ title: 'Deploy', body: 'Ship builds with documentation and an update plan.' },
+		],
+		useCases: [
+			{ title: 'Manufacturing & logistics', body: 'Guided work, picking and quality checks with hands free.' },
+			{ title: 'Field service', body: 'Remote expert support and on-site guidance.' },
+			{ title: 'Training & healthcare', body: 'Repeatable procedural learning in real environments.' },
+		],
+		deliverables: [
+			{ title: 'Discovery brief', body: 'Use case, device options, architecture notes and estimate inputs.' },
+			{ title: 'Wearable prototype', body: 'An early build that proves interaction and comfort.' },
+			{ title: 'Production application', body: 'Source, builds, integrations and content pipeline.' },
+			{ title: 'Release package', body: 'Distribution notes plus a maintenance plan.' },
+		],
+		faqs: [
+			{
+				question: 'What is smart glasses app development?',
+				answer:
+					'It is the process of designing, developing, testing and deploying software experiences for wearable glasses using supported cameras, audio, displays, sensors and connectivity.',
+			},
+			{
+				question: 'What is the difference between smart glasses and AI glasses?',
+				answer:
+					'Smart glasses describe connected eyewear broadly. AI glasses emphasize intelligent functions such as voice assistance, contextual understanding and camera-based AI.',
+			},
+			{
+				question: 'Can you develop applications for Ray-Ban Meta glasses?',
+				answer:
+					'Supported companion experiences can use Meta’s wearable development tools. Available features and distribution options depend on the device and current platform policies.',
+			},
+			{
+				question: 'Can existing mobile apps integrate with smart glasses?',
+				answer:
+					'Yes. Compatible SDKs can extend mobile applications to supported glasses through available wearable interactions, sensors and communication features.',
+			},
+			{
+				question: 'Do all smart glasses support augmented reality?',
+				answer:
+					'No. Some offer camera and audio functionality without a display. Spatial AR requires suitable tracking, display and rendering capabilities.',
+			},
+			{
+				question: 'Can AI glasses recognize objects in real time?',
+				answer:
+					'Compatible camera-enabled devices may support computer vision, depending on SDK access, model accuracy, latency and processing requirements.',
+			},
+			{
+				question: 'Can smart glasses applications work offline?',
+				answer:
+					'Some applications can cache content and process information locally. Offline behavior depends on the glasses, companion device and app architecture.',
+			},
+			{
+				question: 'What industries use enterprise smart glasses?',
+				answer:
+					'Potential sectors include manufacturing, logistics, healthcare education, retail, construction, tourism and field service.',
+			},
+			{
+				question: 'How much does smart glasses app development cost?',
+				answer:
+					'Cost depends on hardware, features, AI requirements, integrations, design, device testing and deployment scope. Discovery helps establish a reliable estimate.',
+			},
+			{
+				question: 'How long does smart glasses app development take?',
+				answer:
+					'The timeline depends on scope, device access, integration and validation. A prototype is generally faster than a complete production application.',
+			},
+			{
+				question: 'How do you protect privacy in smart glasses apps?',
+				answer:
+					'Plan permissions, appropriate consent, secure processing, data minimization, retention controls and policies for camera or microphone use.',
+			},
+			{
+				question: 'How do I start a smart glasses development project?',
+				answer:
+					'Share the business objective, target users, preferred devices, required integrations and intended outcomes. A discovery session can define a feasible first step.',
+			},
+		],
+		related: [
+			'services/spatial-computing',
+			'services/apple-vision-pro-development',
+			'services/mixed-reality-development-company',
+			'services/augmented-reality-development-company',
+		],
+		keywords: {
+			primary: 'smart glasses app development',
+			secondary: [
+				'smart glasses development company',
+				'ai glasses app development',
+				'ar glasses app development',
+				'wearable app development',
+				'enterprise smart glasses',
+				'hands-free smart glasses apps',
+			],
+		},
+	},
 ];

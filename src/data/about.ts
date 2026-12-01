@@ -38,11 +38,13 @@ export const aboutServices: AboutService[] = [
 			'We develop mixed reality experiences connecting interactive digital content with physical spaces, using appropriate tracking and spatial interfaces.',
 	},
 	{
+		href: '/services/smart-glasses-app-development/',
 		label: 'Smart Glasses App Development',
 		summary:
 			'We create applications for smart eyewear that support tasks, hands-free information access, remote collaboration, and workplace productivity.',
 	},
 	{
+		href: '/services/smart-glasses-app-development/',
 		label: 'AI Glasses App Development',
 		summary:
 			'We design AI-enabled eyewear applications incorporating contextual information, computer vision, and assistance features for real-world tasks and environments.',

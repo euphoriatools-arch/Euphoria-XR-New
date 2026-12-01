@@ -1,0 +1,731 @@
+---
+import Breadcrumbs from '../ui/Breadcrumbs.astro';
+import ContactForm from '../forms/ContactForm.astro';
+import { clientLogos, clientNames, trustedLogos } from '../../data/clients';
+import { smartGlassesPage } from '../../data/smartGlassesPage';
+import type { MarketingPage } from '../../data/types';
+import '../../styles/service.css';
+
+interface Props {
+	page: MarketingPage;
+}
+
+const { page } = Astro.props;
+const sg = smartGlassesPage;
+const crumbs = [
+	{ name: 'Home', href: '/' },
+	{ name: page.navLabel, href: `/${page.slug}/` },
+];
+const talkBenefits = page.benefits.slice(0, 6);
+---
+
+<div class="svc">
+	<div class="svc-progress" data-svc-progress aria-hidden="true"></div>
+
+	<div class="svc-crumbs">
+		<Breadcrumbs items={crumbs} />
+	</div>
+
+	<section class="svc-hero sg-hero" aria-labelledby="svc-title">
+		<div class="svc-hero-frame dt-hero-frame">
+			<img
+				class="sg-hero-flip"
+				src={sg.heroImage}
+				alt={`${page.serviceType}. ${page.keywords.primary}.`}
+				width="1920"
+				height="1080"
+				loading="eager"
+				fetchpriority="high"
+				decoding="async"
+			/>
+			<div class="svc-hero-copy">
+				<p class="svc-hero-eyebrow">{sg.heroEyebrow}</p>
+				<h1 id="svc-title">
+					{sg.heroLines[0]}
+					<span>{sg.heroLines[1]}</span>
+				</h1>
+				<div class="svc-hero-foot">
+					<p>{sg.summary}</p>
+					<p class="svc-hero-cta-row">
+						{
+							sg.heroCtas.map((cta, index) => (
+								<a class:list={['svc-pill', index === 0 ? 'svc-pill-light' : 'svc-pill-ghost']} href={cta.href}>
+									{cta.label}
+								</a>
+							))
+						}
+					</p>
+					<p class="svc-mark" aria-hidden="true">Euphoria<span>XR</span></p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="svc-band svc-band-light" aria-labelledby="sg-intro-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{sg.intro.eyebrow}
+			</p>
+			<div class="u3-intro-head">
+				<h2 id="sg-intro-title" class="svc-section-title" data-reveal>{sg.intro.title}</h2>
+				<div class="u3-intro-copy" data-reveal>
+					<p>{sg.intro.body}</p>
+					<p>{sg.intro.bodyExact}</p>
+				</div>
+			</div>
+			<ul class="u3-pillar-grid">
+				{
+					sg.intro.pillars.map((item) => (
+						<li data-reveal>
+							<strong>{item.label}</strong>
+							<span>{item.body}</span>
+						</li>
+					))
+				}
+			</ul>
+			<figure class="sg-device-media" data-reveal>
+				<img
+					src={sg.intro.deviceImage}
+					alt={sg.intro.deviceImageAlt}
+					width="1920"
+					height="1080"
+					loading="lazy"
+					decoding="async"
+				/>
+			</figure>
+		</div>
+	</section>
+
+	<section class="svc-band svc-band-light sg-compare" aria-labelledby="sg-compare-title">
+		<div class="svc-wrap">
+			<h2 id="sg-compare-title" class="sg-compare-title" data-reveal>{sg.comparison.title}</h2>
+			<div class="xr-compare-wrap sg-compare-wrap" data-reveal>
+				<table class="xr-compare-table sg-compare-table">
+					<thead>
+						<tr>
+							{sg.comparison.headers.map((header) => <th scope="col">{header}</th>)}
+						</tr>
+					</thead>
+					<tbody>
+						{
+							sg.comparison.rows.map((row) => (
+								<tr>
+									<th scope="row">{row.feature}</th>
+									<td>{row.audio}</td>
+									<td>{row.display}</td>
+									<td>{row.spatial}</td>
+								</tr>
+							))
+						}
+					</tbody>
+				</table>
+			</div>
+			<p class="sg-compare-note" data-reveal>{sg.comparison.note}</p>
+		</div>
+	</section>
+
+	<section class="svc-counters" aria-label="Studio metrics">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{sg.credibility.eyebrow}
+			</p>
+			<ul class="svc-counter-grid">
+				{
+					sg.credibility.counters.map((item) => (
+						<li class="svc-counter" data-reveal>
+							<strong>{item.value}</strong>
+							<span>{item.label}</span>
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+
+	<section class="svc-trusted" aria-labelledby="sg-trusted-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label" id="sg-trusted-title">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				Trusted by
+			</p>
+			<ul class="svc-trusted-grid">
+				{
+					trustedLogos.map((logo) => (
+						<li>
+							<img src={logo.src} alt={logo.name} width={logo.width} height={logo.height} loading="lazy" decoding="async" />
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+
+	<section class="svc-band svc-band-dark sg-services" aria-labelledby="sg-services-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{sg.services.eyebrow}
+			</p>
+			<div class="sg-services-head" data-reveal>
+				<h2 id="sg-services-title" class="svc-section-title">{sg.services.title}</h2>
+				<p class="sg-services-lead">{sg.services.lead}</p>
+			</div>
+			<ul class="sg-services-list">
+				{
+					sg.services.pillars.map((pillar) => (
+						<li class="sg-services-row" data-reveal>
+							<div class="sg-services-copy">
+								<img class="sg-services-icon" src={pillar.icon} alt="" width="48" height="48" loading="lazy" decoding="async" />
+								<h3>{pillar.title}</h3>
+								<p>{pillar.body}</p>
+							</div>
+							<ul class="sg-services-points">
+								{pillar.points.map((point) => (
+									<li>{point}</li>
+								))}
+							</ul>
+						</li>
+					))
+				}
+			</ul>
+			<p class="svc-cta-row sg-services-cta">
+				<a class="svc-pill svc-pill-light" href={sg.services.cta.href}>{sg.services.cta.label}</a>
+			</p>
+		</div>
+	</section>
+
+	<section class="svc-band svc-band-light sc-design" aria-labelledby="sg-design-title">
+		<div class="svc-wrap sc-design-grid">
+			<div class="sc-design-copy" data-reveal>
+				<p class="svc-use-label">
+					<span class="svc-use-arrow" aria-hidden="true">→</span>
+					{sg.productDesign.eyebrow}
+				</p>
+				<h2 id="sg-design-title" class="svc-section-title">{sg.productDesign.title}</h2>
+				<p class="svc-lead">{sg.productDesign.body}</p>
+				<ul class="sc-design-points">
+					{sg.productDesign.points.map((point) => <li>{point}</li>)}
+				</ul>
+				<p class="svc-cta-row">
+					<a class="svc-pill svc-pill-light" href={sg.productDesign.cta.href}>{sg.productDesign.cta.label}</a>
+				</p>
+			</div>
+			<figure class="sc-design-media" data-reveal>
+				<img
+					src={sg.productDesign.image}
+					alt={sg.productDesign.imageAlt}
+					width="1920"
+					height="1080"
+					loading="lazy"
+					decoding="async"
+				/>
+			</figure>
+		</div>
+	</section>
+
+	<section class="svc-band svc-band-light sg-ai" aria-labelledby="sg-ai-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{sg.aiGlasses.eyebrow}
+			</p>
+			<div class="sg-ai-head" data-reveal>
+				<h2 id="sg-ai-title" class="svc-section-title">{sg.aiGlasses.title}</h2>
+				<p class="sg-ai-lead">{sg.aiGlasses.lead}</p>
+			</div>
+			<div class="sg-ai-grid">
+				<div class="sg-ai-media-col" data-reveal>
+					<figure class="sg-ai-media">
+						<img
+							src={sg.aiGlasses.image}
+							alt={sg.aiGlasses.imageAlt}
+							width="1200"
+							height="1200"
+							loading="lazy"
+							decoding="async"
+						/>
+					</figure>
+				</div>
+				<div class="sg-ai-features-col" data-reveal>
+					<ul class="sg-ai-features">
+						{
+							sg.aiGlasses.features.map((item) => (
+								<li>
+									<strong>{item.title}</strong>
+									<span>{item.body}</span>
+								</li>
+							))
+						}
+					</ul>
+					<p class="svc-cta-row sg-ai-cta">
+						<a class="svc-pill svc-pill-light" href={sg.aiGlasses.cta.href}>{sg.aiGlasses.cta.label}</a>
+					</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="svc-band svc-band-dark sg-ar" aria-labelledby="sg-ar-title">
+		<div class="svc-wrap">
+			<div class="sg-ar-grid">
+				<div class="sg-ar-copy" data-reveal>
+					<p class="svc-use-label">
+						<span class="svc-use-arrow" aria-hidden="true">→</span>
+						{sg.arGlasses.eyebrow}
+					</p>
+					<h2 id="sg-ar-title" class="svc-section-title">{sg.arGlasses.title}</h2>
+					<p class="sg-ar-lead">{sg.arGlasses.lead}</p>
+					<ul class="sg-ar-points">
+						{sg.arGlasses.points.map((point) => <li>{point}</li>)}
+					</ul>
+					<p class="sg-ar-link-wrap">
+						<a class="sg-ar-link" href={sg.arGlasses.link.href}>
+							{sg.arGlasses.link.label}
+							<span aria-hidden="true"> →</span>
+						</a>
+					</p>
+					<p class="svc-cta-row sg-ar-cta">
+						<a class="svc-pill svc-pill-light" href={sg.arGlasses.cta.href}>{sg.arGlasses.cta.label}</a>
+					</p>
+				</div>
+				<figure class="sg-ar-media" data-reveal>
+					<img
+						src={sg.arGlasses.image}
+						alt={sg.arGlasses.imageAlt}
+						width="1920"
+						height="1080"
+						loading="lazy"
+						decoding="async"
+					/>
+				</figure>
+			</div>
+			<p class="sg-ar-note" data-reveal>{sg.arGlasses.note}</p>
+		</div>
+	</section>
+
+	<section class="svc-band svc-band-light sg-engineering" aria-labelledby="sg-eng-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{sg.engineering.eyebrow}
+			</p>
+			<div class="sg-eng-head" data-reveal>
+				<h2 id="sg-eng-title" class="svc-section-title">{sg.engineering.title}</h2>
+				<p class="sg-eng-lead">{sg.engineering.lead}</p>
+			</div>
+			<ul class="sg-eng-grid">
+				{
+					sg.engineering.items.map((item) => (
+						<li data-reveal>
+							<img class="sg-eng-icon" src={item.icon} alt="" width="48" height="48" loading="lazy" decoding="async" />
+							<strong>{item.title}</strong>
+							<span>{item.body}</span>
+						</li>
+					))
+				}
+			</ul>
+			<p class="sg-eng-note" data-reveal>{sg.engineering.note}</p>
+		</div>
+	</section>
+
+	<section class="svc-band svc-band-light sg-solutions" aria-labelledby="sg-app-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{sg.applications.eyebrow}
+			</p>
+			<div class="sg-solutions-head" data-reveal>
+				<h2 id="sg-app-title" class="svc-section-title">{sg.applications.title}</h2>
+				<p class="sg-solutions-lead">{sg.applications.lead}</p>
+			</div>
+			<ul class="sg-solutions-grid">
+				{
+					sg.applications.items.map((item) => (
+						<li data-reveal>
+							<figure class="sg-solutions-media">
+								<img
+									src={item.image}
+									alt={item.imageAlt}
+									width="960"
+									height="720"
+									loading="lazy"
+									decoding="async"
+								/>
+							</figure>
+							<p class="sg-solutions-tag">{item.tag}</p>
+							<h3>{item.title}</h3>
+							<p class="sg-solutions-body">{item.body}</p>
+							<p class="sg-solutions-evaluate">{item.evaluate}</p>
+						</li>
+					))
+				}
+			</ul>
+			<p class="sg-solutions-note" data-reveal>{sg.applications.note}</p>
+			<p class="svc-cta-row sg-solutions-cta">
+				<a class="svc-pill svc-pill-light" href={sg.applications.cta.href}>{sg.applications.cta.label}</a>
+			</p>
+		</div>
+	</section>
+
+	<section class="svc-band svc-band-dark sg-ecosystem" aria-labelledby="sg-eco-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{sg.ecosystem.eyebrow}
+			</p>
+			<div class="sg-eco-head" data-reveal>
+				<h2 id="sg-eco-title" class="svc-section-title">{sg.ecosystem.title}</h2>
+				<p class="sg-eco-lead">{sg.ecosystem.lead}</p>
+			</div>
+			<div class="sg-eco-wrap" data-reveal>
+				<table class="sg-eco-table">
+					<thead>
+						<tr>
+							{sg.ecosystem.headers.map((header) => <th scope="col">{header}</th>)}
+						</tr>
+					</thead>
+					<tbody>
+						{
+							sg.ecosystem.rows.map((row) => (
+								<tr>
+									<th scope="row">
+										<span class="sg-eco-num">{row.num}</span>
+										<span class="sg-eco-device">{row.device}</span>
+									</th>
+									<td>
+										<p class="sg-eco-experience">{row.experience}</p>
+										<p class="sg-eco-tech">{row.tech}</p>
+									</td>
+									<td>
+										<p class="sg-eco-feasibility">{row.feasibility}</p>
+										<a class="sg-eco-link" href={row.link.href} target="_blank" rel="noopener noreferrer">
+											{row.link.label}
+											<span aria-hidden="true"> →</span>
+										</a>
+									</td>
+								</tr>
+							))
+						}
+					</tbody>
+				</table>
+			</div>
+			<p class="sg-eco-note" data-reveal>{sg.ecosystem.note}</p>
+		</div>
+	</section>
+
+	<section class="svc-band svc-band-light sg-industries" aria-labelledby="sg-ind-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{sg.industries.eyebrow}
+			</p>
+			<div class="sg-ind-head" data-reveal>
+				<h2 id="sg-ind-title" class="svc-section-title">{sg.industries.title}</h2>
+				<p class="sg-ind-lead">{sg.industries.lead}</p>
+			</div>
+			<ul class="sg-ind-grid">
+				{
+					sg.industries.items.map((item) => (
+						<li data-reveal>
+							<span class="sg-ind-num">{item.num}</span>
+							<strong>{item.title}</strong>
+							<span>{item.body}</span>
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+
+	<section class="svc-band svc-band-dark sg-work" aria-labelledby="sg-work-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{sg.work.eyebrow}
+			</p>
+			<div class="sg-work-head" data-reveal>
+				<h2 id="sg-work-title" class="svc-section-title">{sg.work.title}</h2>
+				<p class="sg-work-lead">{sg.work.lead}</p>
+			</div>
+			<ul class="sg-work-list">
+				{
+					sg.work.items.map((item) => (
+						<li class:list={['sg-work-row', item.kind === 'metric' && 'is-metric']} data-reveal>
+							{item.kind === 'metric' ? (
+								<>
+									<div class="sg-work-aside">
+										<p class="sg-work-metric">{item.metric}</p>
+										<p class="sg-work-metric-title">{item.metricTitle}</p>
+										<p class="sg-work-metric-note">{item.metricNote}</p>
+									</div>
+									<div class="sg-work-copy">
+										<p class="sg-work-tag">{item.tag}</p>
+										<h3>{item.title}</h3>
+										<p>{item.body}</p>
+										<a class="sg-work-link" href={item.link.href}>
+											{item.link.label}
+											<span aria-hidden="true"> →</span>
+										</a>
+									</div>
+								</>
+							) : (
+								<>
+									<div class="sg-work-aside">
+										<p class="sg-work-tag">{item.tag}</p>
+										<h3>{item.title}</h3>
+									</div>
+									<div class="sg-work-copy">
+										<p>{item.body}</p>
+										<a class="sg-work-link" href={item.link.href}>
+											{item.link.label}
+											<span aria-hidden="true"> →</span>
+										</a>
+									</div>
+								</>
+							)}
+						</li>
+					))
+				}
+			</ul>
+			<p class="sg-work-portfolio" data-reveal>
+				<a class="sg-work-link" href={sg.work.portfolio.href}>
+					{sg.work.portfolio.label}
+					<span aria-hidden="true"> →</span>
+				</a>
+			</p>
+		</div>
+	</section>
+
+	<section class="svc-band svc-band-light sg-architecture" aria-labelledby="sg-arch-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{sg.architecture.eyebrow}
+			</p>
+			<div class="sg-arch-head" data-reveal>
+				<h2 id="sg-arch-title" class="svc-section-title">{sg.architecture.title}</h2>
+				<p class="sg-arch-lead">{sg.architecture.lead}</p>
+			</div>
+			<ol class="sg-arch-steps">
+				{
+					sg.architecture.steps.map((step) => (
+						<li data-reveal>
+							<span class="sg-arch-num">{step.num}</span>
+							<img class="sg-arch-icon" src={step.icon} alt="" width="48" height="48" loading="lazy" decoding="async" />
+							<strong>{step.title}</strong>
+							<span>{step.body}</span>
+						</li>
+					))
+				}
+			</ol>
+			<div class="sg-arch-options" data-reveal>
+				<h3 class="sg-arch-options-title">{sg.architecture.optionsTitle}</h3>
+				<ul class="sg-arch-options-grid">
+					{
+						sg.architecture.options.map((item) => (
+							<li>
+								<strong>{item.title}</strong>
+								<span>{item.body}</span>
+							</li>
+						))
+					}
+				</ul>
+				<p class="sg-arch-note">{sg.architecture.note}</p>
+			</div>
+		</div>
+	</section>
+
+	<section class="svc-band svc-band-dark sg-delivery svc-services" aria-labelledby="sg-del-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{sg.delivery.eyebrow}
+			</p>
+			<div class="svc-services-head sg-del-head" data-reveal>
+				<h2 id="sg-del-title" class="svc-giant">{sg.delivery.title}</h2>
+			</div>
+			<p class="svc-lead" data-reveal>{sg.delivery.lead}</p>
+			<div class="svc-acc">
+				{
+					sg.delivery.steps.map((step, index) => (
+						<details name="sg-delivery" open={index === 0}>
+							<summary>
+								<span class="svc-num">{step.num}</span>
+								<span class="svc-acc-title">{step.title}</span>
+								<span class="svc-toggle" aria-hidden="true"></span>
+							</summary>
+							<div class="svc-acc-body">
+								<p>{step.body}</p>
+								<p class="sg-del-deliverable">{step.deliverable}</p>
+							</div>
+						</details>
+					))
+				}
+			</div>
+			<p class="svc-cta-row">
+				<a class="svc-pill svc-pill-light" href={sg.delivery.cta.href}>{sg.delivery.cta.label}</a>
+			</p>
+		</div>
+	</section>
+
+	<section class="svc-band svc-band-light xr-mid-cta" aria-labelledby="sg-mid-cta-title">
+		<div class="svc-wrap xr-mid-cta-inner" data-reveal>
+			<div>
+				<h2 id="sg-mid-cta-title">{sg.midCta.title}</h2>
+				<p>{sg.midCta.body}</p>
+			</div>
+			<p class="svc-cta-row xr-mid-cta-actions">
+				<a class="svc-pill svc-pill-light xr-mid-cta-btn" href={sg.midCta.cta.href}>{sg.midCta.cta.label}</a>
+			</p>
+		</div>
+	</section>
+
+	<section class="svc-band svc-band-dark sg-related" aria-labelledby="sg-related-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{sg.related.eyebrow}
+			</p>
+			<h2 id="sg-related-title" class="svc-section-title" data-reveal>{sg.related.title}</h2>
+			<ul class="vp-related-grid mq-related-grid">
+				{
+					sg.related.items.map((item) => (
+						<li>
+							<a class="vp-related-card" href={item.href} data-reveal>
+								<span class="vp-related-plus" aria-hidden="true">+</span>
+								<span class="vp-related-copy">
+									<strong>{item.label}</strong>
+									<em>{item.body}</em>
+								</span>
+							</a>
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+
+	<section class="svc-band svc-band-light svc-faq-band" aria-labelledby="sg-faq-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				{sg.faq.eyebrow}
+			</p>
+			<h2 id="sg-faq-title" class="svc-giant svc-giant-dark" data-reveal>{sg.faq.title}</h2>
+			<p class="svc-faq-lead">{sg.faq.lead}</p>
+			<div class="svc-faq">
+				{
+					page.faqs.map((faq) => (
+						<details>
+							<summary>
+								<span>{faq.question}</span>
+								<span class="svc-faq-toggle" aria-hidden="true"></span>
+							</summary>
+							<p>{faq.answer}</p>
+						</details>
+					))
+				}
+			</div>
+		</div>
+	</section>
+
+	<section class="svc-clients" aria-labelledby="sg-clients-title">
+		<div class="svc-wrap">
+			<div class="svc-clients-head" data-reveal>
+				<p class="svc-use-label">
+					<span class="svc-use-arrow" aria-hidden="true">→</span>
+					Selected clients
+				</p>
+				<div>
+					<h2 id="sg-clients-title" class="svc-clients-copy">
+						From wearable UX to enterprise smart glasses apps, EuphoriaXR builds experiences teams can ship and maintain.
+					</h2>
+					<p class="svc-clients-names">
+						Teams we have worked with include{' '}
+						{clientNames.map((name, index) => (
+							<>
+								<strong>{name}</strong>
+								{index < clientNames.length - 2 ? ', ' : index === clientNames.length - 2 ? ' and ' : '.'}
+							</>
+						))}
+					</p>
+				</div>
+			</div>
+			<ul class="svc-logo-grid">
+				{
+					clientLogos.map((logo) => (
+						<li>
+							<img src={logo.src} alt={logo.name} width={logo.width} height={logo.height} loading="lazy" decoding="async" />
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+
+	<section class="svc-band svc-band-dark svc-talk" aria-labelledby="sg-talk-title">
+		<div class="svc-wrap svc-talk-grid">
+			<div class="cx-panel">
+				<p class="svc-form-title">Ready to <span>build?</span></p>
+				<ContactForm layout="panel" />
+			</div>
+			<div>
+				<p class="svc-use-label">
+					<span class="svc-use-arrow" aria-hidden="true">→</span>
+					Start a project
+				</p>
+				<h2 id="sg-talk-title" class="svc-talk-heading">{sg.talk.title}</h2>
+				<p class="svc-talk-sub">
+					<span>{sg.talk.subBefore}</span>
+					{sg.talk.subAfter}
+				</p>
+				<ul class="svc-perks">
+					{talkBenefits.map((item) => (
+						<li>{item.title}</li>
+					))}
+				</ul>
+			</div>
+		</div>
+	</section>
+
+	<div class="svc-edge-blur" data-svc-edge-blur aria-hidden="true">
+		{
+			Array.from({ length: 4 }, (_, i) => (
+				<div class="svc-edge-blur__layer" style={`--i:${i};--n:4`} />
+			))
+		}
+	</div>
+</div>
+
+<script>
+	function bindProgress() {
+		const bar = document.querySelector<HTMLElement>('[data-svc-progress]');
+		if (!bar || bar.dataset.bound === 'true') return;
+		bar.dataset.bound = 'true';
+		const paint = () => {
+			const height = document.documentElement.scrollHeight - window.innerHeight;
+			const progress = height > 0 ? window.scrollY / height : 0;
+			bar.style.transform = `scaleX(${progress})`;
+		};
+		paint();
+		window.addEventListener('scroll', paint, { passive: true });
+	}
+
+	function pinEdgeBlur() {
+		const blur = document.querySelector<HTMLElement>('[data-svc-edge-blur]');
+		if (!blur) return;
+		if (blur.dataset.pinned !== 'true') {
+			document.body.appendChild(blur);
+			blur.dataset.pinned = 'true';
+		}
+	}
+
+	bindProgress();
+	pinEdgeBlur();
+	document.addEventListener('astro:page-load', () => {
+		bindProgress();
+		pinEdgeBlur();
+	});
+</script>
