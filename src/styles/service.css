@@ -614,6 +614,11 @@ body:has(.svc) {
 	filter: grayscale(1);
 }
 
+.mq-industry-grid .svc-industry-media img,
+.mq-industry-grid .svc-industry-media picture {
+	filter: none;
+}
+
 .svc-insight.svc-band-light {
 	background: var(--svc-paper);
 	padding: calc(var(--section-y) / 2) 0;
@@ -1677,6 +1682,41 @@ body:has(.svc) {
 	gap: 12px;
 }
 
+.vp-related-media {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	border-radius: inherit;
+	z-index: 0;
+}
+
+.vp-related-card:has(.vp-related-media)::before {
+	content: '';
+	position: absolute;
+	inset: 0;
+	border-radius: inherit;
+	background: linear-gradient(180deg, rgba(0, 0, 0, 0.15) 0%, rgba(0, 0, 0, 0.72) 100%);
+	z-index: 1;
+}
+
+.vp-related-card:has(.vp-related-media) .vp-related-plus,
+.vp-related-card:has(.vp-related-media) .vp-related-copy {
+	position: relative;
+	z-index: 2;
+}
+
+.vp-related-card:has(.vp-related-media),
+.svc-band-dark a.vp-related-card:has(.vp-related-media):not(.svc-pill) {
+	color: #fff;
+	background: #111;
+}
+
+.vp-related-card:has(.vp-related-media) em {
+	color: rgba(255, 255, 255, 0.82);
+}
+
 .vp-related-card,
 .svc-band-dark a.vp-related-card:not(.svc-pill) {
 	position: relative;
@@ -1691,6 +1731,7 @@ body:has(.svc) {
 	background: #f5f5f5;
 	color: #111;
 	text-decoration: none;
+	overflow: hidden;
 	overflow: hidden;
 	transition: transform 0.25s ease, background-color 0.25s ease;
 }
@@ -2021,6 +2062,11 @@ body:has(.svc) {
 		gap: 28px 20px;
 	}
 
+	.mq-industry-grid {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: 28px 20px;
+	}
+
 	.svc-insight-grid {
 		grid-template-columns: repeat(4, minmax(0, 1fr));
 		gap: 20px;
@@ -2142,6 +2188,11 @@ body:has(.svc) {
 
 	.mq-cap-features.svc-how-grid {
 		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+
+	.mq-cap-features.svc-how-grid:has(> :only-child) {
+		grid-template-columns: 1fr;
+		max-width: 420px;
 	}
 
 	.mq-cap-features .svc-how-card {

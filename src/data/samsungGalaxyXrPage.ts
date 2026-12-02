@@ -1,13 +1,14 @@
 export const samsungGalaxyXrServiceSlug = 'services/samsung-galaxy-xr-development';
 
 export const samsungGalaxyXrPage = {
+	heroImage: '/samsung-galaxy-xr/images/header.webp',
 	heroLines: ['Samsung Galaxy XR', 'Development Company'] as const,
 	summary:
-		'Build spatial applications, immersive 3D experiences and mixed reality solutions for Samsung Galaxy XR. Bring your Android products and enterprise workflows into a new dimension with an experience designed for real users.',
+		'EuphoriaXR develops custom Android XR applications, spatial interfaces, and immersive 3D experiences for Samsung Galaxy XR, helping enterprises, startups, and brands bring their products and workflows into spatial computing.',
 	credibility: {
-		eyebrow: 'XR development expertise',
+		eyebrow: 'XR Expertise & Business Credibility',
 		headline: 'Custom Samsung Galaxy XR Development Solutions',
-		body: 'Samsung Galaxy XR development means creating spatial software for the Android XR headset, from adaptive Android applications to fully immersive experiences. Euphoria XR helps businesses evaluate the use case, choose an appropriate technology stack and design an experience around interaction, comfort and deployment requirements.',
+		body: 'At EuphoriaXR, we build native Android XR applications, mixed reality solutions, and interactive spatial environments tailored to specific business requirements. Our development services include adapting existing Android applications for spatial computing, integrating interactive 3D content, and engineering immersive software that leverages Galaxy XR hardware and multimodal interaction capabilities.',
 		counters: [
 			{ value: '10+', label: 'Years in AR, VR, MR and Spatial Computing' },
 			{ value: '300+', label: 'Successful projects launched' },
@@ -16,70 +17,72 @@ export const samsungGalaxyXrPage = {
 		],
 	},
 	services: {
-		title: 'Our Samsung Galaxy XR Development Services.',
-		lead: 'Select the right development approach for your product, users and business requirements.',
+		title: 'Our Samsung Galaxy XR Development Services',
+		lead: 'EuphoriaXR provides end-to-end Samsung Galaxy XR development services, from native Android XR application engineering and spatial interface design to performance optimization and deployment.',
 		items: [
 			{
-				title: 'Custom Android XR Apps',
-				body: 'Create tailored apps using native Android XR tools or a real-time 3D engine, depending on your requirements.',
+				title: 'Custom Samsung Galaxy XR App Development',
+				body: 'We develop native Galaxy XR applications using the Jetpack XR SDK, Kotlin, and Android XR APIs tailored to specific business requirements.',
 			},
 			{
 				title: 'Spatial Computing Development',
-				body: 'Design spatial panels, 3D objects and experiences that fit naturally into the user’s surroundings.',
+				body: 'Our developers build interactive spatial workspaces, multidimensional data visualization tools, and collaborative applications that extend conventional interfaces into three-dimensional environments.',
 			},
 			{
-				title: 'Mixed Reality Development',
-				body: 'Combine virtual content with the physical environment using supported perception and spatial features.',
+				title: 'Mixed Reality App Development',
+				body: 'We use spatial anchors, environmental tracking, and passthrough capabilities to create mixed reality applications that connect digital content with physical surroundings.',
 			},
 			{
-				title: 'Enterprise XR Solutions',
-				body: 'Plan immersive collaboration, training, visualization and workflow tools for business teams.',
+				title: 'Enterprise XR Software Development',
+				body: 'At EuphoriaXR, we develop enterprise XR applications that integrate operational data, cloud infrastructure, business management systems, and interactive spatial workflows.',
 			},
 			{
-				title: 'XR Training & Simulation',
-				body: 'Build repeatable learning scenarios with guided interactions and feedback appropriate to the use case.',
+				title: 'XR Training & Simulation Development',
+				body: 'We engineer immersive training applications featuring interactive equipment, simulated procedures, guided instructions, and performance assessments for industry-specific workforce development.',
 			},
 			{
-				title: 'Android App Spatialization',
-				body: 'Evaluate existing Android apps and adapt their layouts, input and content for a headset experience.',
+				title: 'Android App Spatialization & Migration',
+				body: 'Our team adapts existing Android and compatible XR applications for Galaxy XR, integrating spatial panels, 3D content, and immersive interactions.',
 			},
 			{
-				title: 'Immersive Games & Experiences',
-				body: 'Develop interactive environments, game mechanics and 3D experiences with appropriate input support.',
+				title: 'Immersive Games & Experience Development',
+				body: 'We create immersive games, interactive brand experiences, and virtual environments using Unity and Unreal Engine with hardware-specific rendering techniques.',
 			},
 			{
 				title: 'Spatial UI/UX Design',
-				body: 'Design readable interfaces, accessible interactions and comfortable spatial layouts.',
+				body: 'Our designers develop spatial interfaces that accommodate hand gestures, eye tracking, content placement, interaction distances, accessibility, and extended headset usage.',
 			},
 			{
-				title: 'Consulting & Deployment',
-				body: 'Define feasibility, plan testing and distribution, and scope maintenance and support.',
+				title: 'Samsung Galaxy XR Performance Optimization',
+				body: 'We optimize rendering pipelines, polygon counts, texture compression, memory allocation, and frame rates to improve application stability, responsiveness, and efficiency.',
 			},
 		],
+		cta: { href: '/contact/', label: 'Discuss Your Samsung Galaxy XR Project' },
 	},
 	work: {
-		eyebrow: 'Selected Work',
+		eyebrow: 'Experience',
 		title: 'Explore Our Immersive Development Work',
-		lead: 'Our published XR portfolio demonstrates relevant experience. The illustrations show use-case categories, not client project screenshots.',
+		lead: "Look into EuphoriaXR's portfolio of immersive applications, demonstrating our experience in interactive 3D visualization, virtual learning, and simulation development.",
+		cta: { href: '/portfolio/', label: 'Explore Our XR Portfolio' },
 		items: [
 			{
-				title: 'Inner Voyage VR Heart Simulation',
+				title: 'Inner Voyage – VR Heart Simulation',
 				meta: 'Healthcare · Simulation',
-				body: 'Interactive cardiac visualization for medical learning.',
+				body: 'We developed an interactive cardiac visualization experience that enables learners to explore human heart anatomy and understand its functions.',
 				image: 'lab' as const,
 				href: '/portfolio/',
 			},
 			{
-				title: 'KSU Stanford VR Learning',
+				title: 'KSU Stanford – VR Learning Experience',
 				meta: 'Education · Learning',
-				body: 'Immersive 360-degree professional learning experience.',
+				body: 'We developed an immersive learning platform featuring 360-degree video, multilingual subtitles, interactive playback controls, and guided professional education.',
 				image: 'ridge' as const,
 				href: '/portfolio/',
 			},
 			{
 				title: 'VR 360 Interactive Safety Training',
 				meta: 'Training · Safety',
-				body: 'Immersive safety training and scenario-based education.',
+				body: 'We created an interactive safety training experience combining immersive environments, scenario-based learning, and practical safety awareness.',
 				image: 'vr' as const,
 				href: '/portfolio/',
 			},
@@ -88,55 +91,55 @@ export const samsungGalaxyXrPage = {
 	platform: {
 		eyebrow: 'Device & Ecosystem',
 		title: 'Develop for Samsung Galaxy XR',
-		lead: 'A headset built on Android XR, with a high-resolution display and multiple ways to interact. Match the software experience to the hardware and use case.',
+		lead: "Our development approach considers the headset's display resolution, processing capacity, operating system, and input methods when designing and optimizing spatial applications.",
 		items: [
 			{
 				name: 'Android XR',
-				body: 'Android-based spatial software ecosystem.',
-				image: '/headsets/samsung-galaxy-xr.webp',
-				imageAlt: 'Samsung Galaxy XR headset concept illustration',
+				body: "Google's operating system provides a foundation for native spatial applications, extending compatible Android software with 3D content and immersive functionality.",
+				image: '/samsung-galaxy-xr/images/android-xr.webp',
+				imageAlt: 'Android XR spatial workspace on Samsung Galaxy XR',
 			},
 			{
-				name: 'Micro-OLED displays',
-				body: 'Samsung specifies 27 million pixels across the displays.',
-				image: '/headsets/samsung-galaxy-xr.webp',
-				imageAlt: 'High-resolution Galaxy XR display concept',
+				name: 'Micro-OLED Displays',
+				body: 'The combined 27 million pixels support detailed product visualization, readable spatial interfaces, complex engineering models, and high-resolution immersive environments.',
+				image: '/samsung-galaxy-xr/images/micro-oled-displays.webp',
+				imageAlt: 'Micro-OLED displays on Samsung Galaxy XR',
 			},
 			{
 				name: 'Snapdragon XR2+ Gen 2',
-				body: 'Headset platform for spatial computing workloads.',
-				image: '/headsets/ar/unity.webp',
-				imageAlt: 'Spatial computing workload concept',
+				body: "We optimize shaders, textures, memory usage, and rendering workloads for Qualcomm's XR processor to maintain visual quality and application performance.",
+				image: '/samsung-galaxy-xr/images/snapdragon-xr2.webp',
+				imageAlt: 'Snapdragon XR2+ Gen 2 development workstation',
 			},
 			{
-				name: 'Hand & eye tracking',
-				body: 'Supported natural interaction methods, subject to app design and permissions.',
-				image: '/headsets/ar/webxr.webp',
-				imageAlt: 'Natural interaction with hand and eye tracking',
+				name: 'Hand & Eye Tracking',
+				body: 'Integrated tracking enables gesture-based navigation, gaze-assisted selection, and direct interaction with virtual objects, reducing dependency on physical controllers.',
+				image: '/samsung-galaxy-xr/images/hand-eye-tracking.webp',
+				imageAlt: 'Hand and eye tracking on Samsung Galaxy XR',
 			},
 		],
-		note: 'Validate device access, SDK versions, interaction support, permissions and performance on physical hardware. Gemini-related features or AI integrations require their own API, availability, privacy and feasibility review.',
+		note: 'Our engineers account for hardware capabilities and performance constraints when selecting development frameworks, designing interactions, and preparing applications for deployment.',
 	},
 	advancedFeatures: {
 		eyebrow: 'Platform Capabilities',
-		title: 'What We Can Build for Galaxy XR',
-		lead: 'Android XR supports compatible apps, spatialized interfaces and immersive applications. Choose the appropriate experience mode first.',
+		title: 'What We Can Build for Samsung Galaxy XR',
+		lead: 'We turn business requirements into spatial software, combining native Android functionality with interactive 3D content and custom application features.',
 		concepts: [
 			{
 				title: 'Spatial Panels',
-				body: 'Adapt familiar Android interfaces into a spatial layout for productivity and information access.',
+				body: 'Existing Android interfaces can be adapted into movable and resizable panels for accessing business applications, documents, dashboards, and multimedia content.',
 				image: '/headsets/samsung-galaxy-xr.webp',
-				imageAlt: 'Spatial panels on Galaxy XR',
+				imageAlt: 'Spatial panels on Samsung Galaxy XR',
 			},
 			{
 				title: 'Interactive 3D Content',
-				body: 'Present objects, models and digital assets in a spatial experience for visualization or learning.',
+				body: 'We create manipulable product models, engineering assemblies, and digital prototypes that users can rotate, resize, inspect, and explore in three dimensions.',
 				image: '/headsets/ar/unity.webp',
 				imageAlt: 'Interactive 3D content in spatial computing',
 			},
 			{
 				title: 'Immersive Environments',
-				body: 'Create virtual scenes or blend supported digital content with the physical environment.',
+				body: 'Custom virtual environments combine optimized 3D assets, realistic lighting, spatial audio, and interactive elements for simulations, demonstrations, and guided experiences.',
 				image: '/headsets/ar/webxr.webp',
 				imageAlt: 'Immersive environments on Android XR',
 			},
@@ -144,153 +147,216 @@ export const samsungGalaxyXrPage = {
 		items: [
 			{
 				title: 'Natural Interaction',
-				body: 'Design around supported gestures, gaze and controller input where appropriate.',
+				body: 'Our interaction design accommodates hand gestures, gaze-assisted selection, and controller inputs, with attention to accessibility, navigation, and physical comfort.',
 			},
 			{
 				title: 'Spatial Awareness',
-				body: 'Use supported anchors and perception APIs with appropriate permissions.',
+				body: "Using supported perception APIs and spatial anchors, we position digital objects relative to physical surfaces and features within the user's surroundings.",
 			},
 			{
 				title: 'Connected Workflows',
-				body: 'Plan backend integration, data access and security based on your architecture.',
+				body: 'We integrate spatial applications with enterprise APIs, cloud infrastructure, and operational databases, bringing existing business information into interactive workspaces.',
 			},
 		],
 	},
 	industries: {
-		eyebrow: 'Industries',
-		title: 'Samsung Galaxy XR Solutions Across Industries',
-		lead: 'Build experiences around practical business objectives, rather than using XR simply for novelty.',
+		eyebrow: 'Business Use Cases',
+		title: 'Samsung Galaxy XR Development Solutions Across Industries',
+		lead: 'EuphoriaXR develops industry-specific spatial computing applications for interactive product visualization, workforce training, immersive learning, and enterprise operations.',
 		items: [
-			{ title: 'Healthcare & Medical', body: 'Visualize anatomy and create educational simulations for non-clinical learning.' },
-			{ title: 'Education & Training', body: 'Deliver interactive lessons, virtual laboratories and guided skills practice.' },
-			{ title: 'Real Estate & Architecture', body: 'Explore layouts, 3D building designs and virtual property walkthroughs.' },
-			{ title: 'Retail & E-Commerce', body: 'Present product configurations and interactive showrooms.' },
-			{ title: 'Manufacturing & Industrial', body: 'Visualize equipment, review designs and rehearse workflows.' },
-			{ title: 'Gaming & Entertainment', body: 'Create interactive worlds, immersive storytelling and game experiences.' },
-			{ title: 'Media & Marketing', body: 'Design immersive exhibitions, brand experiences and product demonstrations.' },
-			{ title: 'Business Collaboration', body: 'Explore shared design reviews and contextual access to digital information.' },
-			{ title: 'Enterprise Productivity', body: 'Adapt relevant Android workflows for larger spatial layouts.' },
+			{
+				title: 'Samsung Galaxy XR for Healthcare',
+				body: 'We build interactive medical visualization applications, anatomical learning tools, and procedural simulations for healthcare institutions, medical device manufacturers, and training organizations.',
+			},
+			{
+				title: 'Immersive Education & Research Solutions',
+				body: 'Our Android XR applications support virtual laboratories, interactive scientific models, and immersive learning experiences for educational institutions and research facilities.',
+			},
+			{
+				title: 'Architectural Visualization & Real Estate',
+				body: 'We convert CAD and BIM models into interactive property walkthroughs, enabling stakeholders to evaluate architectural designs, interior layouts, and proposed modifications.',
+			},
+			{
+				title: 'XR Retail & Product Visualization',
+				body: 'Our spatial retail applications feature virtual showrooms, interactive product configurators, and detailed 3D demonstrations that support informed customer purchasing decisions.',
+			},
+			{
+				title: 'Spatial Computing for Manufacturing',
+				body: 'We develop interactive equipment models, guided assembly applications, and immersive maintenance simulations to support manufacturing processes and technical workforce training.',
+			},
+			{
+				title: 'Android XR Gaming & Entertainment',
+				body: 'Our game development services combine interactive gameplay, spatial audio, custom 3D environments, and hardware-specific graphics optimization for immersive entertainment experiences.',
+			},
+			{
+				title: 'Immersive Advertising & Brand Experiences',
+				body: 'We create interactive product launches, branded virtual environments, and immersive marketing experiences for advertising agencies, event organizers, and consumer brands.',
+			},
+			{
+				title: 'XR Solutions for Automotive Engineering',
+				body: 'Our automotive applications support virtual vehicle inspections, interactive component visualization, cabin design reviews, and customizable product demonstrations for manufacturers and dealerships.',
+			},
+			{
+				title: 'Enterprise Spatial Computing Solutions',
+				body: 'We extend existing business software into spatial workspaces featuring connected dashboards, interactive data visualization, document management, and collaborative review tools.',
+			},
 		],
 	},
 	stack: {
 		title: 'Our Samsung Galaxy XR Technology Stack',
-		lead: 'The right tools depend on whether your product is a native Android app, 3D experience or web-based XR application.',
+		lead: 'Our Android XR developers use native frameworks, real-time 3D engines, and open standards to build, integrate, and optimize custom spatial applications.',
 		items: [
-			{ name: 'Jetpack XR SDK', body: 'Android libraries for spatial UI, 3D content and perception.', icon: '/stack/galaxy-xr/jetpack-xr.png' },
-			{ name: 'Kotlin & Compose for XR', body: 'Declarative native interfaces and spatial layouts.', icon: '/stack/galaxy-xr/kotlin.png' },
-			{ name: 'Jetpack SceneCore', body: 'Arrange spatial entities, environments and 3D models.', icon: '/stack/galaxy-xr/scenecore.png' },
-			{ name: 'ARCore for Jetpack XR', body: 'Supported real-world perception capabilities and anchors.', icon: '/stack/galaxy-xr/arcore.png' },
-			{ name: 'Unity & C#', body: 'Real-time 3D development for immersive applications.', icon: '/stack/galaxy-xr/unity.png' },
-			{ name: 'Unreal Engine', body: 'High-fidelity 3D experiences via supported XR tooling.', icon: '/stack/galaxy-xr/unreal.png' },
-			{ name: 'OpenXR', body: 'An open standard supporting portable XR applications.', icon: '/stack/galaxy-xr/openxr.png' },
-			{ name: 'Android Studio', body: 'Build, debug and test native Android XR projects.', icon: '/stack/galaxy-xr/android-studio.png' },
-			{ name: 'WebXR', body: 'Browser-based immersive experiences where supported.', icon: '/stack/galaxy-xr/webxr.png' },
+			{
+				name: 'Jetpack XR SDK',
+				body: 'We use the Jetpack XR SDK for native Android XR app development, incorporating spatial panels, interactive 3D content, and immersive application features.',
+				icon: '/stack/galaxy-xr/jetpack-xr.png',
+			},
+			{
+				name: 'Kotlin & Compose for XR',
+				body: 'Our developers use Kotlin and Jetpack Compose to build native spatial interfaces, adaptive Android layouts, and interactive application components.',
+				icon: '/stack/galaxy-xr/kotlin.png',
+			},
+			{
+				name: 'Jetpack SceneCore',
+				body: 'SceneCore supports spatial application development through 3D object management, entity transformations, spatial positioning, and interactive environment design.',
+				icon: '/stack/galaxy-xr/scenecore.png',
+			},
+			{
+				name: 'ARCore for Jetpack XR',
+				body: 'We integrate ARCore perception capabilities, including environmental tracking, plane detection, and spatial anchors, for mixed reality application development.',
+				icon: '/stack/galaxy-xr/arcore.png',
+			},
+			{
+				name: 'Unity & C#',
+				body: 'Our Unity development services cover interactive XR simulations, immersive games, enterprise training applications, and hardware-specific performance optimization.',
+				icon: '/stack/galaxy-xr/unity.png',
+			},
+			{
+				name: 'Unreal Engine',
+				body: 'We use Unreal Engine for immersive architectural visualization, detailed 3D environments, and interactive simulations, subject to Android XR compatibility requirements.',
+				icon: '/stack/galaxy-xr/unreal.png',
+			},
+			{
+				name: 'OpenXR',
+				body: 'OpenXR supports cross-platform XR development through standardized device interactions, runtime compatibility, and access to supported hardware features.',
+				icon: '/stack/galaxy-xr/openxr.png',
+			},
+			{
+				name: 'Android Studio',
+				body: 'Our native Android development workflow uses Android Studio for application engineering, debugging, SDK management, emulator testing, and performance profiling.',
+				icon: '/stack/galaxy-xr/android-studio.png',
+			},
+			{
+				name: 'WebXR',
+				body: 'We create browser-based XR applications for interactive product demonstrations, immersive web experiences, and accessible 3D content on compatible devices.',
+				icon: '/stack/galaxy-xr/webxr.png',
+			},
 		],
 	},
 	process: {
-		eyebrow: 'Development Roadmap',
+		eyebrow: 'Delivery Workflow',
 		title: 'Our Samsung Galaxy XR Development Process',
-		lead: 'From feasibility to deployment, each stage focuses on an identifiable project outcome.',
+		lead: 'We develop Android XR applications through structured planning, spatial design, hardware testing, and deployment preparation.',
 		steps: [
 			{
 				title: 'Discovery & Consultation',
-				body: 'Define business goals, target users, use cases and device access.',
+				body: 'We assess Galaxy XR use cases, requirements, and technical feasibility.',
 				icon: '/stack/galaxy-xr/process/01-discovery.png',
 			},
 			{
 				title: 'Strategy & Technical Planning',
-				body: 'Choose native Android XR or immersive 3D architecture; define scope and milestones.',
+				body: 'Our engineers define XR architecture, frameworks, integrations, and project milestones.',
 				icon: '/stack/galaxy-xr/process/02-strategy.png',
 			},
 			{
 				title: 'Spatial UI/UX Design',
-				body: 'Map interactions, prototype layouts and design for comfort and accessibility.',
+				body: 'We design spatial interfaces, intuitive interactions, and accessible navigation patterns.',
 				icon: '/stack/galaxy-xr/process/03-spatial-ux.png',
 			},
 			{
 				title: 'Prototyping & Development',
-				body: 'Build a testable experience, prepare 3D assets and implement necessary integrations.',
+				body: 'We validate prototypes before developing custom native Android XR applications.',
 				icon: '/stack/galaxy-xr/process/04-prototyping.png',
 			},
 			{
 				title: 'Testing & Optimization',
-				body: 'Validate device behavior, frame performance, accessibility and privacy requirements.',
+				body: 'We optimize XR rendering, memory usage, responsiveness, and device compatibility.',
 				icon: '/stack/galaxy-xr/process/05-testing.png',
 			},
 			{
 				title: 'Deployment & Launch',
-				body: 'Prepare distribution, quality review and release materials for the agreed channel.',
+				body: 'Our team prepares Android XR builds for distribution and release.',
 				icon: '/stack/galaxy-xr/process/06-deployment.png',
 			},
 			{
 				title: 'Maintenance & Support',
-				body: 'Plan updates, SDK compatibility checks and ongoing improvements.',
+				body: 'We maintain application compatibility, resolve issues, and optimize ongoing performance.',
 				icon: '/stack/galaxy-xr/process/07-maintenance.png',
 			},
 		],
-		cta: { href: '/contact/', label: 'Explore Your Development Options' },
+		cta: { href: '/contact/', label: 'Discuss Your XR Project' },
 	},
 	cost: {
 		eyebrow: 'Project Planning',
 		title: 'How Much Does Samsung Galaxy XR Development Cost?',
-		lead: 'Development costs depend on the scope of the experience, spatial design, 3D assets, integrations, testing and deployment requirements. A scoped consultation is the most reliable way to estimate your project.',
+		lead: 'Samsung Galaxy XR app development costs depend on application functionality, spatial interface requirements, 3D asset complexity, enterprise integrations, and hardware optimization. At EuphoriaXR, we evaluate your existing software and project scope before providing a custom development quotation.',
 		tiers: [
 			{
 				label: 'Lower Complexity',
-				title: 'Prototype',
-				body: 'Validate a narrow concept, core input and a small set of interactions.',
+				title: 'Android XR Prototype Development',
+				body: 'Validate spatial application concepts, core interactions, technical feasibility, and hardware compatibility before committing to full-scale development.',
 			},
 			{
 				label: 'Medium Complexity',
-				title: 'Custom XR Application',
-				body: 'Build a defined product with spatial interfaces, content and selected integrations.',
+				title: 'Custom Samsung Galaxy XR App Development',
+				body: 'Build a production-ready XR application featuring native spatial interfaces, interactive 3D content, custom functionality, and third-party software integrations.',
 			},
 			{
 				label: 'Higher Complexity',
-				title: 'Enterprise XR Platform',
-				body: 'Plan complex workflows, security, backend systems and device deployment.',
+				title: 'Enterprise Spatial Computing Development',
+				body: 'Develop custom enterprise XR software featuring complex simulations, connected business systems, secure backend architecture, and scalable deployment infrastructure.',
 			},
 		],
 		timeline: {
-			title: 'What affects project timelines?',
-			body: 'A prototype is typically simpler than a production-ready enterprise application. Timeline and budget depend on features, technical risk, approved 3D assets, stakeholder feedback and testing availability.',
+			title: 'What Affects Your XR Development Timeline?',
+			body: 'Android XR development timelines depend on application architecture, existing code availability, 3D content requirements, integration complexity, and performance testing. Spatializing an existing Android application may require fewer development resources than engineering a fully immersive solution from scratch.',
 		},
-		cta: { href: '/contact/', label: 'Get a Custom Development Estimate' },
+		cta: { href: '/contact/', label: 'Request a Custom Development Quote' },
 	},
 	why: {
 		eyebrow: 'Partnership',
-		title: 'Why Choose Euphoria XR for Galaxy XR Development?',
-		lead: 'A thoughtful XR development approach starts with the business objective and continues through technical planning, design and quality assurance.',
+		title: 'Why Choose EuphoriaXR for Samsung Galaxy XR Development?',
+		lead: 'We combine XR engineering, Android development, spatial design, and performance optimization to build applications around your business requirements.',
 		items: [
 			{
-				label: '01 / Experience',
-				title: 'Relevant XR experience',
-				body: 'Explore our published VR, AR and immersive learning projects.',
+				label: 'Expertise',
+				title: 'Cross-Platform XR Expertise',
+				body: 'Our experience across VR, AR, and mixed reality development informs technology selection, application architecture, and immersive content production.',
 			},
 			{
-				label: '02 / Planning',
-				title: 'Business-focused planning',
-				body: 'Prioritize features that address your users and workflow requirements.',
+				label: 'Business Fit',
+				title: 'Business-Focused Development',
+				body: 'We define application features, technical requirements, and project deliverables around your operational needs, target users, and available budget.',
 			},
 			{
-				label: '03 / Design',
-				title: 'Spatial design expertise',
-				body: 'Design interactions, readable layouts and immersive content with user comfort in mind.',
+				label: 'Design',
+				title: 'Spatial UI/UX Expertise',
+				body: 'Our designers consider viewing distances, gesture recognition, interface readability, and interaction patterns to create comfortable, accessible spatial experiences.',
 			},
 			{
-				label: '04 / Technology',
-				title: 'Flexible technology choices',
-				body: 'Evaluate native Android XR, OpenXR and real-time 3D options against project needs.',
+				label: 'Architecture',
+				title: 'Flexible Development Architecture',
+				body: 'We select native Android frameworks, Unity, Unreal Engine, or OpenXR according to existing codebases, functionality, and rendering requirements.',
 			},
 			{
-				label: '05 / Validation',
-				title: 'Device-focused validation',
-				body: 'Plan real-device testing, performance checks and accessibility reviews.',
+				label: 'Performance',
+				title: 'Hardware-Specific Performance Optimization',
+				body: 'Our testing approach addresses frame rates, memory consumption, graphical fidelity, input responsiveness, and application stability on target hardware.',
 			},
 			{
-				label: '06 / Support',
-				title: 'Long-term development support',
-				body: 'Define maintenance and compatibility responsibilities in the project scope.',
+				label: 'Support',
+				title: 'Long-Term Technical Support',
+				body: 'We provide application maintenance, SDK compatibility reviews, feature enhancements, and performance improvements according to agreed project support requirements.',
 			},
 		],
 	},
@@ -298,124 +364,139 @@ export const samsungGalaxyXrPage = {
 		title: 'Explore Our Extended Reality Development Services',
 		items: [
 			{
+				href: '/services/virtual-reality-development-company/',
+				label: 'Virtual Reality Development',
+				body: 'Custom VR applications for interactive simulations, workforce training, and immersive visualization.',
+			},
+			{
 				href: '/services/augmented-reality-development-company/',
-				label: 'Extended Reality Development',
-				body: 'Explore AR, VR and mixed reality solutions across platforms.',
+				label: 'Augmented Reality Development',
+				body: 'Interactive AR applications for product demonstrations, digital overlays, and mobile experiences.',
+			},
+			{
+				href: '/services/mixed-reality-development-company/',
+				label: 'Mixed Reality Development',
+				body: 'Spatial applications that connect interactive digital content with physical environments.',
 			},
 			{
 				href: '/services/apple-vision-pro-development/',
 				label: 'Apple Vision Pro Development',
-				body: 'Explore spatial computing and native visionOS experiences.',
+				body: 'Native visionOS applications for spatial productivity, immersive visualization, and enterprise workflows.',
 			},
 			{
 				href: '/services/meta-quest-development/',
 				label: 'Meta Quest Development',
-				body: 'Explore standalone VR, gaming and mixed reality applications.',
+				body: 'Standalone VR and mixed reality applications optimized for Meta Horizon OS.',
+			},
+			{
+				href: '/services/extended-reality-development/',
+				label: 'Extended Reality Development',
+				body: 'Discover XR development services across devices, platforms, and operating systems.',
 			},
 		],
 	},
 	insights: {
 		title: 'Insights Into Android XR and Spatial Computing',
-		lead: 'Help buyers make informed technical and business decisions with relevant resources.',
+		lead: 'Explore technical resources and platform considerations to make informed decisions about development, hardware selection, and project investment.',
 		items: [
 			{
 				index: '01',
-				title: 'Android XR Development Guide',
-				body: 'Native apps, spatialization and immersive development for the Android XR ecosystem.',
-				source: 'Source: Android XR development practice',
+				title: 'Extending Existing Android Applications',
+				body: 'Compatible Android applications can already run on Galaxy XR. Businesses can extend their existing software with spatial panels, interactive 3D models, and immersive functionality without necessarily rebuilding the entire application.',
+				source: 'Source: Google Android XR Development',
 			},
 			{
 				index: '02',
-				title: 'Galaxy XR vs Other Headsets',
-				body: 'Platform selection guidance for enterprise use cases across Galaxy XR, Quest and Vision Pro.',
-				source: 'Source: Multi-headset XR program design',
+				title: 'Choosing Between Home Space and Full Space',
+				body: 'Android XR supports conventional application windows in Home Space and dedicated immersive experiences in Full Space. Selecting the appropriate mode helps determine interface complexity, development scope, and interaction requirements.',
+				source: 'Source: Android XR Design Foundations',
 			},
 			{
 				index: '03',
-				title: 'Official Android XR Documentation',
-				body: 'Explore the development ecosystem and current tool guidance from Android XR.',
-				source: 'Source: developer.android.com/develop/xr',
+				title: 'Selecting the Right XR Development Framework',
+				body: 'Jetpack XR SDK supports native Android spatial interfaces, while Unity, Unreal Engine, and OpenXR offer development options for interactive 3D applications. Existing software architecture and graphics requirements should guide framework selection.',
+				source: 'Source: Google Android XR Development Tools',
 			},
 			{
 				index: '04',
-				title: 'Device-first validation',
-				body: 'Early hardware prototypes reduce risk before large content and integration budgets commit.',
-				source: 'Source: Spatial computing project delivery',
+				title: 'Performance and Application Quality',
+				body: "Google's Android XR quality guidelines address rendering performance, interaction accessibility, visual comfort, and application behavior. Including these requirements during development helps identify technical issues before distribution.",
+				source: 'Source: Android XR Publishing and Distribution Guidelines',
 			},
 		],
 	},
 	faqs: {
 		eyebrow: 'Answers',
 		title: 'Frequently Asked Questions',
-		lead: 'Practical answers for businesses evaluating Android XR development.',
+		lead: 'Direct answers for teams evaluating Samsung Galaxy XR and Android XR development.',
 		items: [
-			{
-				question: 'What is Samsung Galaxy XR development?',
-				answer:
-					'It is the process of creating spatial applications, interactive 3D experiences and immersive software for Samsung Galaxy XR, which runs Android XR. Projects can include compatible Android apps, spatialized interfaces or fully immersive experiences.',
-			},
 			{
 				question: 'How much does Samsung Galaxy XR app development cost?',
 				answer:
-					'Cost depends on functionality, 3D content, spatial interaction design, integrations, testing and distribution. A defined project scope is needed for a reliable estimate.',
+					'Development costs depend on application complexity, spatial interface design, 3D asset requirements, integrations, and hardware optimization. EuphoriaXR provides a custom quotation after evaluating your existing software, intended functionality, and deployment requirements.',
 			},
 			{
 				question: 'How long does it take to develop a Galaxy XR application?',
 				answer:
-					'Timelines vary by complexity, asset readiness, technical integrations and testing requirements. A focused prototype usually requires less work than a complete enterprise application.',
+					'Project timelines depend on whether you are spatializing an existing Android application or developing immersive software from scratch. Content readiness, custom features, backend integrations, and device testing also influence the development schedule.',
 			},
 			{
-				question: 'Can existing Android apps run on Samsung Galaxy XR?',
+				question: 'Why should I hire EuphoriaXR for Android XR development?',
 				answer:
-					'Many compatible Android mobile and large-screen apps can run as panels on Android XR. Testing is still needed, and spatial features may require additional development.',
+					'EuphoriaXR brings together immersive software engineering, spatial interface design, 3D content production, and XR performance optimization. We help businesses select suitable development frameworks and establish project requirements before committing to production.',
 			},
 			{
-				question: 'What programming languages are used for Android XR development?',
+				question: 'Can you convert our existing Android app into a spatial application?',
 				answer:
-					'Kotlin and Java are options for native Android development. Unity commonly uses C#, while Unreal Engine projects may use C++ and Blueprints. The choice depends on the application.',
+					'Yes. We evaluate your existing codebase, interface layouts, dependencies, and functionality to determine which components can be retained. Our developers can then introduce spatial panels, interactive 3D content, and supported immersive features where they add practical value.',
 			},
 			{
-				question: 'What is the Jetpack XR SDK?',
+				question: 'Can you port our Meta Quest or Apple Vision Pro application to Galaxy XR?',
 				answer:
-					'It is a set of Android development libraries for spatial interfaces, 3D content and supported perception features. It can help developers adapt existing Android apps or create new XR experiences.',
+					'We assess existing source code, 3D assets, rendering pipelines, interaction systems, and platform dependencies to determine migration feasibility. Reusable components depend on the original framework, while platform-specific functionality may require redevelopment.',
 			},
 			{
-				question: 'Can Galaxy XR be used for enterprise training?',
+				question: 'Can you develop a Samsung Galaxy XR prototype before full development?',
 				answer:
-					'Yes. Businesses can create immersive simulations, guided learning and visualization experiences. The suitability of a training application depends on hardware access, user needs, safety and the intended learning objectives.',
+					'Yes. We can build a proof of concept to evaluate core interactions, spatial functionality, hardware performance, and technical feasibility before expanding the project into a production application.',
 			},
 			{
-				question: 'What is the difference between Android XR and visionOS?',
+				question: 'Do you develop custom Android XR applications for enterprises?',
 				answer:
-					'Android XR is Google’s XR operating system and development ecosystem, while visionOS is Apple’s spatial computing platform. They use different native frameworks and distribution ecosystems.',
+					'Yes. Our enterprise XR development services cover interactive training, engineering visualization, spatial workspaces, equipment demonstrations, and operational applications tailored to specific business requirements.',
 			},
 			{
-				question: 'Should I use Jetpack XR SDK, Unity or Unreal Engine?',
+				question: 'Can you integrate XR applications with our existing enterprise software?',
 				answer:
-					'Jetpack XR is a natural fit for native Android interfaces. Unity or Unreal may suit real-time 3D games and immersive environments. Choose based on existing code, graphics requirements, team expertise and supported features.',
+					'We can connect spatial applications with ERP platforms, learning management systems, cloud databases, analytics tools, and custom business APIs, depending on available interfaces, authentication requirements, and data security policies.',
 			},
 			{
-				question: 'Can Meta Quest or other VR apps be ported to Galaxy XR?',
+				question: 'Do you offer performance optimization for existing Galaxy XR applications?',
 				answer:
-					'Potentially. OpenXR-based or engine-based projects may have reusable components, but input, rendering, platform-specific APIs, entitlements and performance need compatibility review.',
+					'Yes. We evaluate rendering workloads, shader complexity, texture sizes, memory allocation, frame rates, and application responsiveness to identify performance bottlenecks and improve software efficiency.',
 			},
 			{
-				question: 'How are Samsung Galaxy XR applications published?',
+				question: 'Can you publish our Galaxy XR application on Google Play?',
 				answer:
-					'Eligible Android XR apps may be distributed through Google Play, subject to applicable app quality and publishing requirements. Enterprise distribution needs a separate review of available channels and device policies.',
+					'We assist with application packaging, manifest configuration, compatibility testing, publishing requirements, and submission preparation. Final distribution depends on Google Play policies and applicable application review requirements.',
 			},
 			{
-				question: 'How do I choose a Samsung Galaxy XR development company?',
+				question: 'Do you provide Android XR application maintenance and support?',
 				answer:
-					'Look for relevant XR projects, native or 3D engineering experience, transparent scoping, device testing plans and support arrangements. Ask for evidence of actual Galaxy XR work before relying on platform-specific claims.',
+					'Our post-launch support covers software updates, SDK compatibility, bug fixes, feature enhancements, and performance improvements. Maintenance requirements and responsibilities are defined within the project agreement.',
+			},
+			{
+				question: 'How can I get a quote for Samsung Galaxy XR development services?',
+				answer:
+					'Contact EuphoriaXR with your application concept, business objectives, target users, existing software, and required features. Our team will evaluate the technical scope and prepare a development proposal with estimated costs and timelines.',
 			},
 		],
 	},
 	talk: {
 		title: "Let's Build Your Samsung Galaxy XR Experience",
-		sub: 'Tell us about your product, users and intended deployment. Explore a practical development path with Euphoria XR.',
+		sub: 'Partner with EuphoriaXR on Samsung Galaxy XR development.',
 	},
-};
+} as const;
 
 export function isSamsungGalaxyXrPage(slug: string) {
 	return slug === samsungGalaxyXrServiceSlug;

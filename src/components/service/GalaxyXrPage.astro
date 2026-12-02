@@ -19,7 +19,6 @@ const crumbs = [
 	{ name: 'Home', href: '/' },
 	{ name: page.navLabel, href: `/${page.slug}/` },
 ];
-const heroPhoto = photoFor(page.image);
 const talkBenefits = page.benefits.slice(0, 6);
 ---
 
@@ -32,14 +31,15 @@ const talkBenefits = page.benefits.slice(0, 6);
 
 	{/* 01 — Hero */}
 	<section class="svc-hero" aria-labelledby="svc-title">
-		<div class="svc-hero-frame">
-			<Image
-				src={heroPhoto}
+		<div class="svc-hero-frame dt-hero-frame">
+			<img
+				src={gx.heroImage}
 				alt={`${page.serviceType}. ${page.keywords.primary}.`}
-				widths={[800, 1280, 1800]}
-				sizes="100vw"
+				width="1920"
+				height="1080"
 				loading="eager"
 				fetchpriority="high"
+				decoding="async"
 			/>
 			<div class="svc-hero-copy">
 				<h1 id="svc-title">
@@ -133,7 +133,7 @@ const talkBenefits = page.benefits.slice(0, 6);
 				}
 			</div>
 			<p class="svc-cta-row">
-				<a class="svc-pill svc-pill-light" href="/contact/">Submit a Project Inquiry</a>
+				<a class="svc-pill svc-pill-light" href={gx.services.cta.href}>{gx.services.cta.label}</a>
 			</p>
 		</div>
 	</section>
@@ -186,7 +186,7 @@ const talkBenefits = page.benefits.slice(0, 6);
 				</div>
 			</div>
 			<p class="svc-cases-cta">
-				<a class="svc-pill svc-pill-light" href="/portfolio/">View Verified XR Portfolio</a>
+				<a class="svc-pill svc-pill-light" href={gx.work.cta.href}>{gx.work.cta.label}</a>
 			</p>
 		</div>
 	</section>
@@ -432,6 +432,17 @@ const talkBenefits = page.benefits.slice(0, 6);
 					gx.related.items.map((item) => (
 						<li>
 							<a class="vp-related-card" href={item.href} data-reveal>
+								{'image' in item && item.image ? (
+									<img
+										class="vp-related-media"
+										src={item.image}
+										alt=""
+										width="640"
+										height="400"
+										loading="lazy"
+										decoding="async"
+									/>
+								) : null}
 								<span class="vp-related-plus" aria-hidden="true">+</span>
 								<span class="vp-related-copy">
 									<strong>{item.label}</strong>

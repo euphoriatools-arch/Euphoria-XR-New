@@ -1,13 +1,14 @@
 export const metaQuestServiceSlug = 'services/meta-quest-development';
 
 export const metaQuestPage = {
+	heroImage: '/meta-quest/images/header.webp',
 	heroLines: ['Meta Quest', 'Development Company'] as const,
 	summary:
-		'Custom Meta Quest apps for VR training, mixed reality workflows, immersive games, and scalable enterprise deployment.',
+		'We engineer custom VR and mixed reality applications for Meta Quest, helping enterprises, startups, and global brands transform complex workflows, interactive products, and immersive experiences into software built for standalone XR hardware.',
 	credibility: {
 		eyebrow: 'XR Expertise & Business Credibility',
-		headline: 'Custom Meta Quest Development Solutions',
-		body: 'Meta Quest development delivers standalone VR and mixed reality experiences for training, simulation, product visualization, games, and enterprise programs. Start with the use case, then choose the right Quest device and interaction model.',
+		headline: 'Custom Meta Quest App Development Solutions',
+		body: 'EuphoriaXR develops custom Meta Quest applications for enterprises and global brands, combining real-time 3D engineering, spatial interaction design, and device-specific optimization to deliver immersive training, simulations, and interactive business solutions.',
 		counters: [
 			{ value: '10+', label: 'Years in AR, VR, MR and Spatial Computing' },
 			{ value: '300+', label: 'Successful projects launched' },
@@ -16,71 +17,75 @@ export const metaQuestPage = {
 		],
 	},
 	services: {
-		title: 'Our Meta Quest Development Services.',
-		lead: 'Develop the right immersive experience for your audience, business objectives and target hardware.',
+		title: 'Our Meta Quest Development Services',
+		lead: 'We deliver custom XR development services, combining immersive design, real-time 3D engineering, and platform-specific technologies to build applications aligned with your business objectives.',
 		items: [
 			{
-				title: 'Custom Meta Quest Apps',
-				body: 'Create tailored standalone applications with intuitive interactions and business-specific workflows.',
+				title: 'Custom Meta Quest App Development',
+				body: 'We develop standalone VR and mixed reality applications tailored to business requirements, integrating interactive 3D environments, custom functionality, spatial interfaces, and hardware-specific performance optimization.',
 			},
 			{
-				title: 'VR Game Development',
-				body: 'Design interactive worlds, game mechanics, controller input and engaging gameplay loops.',
+				title: 'Meta Quest VR Game Development',
+				body: 'We create immersive VR games featuring interactive environments, physics-based mechanics, responsive controls, and engaging gameplay systems, optimized for standalone headset performance and comfortable player experiences.',
 			},
 			{
-				title: 'Mixed Reality Development',
-				body: 'Combine digital objects and physical surroundings using supported passthrough and spatial features.',
+				title: 'Mixed Reality App Development',
+				body: 'We build environment-aware applications using color passthrough, spatial anchors, and scene understanding to integrate interactive digital content into physical spaces for commercial and enterprise use.',
 			},
 			{
-				title: 'Enterprise VR Solutions',
-				body: 'Build experiences for onboarding, design reviews, collaboration and repeatable workflows.',
+				title: 'Enterprise VR Development',
+				body: 'We engineer immersive enterprise applications for workforce collaboration, operational workflows, and product visualization, incorporating existing business systems, secure authentication, and scalable deployment where required.',
 			},
 			{
 				title: 'VR Training & Simulation',
-				body: 'Create safe, repeatable practice scenarios with feedback and assessment where appropriate.',
+				body: 'We develop interactive simulations that replicate workplace environments, equipment operations, and complex procedures, enabling employees to practice critical skills through guided tasks and performance assessments.',
 			},
 			{
-				title: 'Multiplayer VR Experiences',
-				body: 'Plan shared sessions, networking, avatars and synchronized interactions for social experiences.',
+				title: 'Multiplayer VR Development',
+				body: 'We create shared virtual environments featuring real-time networking, synchronized interactions, customizable avatars, and voice communication for collaborative training, multiplayer gaming, and remote enterprise experiences.',
 			},
 			{
 				title: 'Cross-Platform XR Migration',
-				body: 'Evaluate existing VR or PC projects and adapt input, assets and runtime requirements.',
+				body: 'We migrate existing Oculus and PC VR applications to standalone Quest hardware, optimizing rendering pipelines, interaction systems, and 3D assets for platform compatibility and performance.',
 			},
 			{
 				title: 'Immersive UI/UX Design',
-				body: 'Design menus, locomotion, accessibility and comfortable interactions for headset users.',
+				body: 'We design intuitive spatial interfaces, gesture-based interactions, and navigation systems that prioritize accessibility, visual clarity, natural movement, and user comfort across virtual and mixed reality environments.',
 			},
 			{
-				title: 'Deployment & Support',
-				body: 'Prepare builds, testing, store submission and post-launch maintenance according to scope.',
+				title: 'Application Deployment & Support',
+				body: 'We manage application testing, Meta Horizon Store submission, and supported private distribution, providing ongoing maintenance, SDK compatibility updates, technical troubleshooting, and post-launch performance improvements.',
 			},
 		],
 	},
 	work: {
 		eyebrow: 'Experience',
 		title: 'Explore Our Immersive Development Work',
-		lead: 'Illustrated use cases show how XR can address real business needs. Explore Euphoria XR’s portfolio for verified project details.',
+		lead: 'Learn how immersive software supports medical learning, interactive education, and workforce training through these illustrative real-world business use cases.',
+		cta: { href: '/portfolio/', label: 'Explore Our XR Portfolio' },
 		items: [
 			{
 				title: 'Medical Simulation',
 				meta: 'Healthcare · Simulation',
-				body: 'Explore anatomy and practice non-clinical training scenarios in 3D.',
-				image: 'lab' as const,
+				body: 'Explore interactive anatomical models and rehearse simulated clinical procedures.',
+				image: '/meta-quest/images/healthcare-vr-medical-simulation.webp',
+				imageAlt: 'Healthcare VR and medical simulation on Meta Quest',
 				href: '/portfolio/',
 			},
 			{
 				title: 'Immersive Education',
 				meta: 'Education · Learning',
-				body: 'Visualize complex subjects through interactive models and guided learning.',
-				image: 'ridge' as const,
+				body: 'Bring complex learning concepts to life through interactive visualization.',
+				image: '/meta-quest/images/immersive-education-workforce-training.webp',
+				imageAlt: 'Immersive education and workforce training',
 				href: '/portfolio/',
 			},
 			{
 				title: 'VR Safety Training',
 				meta: 'Training · Safety',
-				body: 'Practice equipment procedures in controlled virtual environments.',
-				image: 'vr' as const,
+				body: 'Rehearse equipment procedures within controlled virtual environments.',
+				image: '/meta-quest/images/vr-manufacturing-industrial-safety.webp',
+				imageAlt: 'VR safety and industrial training on Meta Quest',
 				href: '/portfolio/',
 			},
 		],
@@ -88,140 +93,156 @@ export const metaQuestPage = {
 	platform: {
 		eyebrow: 'Devices we develop for',
 		title: 'Meta Quest Devices We Develop For',
-		lead: 'Plan your product around the headset’s capabilities, target user needs and required features.',
+		lead: 'We develop applications for Meta Quest headsets based on project requirements, visual complexity, interaction models, and deployment scale. Our engineers account for each device’s processing capabilities, optical characteristics, tracking systems, and mixed reality features to deliver immersive experiences optimized for their intended users and environments.',
 		items: [
 			{
 				name: 'Meta Quest 3',
-				body: 'Higher-resolution display and pancake optics; a useful option for detailed 3D experiences, visualization and precision-oriented workflows.',
+				body: 'Pancake optics and higher display resolution make Quest 3 suitable for detailed visualization and precision-oriented interactions.',
 				image: '/headsets/meta.webp',
-				imageAlt: 'Concept illustration of Meta Quest 3',
+				imageAlt: 'Meta Quest 3 headset',
 			},
 			{
 				name: 'Meta Quest 3S',
-				body: 'A more accessible entry point with full-color passthrough and the same Snapdragon XR2 Gen 2 chipset as Quest 3.',
+				body: 'Quest 3S combines full-color passthrough and Snapdragon XR2 Gen 2 processing for cost-conscious training programs and immersive consumer applications.',
 				image: '/headsets/ar/meta.webp',
-				imageAlt: 'Concept illustration of Meta Quest 3S',
+				imageAlt: 'Meta Quest 3S headset',
 			},
 		],
-		note: 'Both devices support tracked controllers, hand tracking and mixed reality. Actual feature availability depends on SDK versions, device configuration and the application. Existing Quest 2 or Quest Pro deployments require a separate compatibility review.',
+		note: 'Both devices support tracked controllers, hand tracking and mixed reality. Actual feature availability depends on SDK versions, device configuration and the application.',
 	},
 	advancedFeatures: {
 		eyebrow: 'Platform Capabilities',
 		title: 'Advanced Meta Quest Development Capabilities',
-		lead: 'Choose the experience mode first, then define the interaction model, performance budget and data requirements.',
+		lead: 'We combine spatial interaction, environment understanding, and optimized rendering to support your application’s functional requirements.',
 		concepts: [
 			{
 				title: 'Fully Immersive VR',
-				body: 'Replace the real-world view with a designed virtual environment for games, training and guided experiences.',
-				image: '/headsets/meta.webp',
-				imageAlt: 'Illustrative concept of fully immersive VR on Meta Quest',
+				body: 'We build interactive virtual environments with tracked movement, object manipulation, and simulations for immersive experiences.',
+				image: '/meta-quest/images/fully-immersive-vr.webp',
+				imageAlt: 'Fully immersive VR on Meta Quest',
 			},
 			{
 				title: 'Mixed Reality & Passthrough',
-				body: 'Blend digital objects with the user’s physical surroundings on supported devices.',
-				image: '/headsets/ar/meta.webp',
-				imageAlt: 'Illustrative concept of mixed reality passthrough on Meta Quest',
+				body: 'We integrate digital objects into physical environments using color passthrough, spatial anchors, and scene understanding.',
+				image: '/meta-quest/images/mixed-reality-passthrough.webp',
+				imageAlt: 'Mixed reality passthrough on Meta Quest',
 			},
 			{
-				title: 'Shared Experiences',
-				body: 'Plan multiplayer interactions, session synchronization and collaborative experiences.',
-				image: '/headsets/ar/webxr.webp',
-				imageAlt: 'Illustrative concept of shared multiplayer VR experiences',
+				title: 'Shared Immersive Experiences',
+				body: 'We synchronize avatars, shared objects, and virtual interactions to support multiplayer applications and remote collaboration.',
+				image: '/meta-quest/images/shared-immersive-experiences.webp',
+				imageAlt: 'Shared multiplayer VR experiences',
+			},
+			{
+				title: 'Hand & Controller Tracking',
+				body: 'We implement gesture recognition and tracked controller inputs to support natural navigation and precise interactions.',
+				image: '/meta-quest/images/hand-controller-tracking.webp',
+				imageAlt: 'Hand and controller tracking on Meta Quest',
+			},
+			{
+				title: 'Spatial Audio & Haptics',
+				body: 'We combine directional audio and tactile feedback to reinforce spatial awareness and improve interaction clarity.',
+				image: '/meta-quest/images/spatial-audio-haptics.webp',
+				imageAlt: 'Spatial audio and haptics on Meta Quest',
 			},
 		],
 		items: [
 			{
-				title: 'Hand & controller input',
-				body: 'Choose natural gestures or precise tracked controls based on the task.',
-			},
-			{
-				title: 'Spatial audio & haptics',
-				body: 'Use directional sound and feedback to reinforce interactions.',
-			},
-			{
-				title: 'Performance & comfort',
-				body: 'Profile frame timing, optimize assets and offer comfort options.',
+				title: 'Performance & User Comfort',
+				body: 'We optimize rendering workloads, frame timing, and locomotion settings to support stable performance and comfort.',
 			},
 		],
 	},
 	industries: {
 		eyebrow: 'Business Use Cases',
 		title: 'Meta Quest Solutions Across Industries',
-		lead: 'Use immersive software when spatial practice, visualization or interactive participation adds meaningful value.',
+		lead: 'We develop industry-specific immersive applications that address operational challenges, enhance experiential learning, streamline spatial visualization, and create interactive customer experiences across diverse business sectors.',
 		items: [
 			{
-				title: 'Healthcare & Medical',
-				body: 'Anatomy education, procedural familiarization and non-clinical practice environments.',
+				title: 'Healthcare VR & Medical Simulation',
+				body: 'We develop immersive healthcare applications for anatomical visualization, clinical procedure rehearsal, and medical equipment training.',
+				image: '/meta-quest/images/healthcare-vr-medical-simulation.webp',
+				imageAlt: 'Healthcare VR and medical simulation on Meta Quest',
 			},
 			{
-				title: 'Education & Training',
-				body: 'Interactive lessons, virtual labs and guided learning activities.',
+				title: 'Immersive Education & Workforce Training',
+				body: 'We build virtual laboratories, interactive learning modules, and immersive training programs with integrated skills assessments.',
+				image: '/meta-quest/images/immersive-education-workforce-training.webp',
+				imageAlt: 'Immersive education and workforce training',
 			},
 			{
-				title: 'Manufacturing & Safety',
-				body: 'Equipment familiarization, scenario-based training and process walkthroughs.',
+				title: 'VR for Manufacturing & Industrial Safety',
+				body: 'We simulate industrial equipment operation, assembly procedures, and workplace hazards through repeatable virtual training scenarios.',
+				image: '/meta-quest/images/vr-manufacturing-industrial-safety.webp',
+				imageAlt: 'VR manufacturing and industrial safety training',
 			},
 			{
-				title: 'Real Estate & Architecture',
-				body: 'Virtual tours, spatial layout reviews and interactive property visualization.',
+				title: 'Architectural VR & Real Estate Visualization',
+				body: 'We transform BIM models into immersive walkthroughs, enabling stakeholders to review layouts and evaluate designs.',
+				image: '/meta-quest/images/architectural-vr-real-estate.webp',
+				imageAlt: 'Architectural VR and real estate visualization',
 			},
 			{
-				title: 'Retail & E-Commerce',
-				body: 'Immersive showrooms, product demonstrations and configurators.',
+				title: 'Virtual Retail & Product Visualization',
+				body: 'We create virtual showrooms and interactive product configurators that let customers explore products at scale.',
+				image: '/meta-quest/images/virtual-retail-product-visualization.webp',
+				imageAlt: 'Virtual retail and product visualization',
 			},
 			{
-				title: 'Gaming & Entertainment',
-				body: 'Interactive worlds, virtual events and engaging narrative experiences.',
+				title: 'Meta Quest Gaming & Entertainment',
+				body: 'We develop interactive games, multiplayer environments, and immersive narratives optimized for standalone virtual reality hardware.',
+				image: '/meta-quest/images/meta-quest-gaming-entertainment.webp',
+				imageAlt: 'Meta Quest gaming and entertainment',
 			},
 		],
 	},
 	stack: {
 		title: 'Our Meta Quest Technology Stack',
-		lead: 'Select the engine, SDK, and content pipeline that fit performance, interactions, and store or enterprise deployment.',
+		lead: 'At EuphoriaXR, we combine platform-specific SDKs, real-time 3D engines, and immersive development frameworks to build Meta Quest applications optimized for standalone performance, spatial interactions, cross-platform compatibility, and enterprise deployment.',
 		items: [
 			{
 				name: 'Meta XR SDK',
-				body: 'Core Quest APIs for tracking, passthrough, interactions, and platform features.',
+				body: 'We integrate Meta’s native APIs for hand tracking, passthrough, spatial anchors, scene understanding, and immersive interactions.',
 				icon: '/stack/meta-quest/meta-xr.png',
 			},
 			{
 				name: 'Unity',
-				body: 'Primary real-time 3D engine for Quest apps, training, and immersive products.',
+				body: 'Our developers use Unity to build interactive VR applications, mixed reality experiences, training simulations, and immersive games.',
 				icon: '/stack/meta-quest/unity.png',
 			},
 			{
 				name: 'Unreal Engine',
-				body: 'High-fidelity visuals when cinematic quality and complex scenes matter.',
+				body: 'We leverage Unreal Engine for advanced 3D rendering, realistic environments, interactive simulations, and visually detailed immersive experiences.',
 				icon: '/stack/meta-quest/unreal.png',
 			},
 			{
 				name: 'OpenXR',
-				body: 'Standards-based input and runtime paths for portable XR foundations.',
+				body: 'We implement OpenXR to support standardized XR interactions, cross-platform compatibility, and reduced dependency on proprietary runtime architectures.',
 				icon: '/stack/meta-quest/openxr.png',
 			},
 			{
-				name: 'C# / C++',
-				body: 'Application logic, systems integration, and performance-critical features.',
+				name: 'C# & C++',
+				body: 'Our developers use C# and C++ for application logic, custom interactions, systems integration, and performance-critical functionality.',
 				icon: '/stack/meta-quest/csharp.png',
 			},
 			{
 				name: '3D Content Pipeline',
-				body: 'Optimized models, materials, and animation for Quest performance budgets.',
+				body: 'We create and optimize 3D models, textures, materials, and animations for standalone headset rendering and performance requirements.',
 				icon: '/stack/meta-quest/blender.png',
 			},
 			{
-				name: 'Android / Quest OS',
-				body: 'Device packaging, permissions, and platform-specific Quest requirements.',
+				name: 'Meta Horizon OS',
+				body: 'We develop applications around Meta Horizon OS requirements, including device permissions, application packaging, platform integrations, and distribution.',
 				icon: '/stack/meta-quest/android.png',
 			},
 			{
-				name: 'WebXR (when needed)',
-				body: 'Browser-based XR companions or prototypes alongside native Quest builds.',
+				name: 'WebXR',
+				body: 'We develop browser-based immersive experiences accessible through Meta Quest without requiring users to install dedicated native applications.',
 				icon: '/stack/meta-quest/webxr.png',
 			},
 			{
-				name: 'Testing & Distribution',
-				body: 'Device QA, Horizon Store publishing, and managed fleet deployment planning.',
+				name: 'Meta Quest Developer Tools',
+				body: 'We use Meta’s developer tools for hardware testing, performance profiling, application debugging, build management, and deployment preparation.',
 				icon: '/stack/meta-quest/testing.png',
 			},
 		],
@@ -229,107 +250,107 @@ export const metaQuestPage = {
 	process: {
 		eyebrow: 'Delivery Workflow',
 		title: 'Our Meta Quest Development Process',
-		lead: 'A clear project plan reduces avoidable rework and aligns the immersive experience with measurable business objectives.',
+		lead: 'We follow a structured development process to build, optimize, and deploy custom Meta Quest applications.',
 		steps: [
 			{
 				title: 'Discovery & Consultation',
-				body: 'Identify the users, intended experience, constraints and success criteria.',
+				body: 'We assess business objectives, user needs, and Meta Quest requirements.',
 				icon: '/stack/meta-quest/process/01-discovery.png',
 			},
 			{
 				title: 'Strategy & Technical Planning',
-				body: 'Define target headsets, architecture, features, budget and milestones.',
+				body: 'We define application architecture, technical requirements, integrations, and project milestones.',
 				icon: '/stack/meta-quest/process/02-strategy.png',
 			},
 			{
 				title: 'Immersive UI/UX Design',
-				body: 'Prototype user journeys, input patterns, accessibility and locomotion.',
+				body: 'We design spatial interfaces, intuitive interactions, and comfortable user journeys.',
 				icon: '/stack/meta-quest/process/03-spatial-ux.png',
 			},
 			{
 				title: 'Prototyping & Development',
-				body: 'Build core interactions, 3D content, application logic and integrations.',
+				body: 'We build functional prototypes and develop optimized Meta Quest applications.',
 				icon: '/stack/meta-quest/process/04-prototyping.png',
 			},
 			{
 				title: 'Testing & Optimization',
-				body: 'Test on target hardware, profile performance and validate comfort.',
+				body: 'We test device compatibility, rendering performance, tracking accuracy, and functionality.',
 				icon: '/stack/meta-quest/process/05-testing.png',
 			},
 			{
 				title: 'Deployment & Launch',
-				body: 'Prepare signed builds, store or approved enterprise distribution.',
+				body: 'We prepare applications for public distribution or private enterprise deployment.',
 				icon: '/stack/meta-quest/process/06-deployment.png',
 			},
 			{
 				title: 'Maintenance & Support',
-				body: 'Plan updates, compatibility checks, issue resolution and improvements.',
+				body: 'We provide technical support, compatibility updates, and ongoing performance improvements.',
 				icon: '/stack/meta-quest/process/07-maintenance.png',
 			},
 		],
-		cta: { href: '/about/', label: 'Learn More About EuphoriaXR' },
+		cta: { href: '/contact/', label: 'Discuss Your Project' },
 	},
 	cost: {
 		eyebrow: 'Project Planning',
 		title: 'How Much Does Meta Quest Development Cost?',
-		lead: 'The cost of a Meta Quest project depends on its features, 3D assets, target devices, integrations, performance requirements and deployment plan. An accurate estimate starts with a defined scope.',
+		lead: 'Meta Quest development costs depend on application complexity, custom 3D assets, hardware compatibility, third-party integrations, interaction requirements, performance optimization, and deployment scope.',
 		tiers: [
 			{
 				label: 'Lower Complexity',
 				title: 'Proof of Concept',
-				body: 'Validate the core idea, a small environment or key interaction before committing to full production.',
+				body: 'We develop functional prototypes to validate core interactions, technical feasibility, and immersive concepts before full production.',
 			},
 			{
 				label: 'Moderate Complexity',
-				title: 'Custom VR / MR App',
-				body: 'Develop a defined user experience with original assets, custom functionality and testing.',
+				title: 'Custom VR & MR Applications',
+				body: 'We develop custom Meta Quest applications featuring interactive environments, original 3D assets, platform integrations, and optimized performance.',
 			},
 			{
 				label: 'Higher Complexity',
-				title: 'Enterprise XR Platform',
-				body: 'Plan complex simulations, integrations, security, analytics and deployment across teams.',
+				title: 'Enterprise XR Platforms',
+				body: 'We build enterprise XR platforms with advanced simulations, multiplayer functionality, business system integrations, analytics, and centralized deployment capabilities.',
 			},
 		],
 		timeline: {
-			title: 'What affects your timeline?',
-			body: 'A focused prototype typically has fewer dependencies than a production app. Multiplayer, high-fidelity 3D content, enterprise integration, extensive device testing and store review can add time. We recommend agreeing on milestones after discovery rather than relying on a generic delivery promise.',
+			title: 'What Affects Your Development Timeline?',
+			body: 'Development timelines depend on feature complexity, 3D content requirements, multiplayer functionality, system integrations, hardware testing, and distribution requirements. At EuphoriaXR, we establish project milestones and delivery schedules after evaluating your technical and business requirements.',
 		},
 		cta: { href: '/contact/', label: 'Request a Custom Project Estimate' },
 	},
 	why: {
 		eyebrow: 'Partnership',
-		title: 'Why Choose Euphoria XR for Meta Quest Development?',
-		lead: 'Work with an XR-focused development partner that can connect the business case with immersive design and engineering.',
+		title: 'Why Choose EuphoriaXR for Meta Quest Development?',
+		lead: 'Our XR expertise combines immersive design, platform engineering, and hardware optimization to address business requirements.',
 		items: [
 			{
-				label: '01 / Experience',
-				title: 'Relevant VR work',
-				body: 'See our portfolio of immersive training and simulation work.',
+				label: 'Expertise',
+				title: 'Proven XR Expertise',
+				body: 'We bring extensive experience developing immersive applications across multiple industries.',
 			},
 			{
-				label: '02 / Business Fit',
-				title: 'Goal-led planning',
-				body: 'Define the user, workflow and business goals.',
+				label: 'Business Fit',
+				title: 'Business-Focused Development',
+				body: 'We align application functionality with your operational and commercial objectives.',
 			},
 			{
-				label: '03 / Design',
-				title: 'Immersive UX',
-				body: 'Consider interaction clarity, usability, comfort and accessibility from the start.',
+				label: 'Design',
+				title: 'Immersive UI/UX Expertise',
+				body: 'We prioritize intuitive spatial interactions, accessibility, and immersive user comfort.',
 			},
 			{
-				label: '04 / Engineering',
-				title: 'Device-first architecture',
-				body: 'Plan runtime, assets and input for target hardware.',
+				label: 'Engineering',
+				title: 'Hardware-Specific Engineering',
+				body: 'We optimize application architecture, rendering, and interactions for Quest hardware.',
 			},
 			{
-				label: '05 / Quality',
-				title: 'Testing & optimization',
-				body: 'Define hardware testing and performance acceptance criteria during discovery.',
+				label: 'Quality',
+				title: 'Rigorous Testing & Optimization',
+				body: 'We validate application functionality, device compatibility, performance, and interaction responsiveness.',
 			},
 			{
-				label: '06 / Support',
-				title: 'Launch planning',
-				body: 'Plan release requirements and ongoing maintenance.',
+				label: 'Support',
+				title: 'Post-Launch Support',
+				body: 'We provide ongoing maintenance, technical assistance, and platform compatibility updates.',
 			},
 		],
 	},
@@ -337,116 +358,141 @@ export const metaQuestPage = {
 		title: 'Explore Our Extended Reality Development Services',
 		items: [
 			{
+				href: '/services/virtual-reality-development-company/',
+				label: 'Virtual Reality Development',
+				body: 'We develop immersive virtual environments, interactive simulations, and enterprise applications.',
+			},
+			{
 				href: '/services/augmented-reality-development-company/',
-				label: 'Extended Reality Development',
-				body: 'Explore AR, VR and MR services.',
+				label: 'Augmented Reality Development',
+				body: 'We create interactive AR experiences integrating digital content with reality.',
+			},
+			{
+				href: '/services/mixed-reality-development-company/',
+				label: 'Mixed Reality Development',
+				body: 'We build applications connecting physical environments with interactive digital objects.',
 			},
 			{
 				href: '/services/apple-vision-pro-development/',
 				label: 'Apple Vision Pro Development',
-				body: 'Explore visionOS and spatial computing.',
+				body: 'We develop native visionOS applications for enterprise spatial computing experiences.',
 			},
 			{
 				href: '/services/samsung-galaxy-xr-development/',
 				label: 'Samsung Galaxy XR Development',
-				body: 'Explore Android XR development.',
+				body: 'We create immersive applications and spatial experiences for Android XR.',
+			},
+			{
+				href: '/services/webar-development/',
+				label: 'WebAR & WebXR Development',
+				body: 'We develop browser-based immersive experiences without requiring dedicated application installations.',
+			},
+			{
+				href: '/services/virtual-reality-training/',
+				label: 'VR Training Simulation Development',
+				body: 'Interactive training software featuring realistic scenarios, procedural instructions, and performance assessments.',
+			},
+			{
+				href: '/services/extended-reality-development/',
+				label: 'Extended Reality Development',
+				body: 'Discover XR development services across devices, platforms, and operating systems.',
 			},
 		],
 	},
 	insights: {
 		title: 'Insights Into VR and Mixed Reality',
-		lead: 'Market and platform context that often shapes Meta Quest decisions.',
+		lead: 'Explore research findings and platform capabilities influencing immersive application development, enterprise training, and Meta Quest adoption.',
 		items: [
 			{
 				index: '01',
-				title: 'Quest scales immersive programs',
-				body: 'Organizations choose Quest when standalone VR/MR, headset price, and fleet logistics matter as much as visual fidelity.',
-				source: 'Source: Enterprise XR deployment patterns',
+				title: 'Faster Employee Training',
+				body: 'PwC’s soft skills training study found that VR participants completed their training four times faster than classroom learners, demonstrating its potential for time-efficient corporate training programs.',
+				source: 'Source: PwC – VR Soft Skills Training Study',
 			},
 			{
 				index: '02',
-				title: 'Passthrough expands the use case',
-				body: 'Color passthrough lets teams keep physical context—useful for guided work, demos, and hybrid training spaces.',
-				source: 'Source: Mixed reality product design',
+				title: 'Improved Training Confidence',
+				body: 'PwC reported that VR learners demonstrated 40% greater confidence in applying their training than classroom learners, highlighting the potential of immersive scenario-based learning.',
+				source: 'Source: PwC – Effectiveness of VR Training',
 			},
 			{
 				index: '03',
-				title: 'Comfort decides adoption',
-				body: 'Session length, locomotion, and UI density drive whether learners finish modules—or take the headset off early.',
-				source: 'Source: VR training delivery practice',
+				title: 'Expanding Mixed Reality Applications',
+				body: 'Meta Quest passthrough technology enables users to interact with virtual content while maintaining awareness of their physical surroundings, supporting hybrid training and visualization applications.',
+				source: 'Source: Meta – Passthrough Technology',
 			},
 			{
 				index: '04',
-				title: 'Pilot on real devices first',
-				body: 'Early Quest prototypes reduce risk before large content and integration budgets commit.',
-				source: 'Source: Immersive project delivery',
+				title: 'Standalone Performance Optimization',
+				body: 'Meta Quest applications operate within mobile hardware constraints, making asset optimization, memory management, rendering efficiency, and hardware testing essential development considerations.',
+				source: 'Source: Meta – Horizon OS Development Guide',
 			},
 		],
 	},
 	faqs: {
 		eyebrow: 'Answers',
 		title: 'Frequently Asked Questions',
-		lead: 'Direct, practical answers to common development questions from business buyers and technical decision-makers.',
+		lead: 'Direct answers for enterprise decision-makers, product leaders and technical teams planning Meta Quest development.',
 		items: [
 			{
-				question: 'What is Meta Quest development?',
+				question: 'How much does custom Meta Quest application development cost?',
 				answer:
-					'Meta Quest development is the creation of interactive virtual reality, mixed reality and spatial applications for Meta Quest headsets running Meta Horizon OS. It includes games, enterprise software, training simulations and immersive experiences.',
-			},
-			{
-				question: 'How much does Meta Quest app development cost?',
-				answer:
-					'Costs vary with functionality, 3D content, device compatibility, integrations and testing. A proof of concept usually requires less effort than a production multiplayer or enterprise application; a scoped estimate is more useful than a fixed generic price.',
+					'The cost depends on application complexity, 3D asset requirements, interactive features, system integrations, and deployment scope. At EuphoriaXR, we provide customized quotations based on your technical requirements, business objectives, and target devices.',
 			},
 			{
 				question: 'How long does it take to develop a Meta Quest application?',
 				answer:
-					'The timeline depends on the project’s scope, assets, technical complexity, testing and release requirements. A simple prototype generally takes less time than a fully integrated application. Establish milestones during discovery.',
+					'Development timelines vary according to project complexity, functionality, content requirements, and testing scope. We establish a detailed development roadmap and delivery milestones during the initial project consultation.',
 			},
 			{
-				question: 'What programming languages are used for Meta Quest development?',
+				question: 'Why should I hire EuphoriaXR for Meta Quest development?',
 				answer:
-					'Unity projects commonly use C#, while Unreal Engine projects can use C++ and Blueprints. Native Android and web approaches may use other languages depending on the application architecture.',
+					'EuphoriaXR combines XR development expertise, immersive UI/UX design, 3D content creation, hardware-specific optimization, and enterprise integration capabilities. We provide end-to-end development services, from initial consultation to deployment and ongoing maintenance.',
 			},
 			{
-				question: 'Is Unity or Unreal Engine better for Meta Quest development?',
+				question: 'Can I hire dedicated Meta Quest developers from EuphoriaXR?',
 				answer:
-					'Neither engine is universally better. Unity and Unreal Engine both support Quest development; choose based on team expertise, visual requirements, platform integrations, performance constraints and the project’s content pipeline.',
+					'Yes. We offer dedicated Meta Quest development resources based on your project requirements. Our developers can work alongside your existing technical team or manage the complete application development lifecycle.',
 			},
 			{
-				question: 'What is the difference between VR and mixed reality development?',
+				question: 'Do you develop applications for both Meta Quest 3 and Quest 3S?',
 				answer:
-					'VR creates a virtual environment that replaces the user’s real-world view. Mixed reality combines digital content with the physical surroundings, often through passthrough and spatial features.',
+					'Yes. We develop VR and mixed reality applications for both Meta Quest 3 and Quest 3S, optimizing rendering performance, spatial interactions, interface design, and functionality according to device capabilities.',
 			},
 			{
-				question: 'Can Meta Quest be used for enterprise training?',
+				question: 'Can you develop custom Meta Quest applications for enterprise training?',
 				answer:
-					'Yes. A Quest application can provide interactive, repeatable simulations for onboarding, equipment familiarization and skills practice. The use case should be tested against real training objectives.',
+					'Yes. We build enterprise training applications for workplace safety, equipment operation, employee onboarding, procedural training, and skills development, with optional performance tracking, interactive assessments, and reporting dashboards.',
 			},
 			{
-				question: 'Can an existing VR application be migrated to Meta Quest?',
+				question: 'Can you migrate our existing VR application to Meta Quest?',
 				answer:
-					'Yes. Migration depends on the original engine and runtime. Adapt input, graphics, memory and platform APIs, then test on target hardware.',
+					'Yes. Our developers assess your existing application architecture, assets, dependencies, and interaction systems before migrating and optimizing the application for compatible Meta Quest headsets.',
 			},
 			{
-				question: 'What is OpenXR in Meta Quest development?',
+				question: 'Can you integrate Meta Quest applications with our existing business systems?',
 				answer:
-					'OpenXR is an open standard that gives applications a common way to access XR runtimes and devices. It can reduce platform-specific code, but device-specific features may still require extensions or SDKs.',
+					'Yes. We can integrate Meta Quest applications with learning management systems, CRM platforms, ERP software, analytics dashboards, cloud infrastructure, and custom enterprise APIs, depending on your integration requirements.',
 			},
 			{
-				question: 'Can Meta Quest applications support multiplayer experiences?',
+				question: 'Do you offer Meta Quest application development for private enterprise deployment?',
 				answer:
-					'Yes. Multiplayer VR apps can use networking and synchronized sessions. Plan latency, user count, security, moderation and backend requirements.',
+					'Yes. We develop applications for internal business use and support private enterprise deployment through compatible device management and application distribution solutions.',
 			},
 			{
-				question: 'How are Meta Quest applications published and distributed?',
+				question: 'Can you help publish our application on the Meta Horizon Store?',
 				answer:
-					'Public releases need an app record, compliant build, metadata and Meta review. Private deployment requires a supported distribution channel. Approval is not guaranteed.',
+					'Yes. We assist with application packaging, technical compliance, performance optimization, store submission preparation, and release management. Final publication remains subject to Meta’s review and approval requirements.',
 			},
 			{
-				question: 'How do I choose a Meta Quest development company?',
+				question: 'Do you provide Meta Quest application maintenance and support?',
 				answer:
-					'Look for relevant XR projects, technical expertise, clear scope, real-device testing and a maintenance plan. Ask for platform-specific evidence.',
+					'Yes. Our post-launch services include bug fixes, performance optimization, feature enhancements, platform compatibility updates, and ongoing technical support based on your maintenance agreement.',
+			},
+			{
+				question: 'How do I get a quote for my Meta Quest development project?',
+				answer:
+					'Contact EuphoriaXR with your project requirements, intended use case, target devices, and desired functionality. Our team will evaluate the scope and provide a customized development proposal, estimated timeline, and project quotation.',
 			},
 		],
 	},
@@ -454,7 +500,7 @@ export const metaQuestPage = {
 		title: "Let's Build Your Meta Quest Experience",
 		sub: 'Partner with EuphoriaXR on Meta Quest development.',
 	},
-};
+} as const;
 
 export function isMetaQuestPage(slug: string) {
 	return slug === metaQuestServiceSlug;
