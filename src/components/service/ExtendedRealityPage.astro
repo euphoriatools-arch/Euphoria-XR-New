@@ -19,7 +19,6 @@ const crumbs = [
 	{ name: 'Home', href: '/' },
 	{ name: page.navLabel, href: page.slug ? `/${page.slug}/` : '#' },
 ];
-const heroPhoto = photoFor(page.image);
 const talkBenefits = page.benefits.slice(0, 6);
 ---
 
@@ -32,32 +31,34 @@ const talkBenefits = page.benefits.slice(0, 6);
 
 	{/* 01 — Hero */}
 	<section class="svc-hero" aria-labelledby="svc-title">
-		<div class="svc-hero-frame">
-			<Image
-				src={heroPhoto}
+		<div class="svc-hero-frame dt-hero-frame">
+			<img
+				src={xr.heroImage}
 				alt={`${page.serviceType}. ${page.keywords.primary}.`}
-				widths={[800, 1280, 1800]}
-				sizes="100vw"
+				width="1600"
+				height="800"
 				loading="eager"
 				fetchpriority="high"
+				decoding="async"
 			/>
 			<div class="svc-hero-copy">
-				<p class="svc-hero-eyebrow">{xr.heroEyebrow}</p>
 				<h1 id="svc-title">
 					{xr.heroLines[0]}
 					<span>{xr.heroLines[1]}</span>
 				</h1>
 				<div class="svc-hero-foot">
-					<p>{xr.summary}</p>
-					<p class="svc-hero-cta-row">
-						{
-							xr.heroCtas.map((cta, index) => (
-								<a class:list={['svc-pill', index === 0 ? 'svc-pill-light' : 'svc-pill-ghost']} href={cta.href}>
-									{cta.label}
-								</a>
-							))
-						}
-					</p>
+					<div class="svc-hero-foot-copy">
+						<p>{xr.summary}</p>
+						<p class="svc-hero-cta-row">
+							{
+								xr.heroCtas.map((cta, index) => (
+									<a class:list={['svc-pill', index === 0 ? 'svc-pill-light' : 'svc-pill-ghost']} href={cta.href}>
+										{cta.label}
+									</a>
+								))
+							}
+						</p>
+					</div>
 					<p class="svc-mark" aria-hidden="true">Euphoria<span>XR</span></p>
 				</div>
 			</div>
@@ -73,7 +74,7 @@ const talkBenefits = page.benefits.slice(0, 6);
 			</p>
 			<div>
 				<h2 id="xr-cred-title" data-reveal>{xr.credibility.headline}</h2>
-				<p data-reveal>{xr.credibility.body}</p>
+				<p data-reveal set:html={xr.credibility.bodyHtml} />
 				<p data-reveal>{xr.credibility.bodyExact}</p>
 			</div>
 		</div>
@@ -144,7 +145,7 @@ const talkBenefits = page.benefits.slice(0, 6);
 				}
 			</div>
 			<p class="svc-cta-row">
-				<a class="svc-pill svc-pill-light" href="/contact/">Discuss Your XR Project</a>
+				<a class="svc-pill svc-pill-light" href={xr.services.cta.href}>{xr.services.cta.label}</a>
 			</p>
 		</div>
 	</section>
@@ -156,7 +157,10 @@ const talkBenefits = page.benefits.slice(0, 6);
 				<span class="svc-use-arrow" aria-hidden="true">→</span>
 				{xr.solutions.eyebrow}
 			</p>
-			<h2 id="xr-sol-title" class="svc-section-title" data-reveal>{xr.solutions.title}</h2>
+			<h2 id="xr-sol-title" class="svc-section-title xr-sol-title" data-reveal>
+				<span>Enterprise XR Solutions</span>
+				<span>for Real-World Applications</span>
+			</h2>
 			<p class="svc-lead" data-reveal>{xr.solutions.lead}</p>
 			<div class="svc-industry-grid svc-industry-grid-text xr-sol-grid">
 				{
@@ -181,7 +185,10 @@ const talkBenefits = page.benefits.slice(0, 6);
 				<span class="svc-use-arrow" aria-hidden="true">→</span>
 				{xr.comparison.eyebrow}
 			</p>
-			<h2 id="xr-compare-title" class="svc-section-title" data-reveal>{xr.comparison.title}</h2>
+			<h2 id="xr-compare-title" class="svc-section-title xr-compare-title" data-reveal>
+				<span>AR vs. VR vs. MR: Which XR Technology</span>
+				<span>Is Right for Your Business?</span>
+			</h2>
 			<p class="svc-lead" data-reveal>{xr.comparison.lead}</p>
 			<div class="xr-compare-wrap" data-reveal>
 				<table class="xr-compare-table">
@@ -227,7 +234,10 @@ const talkBenefits = page.benefits.slice(0, 6);
 				<span class="svc-use-arrow" aria-hidden="true">→</span>
 				{xr.industries.eyebrow}
 			</p>
-			<h2 id="xr-ind-title" class="svc-section-title" data-reveal>{xr.industries.title}</h2>
+			<h2 id="xr-ind-title" class="svc-section-title xr-ind-title" data-reveal>
+				<span>Industry-Specific Extended Reality</span>
+				<span>Solutions for Business Applications</span>
+			</h2>
 			<p class="svc-lead" data-reveal>{xr.industries.lead}</p>
 			<div class="svc-industry-grid svc-industry-grid-text xr-industry-grid">
 				{
@@ -280,7 +290,10 @@ const talkBenefits = page.benefits.slice(0, 6);
 				<span class="svc-use-arrow" aria-hidden="true">→</span>
 				{xr.stack.eyebrow}
 			</p>
-			<h2 id="xr-stack-title" class="svc-section-title" data-reveal>{xr.stack.title}</h2>
+			<h2 id="xr-stack-title" class="svc-section-title xr-stack-title" data-reveal>
+				<span>Technologies Behind Our</span>
+				<span>Extended Reality Applications</span>
+			</h2>
 			<p class="svc-lead" data-reveal>{xr.stack.lead}</p>
 			<ul class="vp-stack-grid xr-stack-grid">
 				{
@@ -350,7 +363,7 @@ const talkBenefits = page.benefits.slice(0, 6);
 				</div>
 			</div>
 			<p class="svc-cases-cta">
-				<a class="svc-pill svc-pill-light" href="/portfolio/">Explore our work</a>
+				<a class="svc-pill svc-pill-light" href={xr.work.cta.href}>{xr.work.cta.label}</a>
 			</p>
 		</div>
 	</section>
@@ -362,7 +375,10 @@ const talkBenefits = page.benefits.slice(0, 6);
 				<span class="svc-use-arrow" aria-hidden="true">→</span>
 				{xr.why.eyebrow}
 			</p>
-			<h2 id="xr-why-title" class="svc-section-title" data-reveal>{xr.why.title}</h2>
+			<h2 id="xr-why-title" class="svc-section-title xr-why-title" data-reveal>
+				<span>Why Choose Euphoria XR as Your</span>
+				<span>XR Development Partner?</span>
+			</h2>
 			<p class="svc-lead" data-reveal>{xr.why.lead}</p>
 			<ul class="mq-why-grid xr-why-grid">
 				{
@@ -387,7 +403,10 @@ const talkBenefits = page.benefits.slice(0, 6);
 				<span class="svc-use-arrow" aria-hidden="true">→</span>
 				{xr.engagement.eyebrow}
 			</p>
-			<h2 id="xr-engage-title" class="svc-section-title" data-reveal>{xr.engagement.title}</h2>
+			<h2 id="xr-engage-title" class="svc-section-title xr-engage-title" data-reveal>
+				<span>Hire Extended Reality Developers</span>
+				<span>for Your Next Project</span>
+			</h2>
 			<p class="svc-lead" data-reveal>{xr.engagement.lead}</p>
 			<ul class="mq-cost-grid">
 				{
@@ -409,23 +428,40 @@ const talkBenefits = page.benefits.slice(0, 6);
 	</section>
 
 	{/* Related services */}
-	<section class="svc-band svc-band-dark" aria-labelledby="xr-related-title">
+	<section class="svc-band svc-band-dark xr-related-band" aria-labelledby="xr-related-title">
 		<div class="svc-wrap">
 			<p class="svc-use-label">
 				<span class="svc-use-arrow" aria-hidden="true">→</span>
 				Related services
 			</p>
-			<h2 id="xr-related-title" class="svc-section-title" data-reveal>{xr.related.title}</h2>
-			<ul class="vp-related-grid">
+			<h2 id="xr-related-title" class="svc-section-title xr-related-title" data-reveal>
+				<span>Explore Our Specialized</span>
+				<span>Development Services</span>
+			</h2>
+			<ul class="svc-headsets-grid xr-related-grid">
 				{
-					xr.related.items.map((item) => (
+					xr.related.items.map((item, index) => (
 						<li>
-							<a class="vp-related-card" href={item.href} data-reveal>
-								<span class="vp-related-plus" aria-hidden="true">+</span>
-								<span class="vp-related-copy">
-									<strong>{item.label}</strong>
-									<em>{item.body}</em>
+							<a class="svc-headset" href={item.href} data-headset-card data-reveal tabindex="0">
+								<span class="svc-headset-plus" aria-hidden="true">+</span>
+								{'image' in item && item.image ? (
+									<img
+										class="svc-headset-media"
+										src={item.image}
+										alt=""
+										width="640"
+										height="800"
+										loading="lazy"
+										decoding="async"
+									/>
+								) : null}
+								<span class="svc-headset-brand" aria-hidden="true">
+									{String(index + 1).padStart(2, '0')}. {item.label}
 								</span>
+								<div class="svc-headset-panel">
+									<h3>{item.label}</h3>
+									<p>{item.body}</p>
+								</div>
 							</a>
 						</li>
 					))
@@ -576,12 +612,41 @@ const talkBenefits = page.benefits.slice(0, 6);
 		document.querySelector('[data-svc-cases-next]')?.addEventListener('click', () => casesSwiper?.slideNext());
 	}
 
+	function bindHeadsets() {
+		const cards = document.querySelectorAll<HTMLElement>('[data-headset-card]');
+		if (!cards.length) return;
+		const fineHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+		const closeAll = (except?: HTMLElement) => {
+			cards.forEach((card) => {
+				if (card === except) return;
+				card.classList.remove('is-open');
+			});
+		};
+		cards.forEach((card) => {
+			if (card.dataset.bound === 'true') return;
+			card.dataset.bound = 'true';
+			card.addEventListener('click', (event) => {
+				if (fineHover) return;
+				const open = !card.classList.contains('is-open');
+				if (open) {
+					event.preventDefault();
+					closeAll(card);
+					card.classList.add('is-open');
+					return;
+				}
+				closeAll();
+			});
+		});
+	}
+
 	bindProgress();
 	pinEdgeBlur();
 	mountCases();
+	bindHeadsets();
 	document.addEventListener('astro:page-load', () => {
 		bindProgress();
 		pinEdgeBlur();
 		mountCases();
+		bindHeadsets();
 	});
 </script>

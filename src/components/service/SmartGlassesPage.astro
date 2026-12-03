@@ -39,22 +39,23 @@ const talkBenefits = page.benefits.slice(0, 6);
 				decoding="async"
 			/>
 			<div class="svc-hero-copy">
-				<p class="svc-hero-eyebrow">{sg.heroEyebrow}</p>
 				<h1 id="svc-title">
 					{sg.heroLines[0]}
 					<span>{sg.heroLines[1]}</span>
 				</h1>
 				<div class="svc-hero-foot">
-					<p>{sg.summary}</p>
-					<p class="svc-hero-cta-row">
-						{
-							sg.heroCtas.map((cta, index) => (
-								<a class:list={['svc-pill', index === 0 ? 'svc-pill-light' : 'svc-pill-ghost']} href={cta.href}>
-									{cta.label}
-								</a>
-							))
-						}
-					</p>
+					<div class="svc-hero-foot-copy">
+						<p>{sg.summary}</p>
+						<p class="svc-hero-cta-row">
+							{
+								sg.heroCtas.map((cta, index) => (
+									<a class:list={['svc-pill', index === 0 ? 'svc-pill-light' : 'svc-pill-ghost']} href={cta.href}>
+										{cta.label}
+									</a>
+								))
+							}
+						</p>
+					</div>
 					<p class="svc-mark" aria-hidden="true">Euphoria<span>XR</span></p>
 				</div>
 			</div>

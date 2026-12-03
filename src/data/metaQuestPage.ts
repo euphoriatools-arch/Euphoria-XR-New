@@ -5,6 +5,7 @@ export const metaQuestPage = {
 	heroLines: ['Meta Quest', 'Development Company'] as const,
 	summary:
 		'We engineer custom VR and mixed reality applications for Meta Quest, helping enterprises, startups, and global brands transform complex workflows, interactive products, and immersive experiences into software built for standalone XR hardware.',
+	heroCta: { href: '/contact/', label: 'Discuss Your Project' },
 	credibility: {
 		eyebrow: 'XR Expertise & Business Credibility',
 		headline: 'Custom Meta Quest App Development Solutions',

@@ -1,24 +1,21 @@
-/**
- * Extended Reality (XR) service page content from editorial handoff.
- * Slug / public URL: set when confirmed — do not register in services/nav until then.
- */
 export const extendedRealityServiceSlug = 'services/extended-reality-development';
 
 export const extendedRealityPage = {
-	heroEyebrow: 'Custom AR / VR / MR / WebXR',
 	heroLines: ['Extended Reality (XR)', 'Development Company'] as const,
 	summary:
-		'Build immersive digital experiences that connect people, products and environments. Euphoria XR develops custom extended reality solutions for businesses, from interactive applications to enterprise training and engaging customer experiences.',
+		'Euphoria XR develops custom extended reality applications for enterprises and brands, combining AR, VR, MR and WebXR to support workforce training, product visualization and interactive experiences across multiple platforms.',
+	heroImage: '/extended-reality/images/header.webp',
 	heroCtas: [
 		{ href: '/contact/', label: 'Discuss Your XR Project' },
 		{ href: '/portfolio/', label: 'Explore Our Work' },
 	] as const,
 	credibility: {
-		eyebrow: 'Introduction',
-		headline: 'Connect the Physical and Digital Worlds',
-		body: 'Extended reality (XR) is the umbrella term for AR, VR and mixed reality. It enables people to interact with digital content in real-world, simulated or blended environments.',
+		eyebrow: 'What is Extended Reality (XR)',
+		headline: 'Bridging Physical Worlds With Digital Experiences',
+		bodyHtml:
+			'<a href="https://euphoriaxr.com/what-is-extended-reality-comprehensive-guide/">Extended reality (XR)</a> brings augmented, virtual, and mixed reality under one umbrella, enabling people to interact with digital objects and information within physical or fully computer-generated environments.',
 		bodyExact:
-			'At Euphoria XR, we combine immersive experience design, 3D content and application development to help businesses translate ideas into practical digital products. We align each solution with the intended users, business goals and target platforms.',
+			'As an extended reality development company, Euphoria XR builds custom immersive applications for workforce training, product visualization and spatial collaboration. We design each experience around the intended user interactions, specific business workflows and target hardware.',
 		counters: [
 			{ value: '10+', label: 'Years in AR, VR, MR and Spatial Computing' },
 			{ value: '300+', label: 'Successful projects launched' },
@@ -28,93 +25,94 @@ export const extendedRealityPage = {
 	},
 	services: {
 		title: 'Our Extended Reality Development Services',
-		lead: 'Explore custom XR capabilities designed around your business goals, technical requirements and user experience.',
+		lead: 'We engineer immersive applications around your business requirements, target platforms and specific user interactions.',
+		cta: { href: '/contact/', label: 'Talk to XR Experts' },
 		items: [
 			{
 				title: 'Augmented Reality Development',
-				body: 'Bring interactive digital content into the physical world. We design AR applications for product visualization, mobile experiences, brand activations and guided tasks, with platform selection based on your audience.',
+				body: 'We develop AR applications using image recognition, motion tracking and surface detection to place interactive 3D content in physical environments for product demonstrations, mobile commerce and guided operational workflows.',
 			},
 			{
 				title: 'Virtual Reality Development',
-				body: 'Create immersive virtual environments for training, simulations, entertainment and customer experiences. We build interactions and 3D assets around the purpose of the experience.',
+				body: 'Our VR developers build interactive virtual environments with optimized 3D assets, realistic scenarios and intuitive controls for workforce training, simulations and immersive entertainment.',
 			},
 			{
 				title: 'Mixed Reality Development',
-				body: 'Combine spatially aware digital objects with physical environments. We design mixed reality experiences for interactive visualization, guided workflows and collaborative scenarios.',
+				body: 'We engineer mixed reality applications with spatial anchors, environmental mapping and hand tracking for collaborative design, equipment inspection and guided procedures.',
 			},
 			{
 				title: 'WebXR Development',
-				body: 'Deliver immersive experiences through compatible web browsers. WebAR and WebVR can reduce app-install friction and extend access to interactive campaigns, demonstrations and virtual tours.',
+				body: 'We build browser-based AR and VR experiences using web technologies, enabling customers to access product demonstrations, virtual showrooms and interactive campaigns without dedicated applications.',
 			},
 			{
 				title: 'Custom XR Application Development',
-				body: 'Develop tailored XR software around your requirements, including user journeys, interaction design, device compatibility, 3D content and application integrations.',
+				body: 'We develop custom XR software with custom interaction systems, spatial interfaces, backend integrations, and rendering optimized for target hardware.',
 			},
 			{
 				title: 'Enterprise XR Development',
-				body: 'Design XR solutions for business workflows, training programs and distributed teams. We consider integration, deployment, usability and ongoing content needs during planning.',
+				body: 'Our enterprise XR solutions incorporate secure user management, business system integrations, and deployment planning for workforce training, operational workflows, and distributed teams.',
 			},
 			{
 				title: '3D Content & Immersive Experience Design',
-				body: 'Create interactive environments, 3D models, animations and spatial interfaces that make complex products, scenarios and information easier to explore.',
+				body: 'We produce detailed 3D assets, animations, and spatial interfaces optimized for visual fidelity, rendering performance, and intuitive immersive interactions.',
 			},
 			{
 				title: 'AI-Powered XR Development',
-				body: 'Explore AI-enabled interactions, intelligent assistants and adaptive virtual experiences. We select appropriate AI capabilities based on the use case, available data and privacy requirements.',
+				body: 'We integrate computer vision, conversational AI, and intelligent virtual characters into XR applications, creating responsive experiences that adapt to user interactions and contextual information.',
 			},
 		],
 	},
 	solutions: {
 		eyebrow: 'Business Solutions',
 		title: 'Enterprise XR Solutions for Real-World Applications',
-		lead: 'Make immersive technology useful across customer journeys, operational workflows and learning environments. Explore the use cases that align with your organization.',
+		lead: 'Our enterprise XR solutions support critical business activities, from training employees on complex procedures to demonstrating products and collaborating across locations.',
 		items: [
 			{
 				icon: 'training' as const,
 				title: 'XR Training & Simulation',
-				body: 'Rehearse procedures, equipment operation and decision-making through repeatable, interactive scenarios.',
+				body: 'Train employees to operate complex machinery, respond to emergencies, and follow safety protocols through simulations.',
 			},
 			{
 				icon: 'visualization' as const,
 				title: 'XR Product Visualization',
-				body: 'Present products in 3D and let users explore features, configurations and scale before making decisions.',
+				body: 'Let buyers examine full-scale 3D products, customize configurations and compare features before making purchase decisions.',
 			},
 			{
 				icon: 'assistance' as const,
 				title: 'XR Remote Assistance',
-				body: 'Explore visual guidance and contextual instructions for maintenance, technical support and remote collaboration.',
+				body: 'Connect field technicians with remote specialists through live video, spatial annotations and guided troubleshooting instructions.',
 			},
 			{
 				icon: 'showroom' as const,
 				title: 'Virtual Showrooms & Tours',
-				body: 'Give customers interactive access to products, properties and exhibition spaces across compatible devices.',
+				body: 'Showcase properties, product collections and exhibition spaces through interactive virtual tours accessible from any location.',
 			},
 			{
 				icon: 'gaming' as const,
 				title: 'XR Gaming & Entertainment',
-				body: 'Create immersive games, interactive narratives and engaging digital experiences.',
+				body: 'Engage audiences through spatial gameplay, interactive storytelling and multiplayer experiences built for immersive entertainment platforms.',
 			},
 			{
 				icon: 'collaboration' as const,
 				title: 'XR Collaboration Solutions',
-				body: 'Explore shared virtual spaces for design reviews, distributed teamwork and visual communication.',
+				body: 'Bring distributed engineering teams into shared virtual environments to review 3D models and discuss modifications.',
 			},
 			{
 				icon: 'brand' as const,
 				title: 'Immersive Brand Experiences',
-				body: 'Build interactive campaigns and experiential activations that invite audiences to participate.',
+				body: 'Turn product launches, exhibitions and marketing campaigns into interactive experiences that encourage active audience participation.',
 			},
 			{
 				icon: 'twins' as const,
 				title: 'XR-Enabled Digital Twins',
-				body: 'Use immersive interfaces to explore digital representations of physical assets. Live data and simulation integration depend on project scope.',
+				body: 'Give engineers spatial access to connected asset models and operational data for inspection and maintenance.',
 			},
 		],
 	},
 	comparison: {
 		eyebrow: 'Technology Comparison',
 		title: 'AR vs. VR vs. MR: Which XR Technology Is Right for Your Business?',
-		lead: 'Choose a technology based on where users interact, what they need to see and the level of immersion required.',
+		lead: 'Compare XR technologies by their level of immersion, interaction methods, and hardware requirements to identify the best business fit.',
 		headers: ['Feature', 'Augmented Reality', 'Virtual Reality', 'Mixed Reality'] as const,
 		rows: [
 			{
@@ -144,77 +142,77 @@ export const extendedRealityPage = {
 		],
 	},
 	midCta: {
-		title: 'Turn Your XR Idea Into an Immersive Experience',
-		body: 'Share your business objective and we can explore the technology, scope and development approach that best fits your project.',
+		title: 'Build Your Next XR Application With Our Experts',
+		body: 'Work with our XR developers to select the right platforms, define technical requirements, and plan your application for deployment.',
 		href: '/contact/',
-		label: 'Schedule a Consultation',
+		label: 'Consult XR Experts',
 	},
 	industries: {
 		eyebrow: 'Industries',
-		title: 'Industries We Serve With Extended Reality Solutions',
-		lead: 'XR can support learning, visualization and interactive experiences across sectors. The right approach depends on each industry’s users, requirements and environment.',
+		title: 'Industry-Specific Extended Reality Solutions for Business Applications',
+		lead: 'We develop industry-specific XR applications for clinical education, industrial operations, retail, and other sectors with distinct user needs and operating conditions.',
 		items: [
-			{ icon: 'healthcare' as const, title: 'Healthcare & Medical', body: 'Medical visualization, procedural education and simulation-based learning.' },
-			{ icon: 'manufacturing' as const, title: 'Manufacturing & Industrial', body: 'Equipment familiarization, safety practice and operational visualization.' },
-			{ icon: 'retail' as const, title: 'E-commerce & Retail', body: 'Interactive product previews, virtual showrooms and shopping experiences.' },
-			{ icon: 'education' as const, title: 'Education & Training', body: 'Experiential learning, virtual classrooms and interactive demonstrations.' },
-			{ icon: 'realestate' as const, title: 'Real Estate & Architecture', body: 'Property walkthroughs, architectural visualization and design reviews.' },
-			{ icon: 'automotive' as const, title: 'Automotive', body: 'Virtual vehicle exploration, design visualization and training scenarios.' },
-			{ icon: 'gaming' as const, title: 'Gaming & Entertainment', body: 'Immersive worlds, interactive narratives and gameplay.' },
-			{ icon: 'marketing' as const, title: 'Marketing & Advertising', body: 'Branded AR filters, virtual activations and interactive campaigns.' },
-			{ icon: 'travel' as const, title: 'Travel & Hospitality', body: 'Virtual destination previews and immersive property tours.' },
-			{ icon: 'logistics' as const, title: 'Logistics & Warehousing', body: 'Potential applications include onboarding, workflows and equipment practice.' },
-			{ icon: 'engineering' as const, title: 'Engineering & Construction', body: 'Potential applications include spatial planning and collaborative model reviews.' },
-			{ icon: 'enterprise' as const, title: 'Enterprise & Corporate', body: 'Employee orientation, skills development and interactive presentations.' },
+			{ icon: 'healthcare' as const, title: 'XR Solutions for Healthcare', body: 'Surgical rehearsal, anatomical visualization, and clinical simulations.' },
+			{ icon: 'manufacturing' as const, title: 'Industrial & Manufacturing XR Solutions', body: 'Assembly simulations, equipment inspection and safety training.' },
+			{ icon: 'retail' as const, title: 'XR for Retail & E-commerce', body: 'Virtual try-ons, interactive product configurators and digital showrooms.' },
+			{ icon: 'education' as const, title: 'XR for Education & Training', body: 'Virtual laboratories, interactive lessons and practical assessments.' },
+			{ icon: 'realestate' as const, title: 'XR for Architecture & Real Estate', body: 'Property walkthroughs, BIM visualization and architectural reviews.' },
+			{ icon: 'automotive' as const, title: 'Automotive XR Solutions', body: 'Virtual prototyping, vehicle configurators and technical service training.' },
+			{ icon: 'gaming' as const, title: 'XR Gaming & Entertainment', body: 'Spatial gameplay, multiplayer environments and storytelling.' },
+			{ icon: 'marketing' as const, title: 'XR for Marketing & Advertising', body: 'Branded AR filters, interactive packaging and experiential campaigns.' },
+			{ icon: 'travel' as const, title: 'XR for Travel & Hospitality', body: 'Virtual hotel tours and immersive destination previews.' },
+			{ icon: 'logistics' as const, title: 'XR for Logistics & Warehousing', body: 'Forklift simulations, warehouse navigation and order picking training.' },
+			{ icon: 'engineering' as const, title: 'XR for Engineering & Construction', body: 'BIM coordination, construction safety simulations and collaborative design reviews.' },
+			{ icon: 'enterprise' as const, title: 'Enterprise & Corporate XR Solutions', body: 'Employee onboarding, leadership simulations and sales enablement.' },
 		],
 	},
 	process: {
 		eyebrow: 'Development Process',
 		title: 'Our Extended Reality Development Process',
-		lead: 'A structured approach from initial discovery to launch keeps the project aligned with business goals and practical technical requirements.',
+		lead: 'Our XR development process connects specific business objectives with spatial design, software engineering, device testing and production deployment requirements.',
 		steps: [
 			{
 				title: 'Discovery & XR Strategy',
-				body: 'Define the business objective, audience, success criteria and technical feasibility.',
+				body: 'Identify business objectives, target users, hardware requirements, and feasibility criteria.',
 				icon: '/stack/vision-pro/process/01-discovery.png',
 			},
 			{
 				title: 'Concept & Experience Design',
-				body: 'Map user journeys, storyboards, spatial interactions and content requirements.',
+				body: 'Design spatial interfaces, user journeys, interaction flows, and storyboards.',
 				icon: '/stack/vision-pro/process/02-strategy.png',
 			},
 			{
 				title: 'Prototyping & Validation',
-				body: 'Build an interactive prototype to test the concept, comfort and core functionality.',
+				body: 'Build a functional prototype to assess spatial interactions, comfort, and overall usability.',
 				icon: '/stack/vision-pro/process/03-spatial-ux.png',
 			},
 			{
 				title: 'XR Application Development',
-				body: 'Develop the application, 3D assets, interaction logic and agreed integrations.',
+				body: 'Engineer application logic, optimize 3D assets, and integrate backend systems.',
 				icon: '/stack/vision-pro/process/04-prototyping.png',
 			},
 			{
 				title: 'Testing & Optimization',
-				body: 'Check usability, performance, tracking, device compatibility and stability.',
+				body: 'Validate frame rates, tracking accuracy, compatibility, and stability.',
 				icon: '/stack/vision-pro/process/05-testing.png',
 			},
 			{
 				title: 'Deployment & Launch',
-				body: 'Prepare builds, documentation and deployment to agreed devices or platforms.',
+				body: 'Package XR applications, prepare documentation, and configure device distribution channels.',
 				icon: '/stack/vision-pro/process/06-deployment.png',
 			},
 			{
 				title: 'Maintenance & Support',
-				body: 'Plan updates, fixes, content changes and technical support under the agreed scope.',
+				body: 'Maintain SDK compatibility, resolve technical issues, and update content within agreed terms.',
 				icon: '/stack/vision-pro/process/07-maintenance.png',
 			},
 		],
-		cta: { href: '/contact/', label: 'Discuss Your XR Project' },
+		cta: { href: '/contact/', label: 'Start Your XR Development Project' },
 	},
 	stack: {
 		eyebrow: 'Technology Stack',
-		title: 'Technologies and Platforms We Use',
-		lead: 'We select tools based on performance, interaction, compatibility and deployment requirements.',
+		title: 'Technologies Behind Our Extended Reality Applications',
+		lead: 'We choose XR technologies around rendering performance, interaction, and deployment requirements.',
 		groups: [
 			{
 				name: 'Development engines',
@@ -246,26 +244,27 @@ export const extendedRealityPage = {
 	work: {
 		eyebrow: 'Portfolio',
 		title: 'Explore Our Extended Reality Development Projects',
-		lead: 'Examples of Euphoria XR’s published work across medical education, workplace safety and immersive brand engagement.',
+		lead: 'Learn how our XR projects support medical education, road safety awareness, and interactive brand activations.',
+		cta: { href: '/portfolio/', label: 'Explore Our Work' },
 		items: [
 			{
 				title: 'Inner Voyage VR Heart Simulation',
 				meta: 'Healthcare XR',
-				body: 'Immersive heart visualization for medical learning and training.',
+				body: 'Interactive cardiac simulations illustrating heart anatomy and physiology.',
 				image: 'lab' as const,
 				href: '/portfolio/',
 			},
 			{
 				title: 'VR 360 Interactive Safety Training',
-				meta: 'Enterprise XR',
-				body: 'Interactive virtual reality training designed around workplace safety scenarios.',
+				meta: 'Public Safety XR',
+				body: 'Immersive driving scenarios teaching motorists to recognize motorcycle hazards.',
 				image: 'vr' as const,
 				href: '/portfolio/',
 			},
 			{
 				title: 'Total PARCO VR Experience',
 				meta: 'Brand Experience',
-				body: 'A branded virtual environment that brings interactive 3D experiences to event activations.',
+				body: 'Gamified VR product launch featuring Quartz Robo, timed challenges and branded environments.',
 				image: 'ridge' as const,
 				href: '/portfolio/',
 			},
@@ -274,156 +273,143 @@ export const extendedRealityPage = {
 	why: {
 		eyebrow: 'Why Euphoria XR',
 		title: 'Why Choose Euphoria XR as Your XR Development Partner?',
-		lead: 'A practical XR partner balances immersive design, technical feasibility and collaborative delivery.',
+		lead: 'Our XR developers combine spatial design expertise, software engineering and device-specific testing.',
 		items: [
 			{
 				label: '01 / Design',
-				title: 'Experience-Led Design',
-				body: 'We start with the audience, interaction requirements and the purpose of the immersive experience.',
+				title: 'Spatial Experience Design',
+				body: 'We design spatial interfaces around user tasks, accessibility, comfort, and the demands of real environments.',
 			},
 			{
 				label: '02 / Technology',
-				title: 'Custom Technical Solutions',
-				body: 'We combine immersive design and development across relevant technologies and target platforms.',
+				title: 'Cross-Platform XR Engineering',
+				body: 'We engineer XR applications around device capabilities, rendering performance and compatibility with existing enterprise systems.',
 			},
 			{
 				label: '03 / Delivery',
-				title: 'Practical Development Approach',
-				body: 'We consider feasibility, performance, usability and deployment throughout the project.',
+				title: 'End-to-End XR Development',
+				body: 'We validate tracking accuracy, rendering performance and interaction reliability from initial prototypes through production deployment.',
 			},
 			{
 				label: '04 / Partnership',
-				title: 'Collaborative Delivery',
-				body: 'We work with stakeholders from concept planning to agreed launch and support activities.',
+				title: 'Collaborative Technical Partnership',
+				body: 'We involve your stakeholders in technical decisions, progress reviews and release planning throughout the project.',
 			},
 		],
 	},
 	engagement: {
 		eyebrow: 'Project Engagement',
 		title: 'Hire Extended Reality Developers for Your Next Project',
-		lead: 'Discuss your requirements, timelines and technical needs with our team to determine a suitable project engagement.',
+		lead: 'Hire XR developers through engagement models aligned with your project scope, delivery milestones and internal resources.',
 		items: [
 			{
 				label: 'Ongoing',
 				title: 'Dedicated XR Team',
-				body: 'For ongoing development needs.',
+				body: 'Extend your engineering team.',
 			},
 			{
 				label: 'Scoped',
 				title: 'Project-Based Development',
-				body: 'For a defined project scope.',
+				body: 'Commission a complete XR application.',
 			},
 			{
 				label: 'Targeted',
 				title: 'Flexible Technical Support',
-				body: 'For targeted development needs.',
+				body: 'Access specialized XR expertise.',
 			},
 		],
-		cta: { href: '/contact/', label: 'Talk to Our Team' },
+		cta: { href: '/contact/', label: 'Hire Our XR Developers' },
 	},
 	related: {
-		title: 'Explore Related Immersive Development Services',
+		title: 'Explore Our Specialized Development Services',
 		items: [
 			{
-				href: '/services/augmented-reality-development-company/',
-				label: 'Augmented Reality Development',
-				body: 'Interactive digital content for the physical world.',
-			},
-			{
-				href: '/services/virtual-reality-development-company/',
-				label: 'Virtual Reality Development',
-				body: 'Immersive environments for training, simulation and entertainment.',
+				href: '/services/digital-twin-development/',
+				label: 'Digital Twin Development',
+				body: 'Connected asset models for equipment monitoring and operational simulation.',
+				image: '/extended-reality/images/related-digital-twin.webp',
 			},
 			{
 				href: '/services/apple-vision-pro-development/',
 				label: 'Apple Vision Pro Development',
-				body: 'Spatial computing and native visionOS experiences.',
+				body: 'Native visionOS applications for immersive enterprise workflows.',
+				image: '/extended-reality/images/related-apple-vision-pro.webp',
+			},
+			{
+				href: '/services/ai-development-company/',
+				label: 'AI Development',
+				body: 'Custom AI applications for computer vision and intelligent automation.',
+				image: '/extended-reality/images/related-ai-development.webp',
 			},
 			{
 				href: '/services/meta-quest-development/',
 				label: 'Meta Quest Development',
-				body: 'Standalone VR, gaming and mixed reality applications.',
+				body: 'Custom Meta Quest apps for training, simulation, and collaboration.',
+				image: '/extended-reality/images/related-meta-quest.webp',
 			},
 		],
 	},
 	faqs: {
 		eyebrow: 'Answers',
-		title: 'Answers to Your XR Development Questions',
+		title: 'Frequently Asked Questions',
 		lead: 'Practical answers for businesses evaluating extended reality development.',
 		items: [
 			{
-				question: 'What is extended reality (XR) development?',
+				question: 'How much does custom XR development cost?',
 				answer:
-					'XR development is the design and engineering of immersive applications that use augmented reality, virtual reality or mixed reality to connect people with digital environments and experiences.',
+					'XR development costs depend on application complexity, 3D asset requirements, supported devices, software integrations, and testing. We provide project-specific estimates after reviewing your business and technical requirements.',
 			},
 			{
-				question: 'What is the difference between AR, VR, MR and XR?',
+				question: 'How long does it take to develop an XR application?',
 				answer:
-					'XR is the umbrella term. AR adds digital content to real surroundings, VR creates a fully virtual environment, and MR allows digital elements to interact with the physical environment.',
+					'Development timelines vary according to application functionality, interaction complexity, asset production, and platform requirements. We establish delivery milestones and estimated timelines during the technical discovery phase.',
 			},
 			{
-				question: 'What does an XR development company do?',
+				question: 'What extended reality development services does Euphoria XR offer?',
 				answer:
-					'An XR development company designs and builds immersive software, 3D assets, interaction systems and device-specific applications, with testing and deployment based on project requirements.',
+					'We provide AR, VR, MR, and WebXR development, spatial experience design, 3D modeling, custom software engineering, enterprise integrations, and AI-powered immersive application development.',
 			},
 			{
-				question: 'How much does XR development cost?',
+				question: 'Can you develop cross-platform XR applications?',
 				answer:
-					'The cost depends on application complexity, 3D content, target devices, integrations, testing and deployment. A defined project scope is needed for a reliable estimate.',
+					'Yes. We develop cross-platform XR applications using shared software architecture and optimized 3D assets while accommodating device-specific interaction methods, rendering requirements, and hardware capabilities.',
 			},
 			{
-				question: 'How long does XR application development take?',
+				question: 'Which XR headsets and platforms do you develop for?',
 				answer:
-					'Timelines vary according to the experience, technical requirements, asset production, platform support and validation. A prototype generally has a smaller scope than a production-ready solution.',
+					'Our XR development capabilities cover Apple Vision Pro, Meta Quest, Samsung Galaxy XR, HTC VIVE, Pico, compatible mobile devices, and browsers. Platform selection depends on project requirements.',
 			},
 			{
-				question: 'Which industries use extended reality solutions?',
+				question: 'Can I hire dedicated XR developers from Euphoria XR?',
 				answer:
-					'XR is used in healthcare education, manufacturing, retail, real estate, aviation, entertainment and workforce training, among other sectors.',
+					'Yes. We offer dedicated XR development teams, project-based engagements and specialized technical support based on your development requirements and internal resources.',
 			},
 			{
-				question: 'Can XR applications integrate with existing systems?',
+				question: 'Can XR applications integrate with existing enterprise systems?',
 				answer:
-					'Yes, when appropriate interfaces are available. Integrations may include APIs, learning management systems, content platforms or operational data, subject to feasibility and security requirements.',
+					'Yes. We design integrations with learning management systems, enterprise databases, content management platforms and business applications using compatible APIs and secure data exchange mechanisms.',
 			},
 			{
-				question: 'Which devices and platforms do you support?',
+				question: 'Can Euphoria XR develop AI-powered XR applications?',
 				answer:
-					'The platform is selected during discovery. Options may include compatible mobile devices, browsers and headsets such as Meta Quest, HTC VIVE or other OpenXR-compatible devices.',
+					'Yes. Our XR development approach supports conversational AI, computer vision, intelligent virtual characters and adaptive interactions based on application requirements, available data and performance constraints.',
 			},
 			{
-				question: 'Can you build AI-powered XR applications?',
+				question: 'How do you select the right XR technology for my business?',
 				answer:
-					'AI can enhance immersive experiences with intelligent interactions, contextual assistance and adaptive content. The appropriate implementation depends on requirements, data and evaluation.',
+					'We assess your business objectives, target audience, interaction requirements, operating environment and budget to recommend suitable XR technologies, hardware and development frameworks.',
 			},
 			{
-				question: 'Do you provide post-launch support?',
+				question: 'Do you provide XR application maintenance and post-launch support?',
 				answer:
-					'Maintenance, updates and technical support can be included in the agreed project scope. Discuss your requirements during discovery.',
+					'Our post-launch support can include SDK updates, bug fixes, device compatibility testing, performance optimization and application enhancements under agreed maintenance terms.',
 			},
 		],
 	},
 	talk: {
-		title: 'Let’s Build Your Next Extended Reality Experience',
+		title: "Let's Build Your Next Extended Reality Experience",
 		sub: 'Tell us what you want to create. From early-stage ideas to established enterprise projects, we can explore the right immersive experience, platforms and development scope for your business.',
 		note: 'DISCOVERY · DESIGN · DEVELOPMENT',
-	},
-	/** Ready for services.ts once the public slug is confirmed. */
-	pageMeta: {
-		h1: 'Extended Reality (XR) Development Company',
-		title: 'Extended Reality (XR) Development Company | Euphoria XR',
-		description:
-			"Build immersive digital experiences with Euphoria XR's extended reality development services, including custom AR, VR, MR, WebXR and enterprise XR solutions.",
-		navLabel: 'Extended Reality development',
-		serviceType: 'Extended Reality development',
-		keywords: {
-			primary: 'extended reality (xr) development company',
-			secondary: [
-				'xr development services',
-				'custom xr application development',
-				'enterprise xr solutions',
-			],
-		},
 	},
 };
 

@@ -5,6 +5,7 @@ export const samsungGalaxyXrPage = {
 	heroLines: ['Samsung Galaxy XR', 'Development Company'] as const,
 	summary:
 		'EuphoriaXR develops custom Android XR applications, spatial interfaces, and immersive 3D experiences for Samsung Galaxy XR, helping enterprises, startups, and brands bring their products and workflows into spatial computing.',
+	heroCta: { href: '/contact/', label: 'Discuss Your Samsung Galaxy XR Project' },
 	credibility: {
 		eyebrow: 'XR Expertise & Business Credibility',
 		headline: 'Custom Samsung Galaxy XR Development Solutions',

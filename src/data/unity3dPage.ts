@@ -1,7 +1,6 @@
 export const unity3dServiceSlug = 'services/unity-3d-development';
 
 export const unity3dPage = {
-	heroEyebrow: 'Technology / Real-Time 3D',
 	heroLines: ['Unity 3D Development', 'Company Services'] as const,
 	summary:
 		'From enterprise simulations and immersive XR to games and digital twins, Euphoria XR helps businesses turn complex ideas into usable real-time experiences.',

@@ -2,7 +2,6 @@ export const spatialComputingServiceSlug = 'services/spatial-computing';
 
 export const spatialComputingPage = {
 	heroImage: '/spatial-computing/images/01-spatial-computing-development-services-hero.webp',
-	heroEyebrow: 'Technology / Spatial Computing',
 	heroLines: ['Spatial Computing', 'Development Services'] as const,
 	summary:
 		'Build digital experiences that work in the real world. Euphoria XR designs and develops spatial applications for intuitive 3D interactions, immersive workflows and connected digital products.',

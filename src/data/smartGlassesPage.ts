@@ -2,7 +2,6 @@ export const smartGlassesServiceSlug = 'services/smart-glasses-app-development';
 
 export const smartGlassesPage = {
 	heroImage: '/smart-glasses/images/11-ar-smart-glasses-digital-twin-asset-visualization.webp',
-	heroEyebrow: 'Wearables / Smart Glasses',
 	heroLines: ['Smart Glasses', 'App Development'] as const,
 	summary:
 		'Build hands-free applications for AI glasses, AR glasses and enterprise wearables. Euphoria XR designs and develops smart glasses apps that support real work, not demos.',

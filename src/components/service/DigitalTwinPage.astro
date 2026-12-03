@@ -41,16 +41,17 @@ const talkBenefits = page.benefits.slice(0, 6);
 				decoding="async"
 			/>
 			<div class="svc-hero-copy">
-				<p class="svc-hero-eyebrow">{dt.heroEyebrow}</p>
 				<h1 id="svc-title">
 					{dt.heroLines[0]}
 					<span>{dt.heroLines[1]}</span>
 				</h1>
 				<div class="svc-hero-foot">
-					<p>{dt.summary}</p>
-					<p class="svc-hero-cta-row">
-						<a class="svc-pill svc-pill-light" href={dt.heroCta.href}>{dt.heroCta.label}</a>
-					</p>
+					<div class="svc-hero-foot-copy">
+						<p>{dt.summary}</p>
+						<p class="svc-hero-cta-row">
+							<a class="svc-pill svc-pill-light" href={dt.heroCta.href}>{dt.heroCta.label}</a>
+						</p>
+					</div>
 					<p class="svc-mark" aria-hidden="true">Euphoria<span>XR</span></p>
 				</div>
 			</div>
@@ -75,17 +76,27 @@ const talkBenefits = page.benefits.slice(0, 6);
 
 	{/* 03 — Introduction */}
 	<section class="svc-band svc-band-light" aria-labelledby="dt-cred-title">
-		<div class="svc-wrap dt-intro-split">
-			<div class="dt-intro-copy">
-				<p class="svc-use-label">
-					<span class="svc-use-arrow" aria-hidden="true">→</span>
-					{dt.credibility.eyebrow}
-				</p>
-				<h2 id="dt-cred-title" data-reveal>{dt.credibility.headline}</h2>
-				<p data-reveal>{dt.credibility.body}</p>
-				<p data-reveal>{dt.credibility.bodyExact}</p>
+		<div class="svc-wrap">
+			<div class="dt-intro-head">
+				<h2 id="dt-cred-title" data-reveal>{dt.credibility.eyebrow}</h2>
+				<p class="dt-intro-lead" data-reveal>{dt.credibility.headline}</p>
 			</div>
-			<img class="dt-intro-art" src={dt.credibility.image} alt="Physical asset connected to a digital twin" width="640" height="360" loading="lazy" decoding="async" data-reveal />
+			<div class="dt-intro-split">
+				<div class="dt-intro-copy">
+					<p data-reveal>{dt.credibility.body}</p>
+					<p data-reveal>{dt.credibility.bodyExact}</p>
+				</div>
+				<img
+					class="dt-intro-art"
+					src={dt.credibility.image}
+					alt="Physical asset connected to a digital twin"
+					width="640"
+					height="360"
+					loading="lazy"
+					decoding="async"
+					data-reveal
+				/>
+			</div>
 		</div>
 	</section>
 
@@ -154,7 +165,7 @@ const talkBenefits = page.benefits.slice(0, 6);
 				}
 			</div>
 			<p class="svc-cta-row">
-				<a class="svc-pill svc-pill-light" href="/contact/">Discuss Your Digital Twin Project</a>
+				<a class="svc-pill svc-pill-light" href={dt.services.cta.href}>{dt.services.cta.label}</a>
 			</p>
 		</div>
 	</section>
@@ -196,6 +207,7 @@ const talkBenefits = page.benefits.slice(0, 6);
 				{dt.types.eyebrow}
 			</p>
 			<h2 id="dt-types-title" class="svc-section-title" data-reveal>{dt.types.title}</h2>
+			<p class="svc-lead" data-reveal>{dt.types.lead}</p>
 			<ul class="dt-types-grid">
 				{
 					dt.types.items.map((item) => (
@@ -221,6 +233,7 @@ const talkBenefits = page.benefits.slice(0, 6);
 			</p>
 			<h2 id="dt-sol-title" class="svc-section-title" data-reveal>{dt.solutions.title}</h2>
 			<p class="svc-lead" data-reveal>{dt.solutions.lead}</p>
+			<p class="svc-lead" data-reveal>{dt.solutions.body}</p>
 			<div class="svc-industry-grid svc-industry-grid-text dt-sol-grid">
 				{
 					dt.solutions.items.map((item) => (
@@ -249,7 +262,7 @@ const talkBenefits = page.benefits.slice(0, 6);
 					dt.industries.items.map((item) => (
 						<li>
 							<article class="dt-industry-card" data-reveal>
-								<img class="dt-industry-media" src={item.image} alt={item.title} width="640" height="360" loading="lazy" decoding="async" />
+								<img class="dt-industry-media" src={item.image} alt={'imageAlt' in item && item.imageAlt ? item.imageAlt : item.title} width="640" height="360" loading="lazy" decoding="async" />
 								<div class="dt-industry-copy">
 									<h3>{item.title}</h3>
 									<p>{item.body}</p>
@@ -269,7 +282,10 @@ const talkBenefits = page.benefits.slice(0, 6);
 				<span class="svc-use-arrow" aria-hidden="true">→</span>
 				{dt.process.eyebrow}
 			</p>
-			<h2 id="dt-process-title" class="svc-section-title" data-reveal>{dt.process.title}</h2>
+			<h2 id="dt-process-title" class="svc-section-title dt-process-title" data-reveal>
+				<span>Our Digital Twin</span>
+				<span>Development Process</span>
+			</h2>
 			<p class="svc-lead" data-reveal>{dt.process.lead}</p>
 			<ol class="dt-process-timeline" data-reveal>
 				{
@@ -361,7 +377,7 @@ const talkBenefits = page.benefits.slice(0, 6);
 				</div>
 			</div>
 			<p class="svc-cases-cta">
-				<a class="svc-pill svc-pill-light" href="/portfolio/">Explore Our Work</a>
+				<a class="svc-pill svc-pill-light" href={dt.work.cta.href}>{dt.work.cta.label}</a>
 			</p>
 		</div>
 	</section>
@@ -373,7 +389,10 @@ const talkBenefits = page.benefits.slice(0, 6);
 				<span class="svc-use-arrow" aria-hidden="true">→</span>
 				{dt.why.eyebrow}
 			</p>
-			<h2 id="dt-why-title" class="svc-section-title" data-reveal>{dt.why.title}</h2>
+			<h2 id="dt-why-title" class="svc-section-title dt-why-title" data-reveal>
+				<span>Why Choose Our Digital Twin</span>
+				<span>Developers</span>
+			</h2>
 			<p class="svc-lead" data-reveal>{dt.why.lead}</p>
 			<ul class="dt-stack-grid dt-why-grid">
 				{
@@ -398,7 +417,10 @@ const talkBenefits = page.benefits.slice(0, 6);
 				<span class="svc-use-arrow" aria-hidden="true">→</span>
 				{dt.engagement.eyebrow}
 			</p>
-			<h2 id="dt-engage-title" class="svc-section-title" data-reveal>{dt.engagement.title}</h2>
+			<h2 id="dt-engage-title" class="svc-section-title dt-engage-title" data-reveal>
+				<span>Flexible Digital Twin</span>
+				<span>Development Engagements</span>
+			</h2>
 			<p class="svc-lead" data-reveal>{dt.engagement.lead}</p>
 			<ul class="mq-cost-grid">
 				{
@@ -426,7 +448,10 @@ const talkBenefits = page.benefits.slice(0, 6);
 				<span class="svc-use-arrow" aria-hidden="true">→</span>
 				Related services
 			</p>
-			<h2 id="dt-related-title" class="svc-section-title" data-reveal>{dt.related.title}</h2>
+			<h2 id="dt-related-title" class="svc-section-title dt-related-title" data-reveal>
+				<span>Look Into Our Complementary</span>
+				<span>Development Services</span>
+			</h2>
 			<ul class="vp-related-grid">
 				{
 					dt.related.items.map((item) => (

@@ -1,10 +1,9 @@
 export const digitalTwinServiceSlug = 'services/digital-twin-development';
 
 export const digitalTwinPage = {
-	heroEyebrow: 'Connected Assets / Simulation / Data',
 	heroLines: ['Digital Twin', 'Development Company'] as const,
 	summary:
-		'Connect physical assets, operational data and virtual models to explore scenarios, understand performance and make informed decisions.',
+		'We develop custom digital twin solutions that connect physical assets, operational data, and interactive 3D environments, helping enterprises monitor performance, simulate scenarios, and make informed operational decisions.',
 	heroCta: { href: '/contact/', label: 'Discuss Your Digital Twin Project' },
 	heroImage: '/digital-twin/hero.webp',
 	capabilities: {
@@ -17,11 +16,12 @@ export const digitalTwinPage = {
 		],
 	},
 	credibility: {
-		eyebrow: 'What is a Digital Twin?',
-		headline: 'A virtual representation with a real-world connection.',
-		body: 'A digital twin connects a digital representation of a physical asset, system or process to relevant real-world data. Unlike a static 3D model, it can be updated to reflect changing conditions at a frequency suited to the use case.',
+		eyebrow: 'What Is a Digital Twin?',
+		headline:
+			'Connecting Physical Assets With Virtual Models to Understand Real-World Performance, Behavior, and Changing Operational Conditions',
+		body: 'A digital twin is a virtual representation of a physical asset, system, or process that uses real-world data to reflect its changing conditions and behavior. Unlike a static 3D model, a digital twin combines asset information, sensor data, and computational models to support monitoring, simulation, and analysis.',
 		bodyExact:
-			'Euphoria XR brings immersive visualization experience to the development of connected digital experiences.',
+			'By bridging physical and digital environments, digital twin technology enables businesses to evaluate operational scenarios, identify potential issues, optimize asset performance, and make data-driven decisions before implementing changes in the real world.',
 		image: '/digital-twin/illustrations/physical-digital.png',
 		counters: [
 			{ value: '10+', label: 'Years in immersive 3D and XR delivery' },
@@ -32,47 +32,48 @@ export const digitalTwinPage = {
 	},
 	services: {
 		title: 'Digital Twin Development Services',
-		lead: 'Plan the right mix of modeling, data integration, simulation and user interfaces around your business needs.',
+		lead: 'We develop custom digital twin solutions that bring together software engineering, 3D modeling, IoT connectivity, and advanced simulation to address complex engineering and operational challenges.',
+		cta: { href: '/contact/', label: 'Talk to Our Digital Twin Experts' },
 		items: [
 			{
 				title: 'Digital Twin Consulting',
-				body: 'Define the decisions your twin should support. Assess available data, asset scope, update frequency, technical feasibility and the roadmap from prototype to deployment.',
+				body: 'Our digital twin consulting services help businesses identify high-value use cases, assess data readiness, and define technical requirements. We establish the architecture, technology stack, and implementation roadmap around your operational objectives.',
 			},
 			{
 				title: 'Custom Digital Twin Development',
-				body: 'Design a tailored software representation of assets, facilities or processes. Align the data model, visualization and workflows with the intended use case.',
+				body: 'We build custom digital twin software that represents physical assets, interconnected systems, and operational processes. Each solution incorporates the data models, interactive features and analytical capabilities required for its intended application.',
 			},
 			{
 				title: '3D Digital Twin Modeling',
-				body: 'Translate CAD, BIM, scans or other asset references into interactive digital models. Optimize geometry and level of detail for the devices and decisions involved.',
+				body: 'We convert CAD files, BIM models, point clouds, and engineering specifications into interactive 3D digital twins, optimizing geometry, visual fidelity, and rendering performance for web, desktop, and immersive platforms.',
 			},
 			{
-				title: 'IoT & Data Integration',
-				body: 'Plan connections to available sensors, APIs and operational systems. Map data to the twin, define refresh rates and handle missing or unreliable signals.',
+				title: 'IoT & Enterprise Data Integration',
+				body: 'We connect digital twins with IoT sensors, industrial equipment, and enterprise software through APIs and communication protocols. Data synchronization keeps virtual assets aligned with their physical counterparts.',
 			},
 			{
 				title: 'Digital Twin Simulation',
-				body: 'Explore what-if scenarios with models of equipment, environments or processes. Validate assumptions against relevant operational or engineering data.',
+				body: 'We develop virtual simulation environments for evaluating equipment behavior, production workflows, and operating conditions. Businesses can test alternative configurations, identify bottlenecks, and validate engineering decisions before physical implementation.',
 			},
 			{
-				title: 'Analytics & Condition Monitoring',
-				body: 'Design visual dashboards for asset status, trends and alerts. Predictive features depend on sufficient historical data and validated analytical models.',
+				title: 'AI Analytics & Condition Monitoring',
+				body: 'We incorporate data visualization, machine learning, and condition-monitoring capabilities into digital twin applications to identify anomalies, track equipment performance, and support predictive maintenance using validated analytical models.',
 			},
 			{
-				title: 'XR-Enabled Digital Twin Interfaces',
-				body: 'Make complex assets easier to explore through web, desktop or immersive AR/VR experiences. Match spatial interactions to user roles and tasks.',
+				title: 'Immersive Digital Twin Development',
+				body: 'We combine digital twin technology with AR, VR, and mixed reality to create spatial interfaces for equipment inspection, facility exploration, engineering collaboration, and interactive visualization of operational data.',
 			},
 			{
 				title: 'Deployment & Lifecycle Support',
-				body: 'Plan testing, access control, model updates and ongoing maintenance. Define an operating approach for keeping the twin useful as its real counterpart changes.',
+				body: 'We support digital twin deployment, system testing, performance optimization, and ongoing maintenance. Our development approach accommodates changing asset configurations, additional data sources, and evolving enterprise requirements.',
 			},
 		],
 	},
 	architecture: {
 		eyebrow: 'Architecture',
 		title: 'How a Digital Twin Works',
-		lead: 'A connected digital twin combines the right data, model fidelity and user interfaces. The architecture is illustrative and scoped per project.',
-		note: 'Synchronization, validation and governance. Update frequency and fidelity depend on the business decision. Operational write-back requires separately designed safeguards and authorization.',
+		lead: 'Digital twins combine physical asset information, connected data sources, and computational models to create dynamic digital representations. As operational conditions change, synchronized data updates the virtual model, enabling businesses to monitor performance, simulate behavior, and evaluate potential improvements.',
+		note: 'Continuous or periodic data synchronization keeps digital twins aligned with physical assets, while model validation helps maintain accuracy and reliability throughout the asset lifecycle.',
 		steps: [
 			{
 				title: 'Physical system',
@@ -97,64 +98,66 @@ export const digitalTwinPage = {
 		],
 	},
 	types: {
-		eyebrow: 'Types of Digital Twins',
-		title: 'Choose the right scope for your assets.',
+		eyebrow: 'Types',
+		title: 'Digital Twin Types',
+		lead: 'Explore Different Types of Digital Twins for Individual Components, Industrial Assets, Connected Systems and Operational Processes',
 		items: [
 			{
-				title: 'Component Twin',
-				body: 'Represents an individual part, such as a motor or valve, to understand its condition and behavior.',
+				title: 'Component Digital Twin',
+				body: 'Represents individual components such as motors, sensors, bearings and valves to monitor operating conditions, analyze performance and identify potential component-level failures.',
 				icon: '/digital-twin/icons/bolt.png',
 			},
 			{
-				title: 'Asset Twin',
-				body: 'Combines relevant information about a complete machine, vehicle or piece of equipment.',
+				title: 'Asset Digital Twin',
+				body: 'Combines engineering models and operational data to represent complete machines, vehicles or equipment, supporting performance analysis, condition monitoring and asset lifecycle management.',
 				icon: '/digital-twin/icons/asset.png',
 			},
 			{
-				title: 'System Twin',
-				body: 'Connects multiple assets to explore interactions within a production line, building or larger system.',
+				title: 'System Digital Twin',
+				body: 'Connects multiple assets within a unified digital environment to analyze equipment interactions, system dependencies and the collective performance of interconnected infrastructure.',
 				icon: '/digital-twin/icons/link.png',
 			},
 			{
-				title: 'Process Twin',
-				body: 'Represents a workflow or operational process to test changes in scheduling, flow or resource use.',
+				title: 'Process Digital Twin',
+				body: 'Replicates operational workflows, production sequences and resource movements to identify bottlenecks, evaluate alternative scenarios and improve process efficiency.',
 				icon: '/digital-twin/icons/gear.png',
 			},
 		],
 	},
 	solutions: {
-		eyebrow: 'Enterprise Solutions',
-		title: 'Digital Twin Solutions for Real-World Operations',
-		lead: 'Focus on decisions and measurable outcomes rather than just visual models. Bring asset context and operational information into a navigable experience.',
+		eyebrow: 'Solutions',
+		title: 'Enterprise Digital Twin Solutions',
+		lead: 'Enterprise Digital Twin Solutions for Improving Asset Performance, Operational Efficiency, Engineering Decisions and Workforce Productivity',
+		body: 'We develop purpose-built digital twin applications that help enterprises address operational challenges, evaluate engineering decisions, and gain greater visibility into complex physical environments.',
 		items: [
 			{
-				title: 'Asset Monitoring',
-				body: 'Bring condition, state and history into a single interface. Flag unusual readings and help operators investigate changes.',
+				title: 'Asset Performance Monitoring',
+				body: 'Monitor equipment conditions, operating parameters, and historical performance through connected digital models that help teams identify irregularities and understand asset behavior.',
 				icon: '/digital-twin/icons/eye.png',
 			},
 			{
 				title: 'Predictive Maintenance',
-				body: 'Evaluate condition-based maintenance models using historical and live data. Validate accuracy before relying on alerts for critical decisions.',
+				body: 'Analyze equipment telemetry, historical records, and condition-monitoring data to anticipate potential failures, prioritize maintenance activities, and reduce unplanned downtime.',
 				icon: '/digital-twin/icons/chart.png',
 			},
 			{
 				title: 'Operational Simulation',
-				body: 'Compare alternative layouts, schedules or operating assumptions virtually before committing to a real-world change.',
+				body: 'Test production scenarios, facility layouts, equipment configurations and resource allocation virtually to evaluate operational improvements before committing to physical changes.',
 				icon: '/digital-twin/icons/gear.png',
 			},
 			{
-				title: 'Facility Visualization',
-				body: 'Explore equipment locations, building layouts and operational information in an interactive spatial interface.',
+				title: 'Smart Facility Management',
+				body: 'Combine BIM models, building systems and equipment information within interactive digital twins to support space planning, infrastructure monitoring and facility maintenance.',
 				icon: '/digital-twin/icons/building.png',
 			},
 			{
-				title: 'Product Design & Validation',
-				body: 'Compare engineering concepts and test modeled behavior against defined requirements before physical implementation.',
+				title: 'Product Design & Engineering Validation',
+				body: 'Evaluate product configurations, component interactions and engineering assumptions through virtual simulations, reducing reliance on physical prototypes and supporting informed design decisions.',
 				icon: '/digital-twin/icons/check.png',
 			},
 			{
-				title: 'Workforce Training',
-				body: 'Use a representative 3D environment to help teams learn procedures, recognize equipment and practice simulated workflows.',
+				title: 'Immersive Workforce Training',
+				body: 'Use digital asset models to develop immersive training environments where employees can practice equipment operation, maintenance procedures, and safety protocols without disrupting active operations.',
 				icon: '/digital-twin/icons/users.png',
 			},
 		],
@@ -162,140 +165,147 @@ export const digitalTwinPage = {
 	industries: {
 		eyebrow: 'Industries',
 		title: 'Industry-Specific Digital Twin Solutions',
-		lead: 'Explore relevant use cases across asset-intensive operations, infrastructure, product engineering and complex environments.',
+		lead: 'Apply digital twin technology across manufacturing, infrastructure, logistics, healthcare, and other asset-intensive industries.',
 		items: [
 			{
-				title: 'Manufacturing & Industrial',
-				body: 'Model production lines and equipment. Evaluate bottlenecks, maintenance plans and process changes.',
+				title: 'Industrial & Manufacturing Digital Twins',
+				body: 'Connected factory models help engineers evaluate production capacity, equipment performance, and bottlenecks.',
 				icon: '/digital-twin/icons/factory.png',
-				image: '/digital-twin/industries/factory.webp',
+				image: '/digital-twin/industries/industrial-manufacturing.webp',
+				imageAlt: 'Engineers reviewing an industrial digital twin of a production line',
 			},
 			{
-				title: 'Architecture & Real Estate',
-				body: 'Connect facility or BIM information with operational context for building management and design reviews.',
+				title: 'Digital Twins for Architecture & Real Estate',
+				body: 'BIM-connected building models help facility managers track energy usage, equipment status, and space utilization.',
 				icon: '/digital-twin/icons/building.png',
-				image: '/digital-twin/industries/facility.webp',
+				image: '/digital-twin/industries/architecture-real-estate.webp',
+				imageAlt: 'Professionals reviewing a property digital twin of a commercial tower',
 			},
 			{
-				title: 'Logistics & Warehousing',
-				body: 'Represent material flow, layouts and asset movement to compare alternative scenarios and identify constraints.',
+				title: 'Logistics & Warehouse Digital Twins',
+				body: 'Simulate warehouse operations to assess picking routes, material flow, storage capacity, and equipment utilization.',
 				icon: '/digital-twin/icons/box.png',
-				image: '/digital-twin/industries/logistics.png',
+				image: '/digital-twin/industries/logistics-warehouse.webp',
+				imageAlt: 'Warehouse team reviewing a live warehouse digital twin dashboard',
 			},
 			{
-				title: 'Energy & Utilities',
-				body: 'Visualize asset condition and network relationships. Evaluate monitoring and maintenance opportunities where data permits.',
+				title: 'Digital Twins for Energy & Utilities',
+				body: 'Track transformer loads, turbine performance, and equipment conditions through connected models of energy infrastructure.',
 				icon: '/digital-twin/icons/bolt.png',
-				image: '/digital-twin/industries/energy.webp',
+				image: '/digital-twin/industries/energy-utilities.webp',
+				imageAlt: 'Field engineers monitoring a grid operations digital twin on a tablet',
 			},
 			{
-				title: 'Automotive & Mobility',
-				body: 'Represent vehicle subsystems, manufacturing equipment or service workflows for engineering and training.',
+				title: 'Automotive & Mobility Digital Twins',
+				body: 'Test vehicle configurations and assembly sequences virtually before committing to physical prototypes.',
 				icon: '/digital-twin/icons/car.png',
-				image: '/digital-twin/industries/mobility.webp',
+				image: '/digital-twin/industries/automotive-mobility.webp',
+				imageAlt: 'Design team reviewing a vehicle digital twin beside a physical SUV',
 			},
 			{
-				title: 'Healthcare Facilities',
-				body: 'Explore building operations, equipment locations and training scenarios while protecting sensitive information.',
+				title: 'Digital Twins for Healthcare',
+				body: 'Evaluate patient flow, equipment availability, and hospital layouts using connected facility models.',
 				icon: '/digital-twin/icons/heart.png',
 				image: '/digital-twin/industries/healthcare.webp',
+				imageAlt: 'Hospital operations team reviewing a hospital digital twin dashboard',
 			},
 		],
 	},
 	process: {
 		eyebrow: 'Development Process',
 		title: 'Our Digital Twin Development Process',
-		lead: 'Start with a decision and validated scope, then extend the twin as the business case and data maturity justify it.',
+		lead: 'We define project goals, establish technical feasibility, and develop digital twins around validated asset models, data connections, and deployment requirements.',
 		steps: [
 			{
 				num: '01',
 				title: 'Discovery & Feasibility',
-				body: 'Define use case, KPIs, data access and target fidelity.',
+				body: 'Identify business objectives, asset requirements, data sources, and KPIs.',
 				icon: '/digital-twin/icons/eye.png',
 			},
 			{
 				num: '02',
-				title: 'Model & Architecture',
-				body: 'Map assets, relationships, data sources and interfaces.',
+				title: 'Modeling & Architecture',
+				body: 'Define asset relationships, data structures, and interfaces.',
 				icon: '/digital-twin/icons/code.png',
 			},
 			{
 				num: '03',
-				title: 'Prototype',
-				body: 'Build a visual proof of concept and review with users.',
+				title: 'Prototyping',
+				body: 'Build an interactive prototype to validate functionality with intended users.',
 				icon: '/digital-twin/icons/box.png',
 			},
 			{
 				num: '04',
-				title: 'Integrate & Develop',
-				body: 'Connect data and implement agreed behaviors and UI.',
+				title: 'Development & Integration',
+				body: 'Develop software, integrate asset data, and configure simulations.',
 				icon: '/digital-twin/icons/link.png',
 			},
 			{
 				num: '05',
-				title: 'Validate & Optimize',
-				body: 'Test model accuracy, data quality, performance and usability.',
+				title: 'Testing & Validation',
+				body: 'Verify model accuracy, synchronization, system performance, and user interactions.',
 				icon: '/digital-twin/icons/shield.png',
 			},
 			{
 				num: '06',
-				title: 'Deploy & Maintain',
-				body: 'Release the twin and define updates, monitoring and ownership.',
+				title: 'Deployment & Maintenance',
+				body: 'Deploy the application and establish monitoring and maintenance procedures.',
 				icon: '/digital-twin/icons/cloud.png',
 			},
 		],
-		cta: { href: '/contact/', label: 'Discuss Your Digital Twin Project' },
+		cta: { href: '/contact/', label: 'Start Your Digital Twin Development' },
 	},
 	stack: {
 		eyebrow: 'Technology & Platforms',
-		title: 'Technology selected around your requirements',
-		lead: 'Examples are candidate technologies, not claims of certification or existing integration. Confirm final selection during technical discovery.',
+		title: 'Our Digital Twin Technology Stack',
+		lead: 'We select development tools and integration technologies according to asset complexity, existing infrastructure, and specific operational requirements.',
 		groups: [
 			{
-				name: '3D & immersive visualization',
+				name: '3D & Immersive Visualization',
 				body: 'Unity, Unreal Engine, WebXR',
 				icon: '/digital-twin/icons/box.png',
 			},
 			{
-				name: 'Asset inputs & data formats',
-				body: 'CAD, BIM, IFC, 3D scans',
+				name: 'Asset Modeling & Data Formats',
+				body: 'CAD, BIM, IFC, 3D Scans',
 				icon: '/digital-twin/icons/building.png',
 			},
 			{
-				name: 'Integration & connectivity',
+				name: 'IoT & Enterprise Integration',
 				body: 'REST APIs, MQTT, OPC UA',
 				icon: '/digital-twin/icons/link.png',
 			},
 			{
-				name: 'Data, analytics & hosting',
-				body: 'Time-series storage, edge/cloud, simulation models',
+				name: 'Data, Simulation & Infrastructure',
+				body: 'Time-Series Databases, Cloud & Edge Computing, Simulation Models',
 				icon: '/digital-twin/icons/cloud.png',
 			},
 		],
 	},
 	work: {
 		eyebrow: 'Selected Work',
-		title: 'Immersive Experience for Digital Twin Projects',
-		lead: 'These published simulation and visualization projects demonstrate related expertise; they are not represented as connected digital twin implementations.',
+		title: 'Our Expertise in Simulation and Immersive Development',
+		lead: 'Learn about our projects demonstrating expertise in interactive 3D modeling, immersive simulations, and virtual representations of real-world environments.',
+		cta: { href: '/portfolio/', label: 'Explore Our Case Studies' },
 		items: [
 			{
 				title: 'Inner Voyage VR Heart Simulation',
-				meta: 'Healthcare · Simulation',
-				body: 'Medical learning and training through immersive visualization. Relevant capability: 3D experience design and simulation interfaces.',
+				meta: 'Healthcare | 3D Simulation',
+				body: 'Interactive cardiac simulation for Meta Quest 3, visualizing heart anatomy, physiological responses, pressure changes, and rhythm variations.',
 				image: 'lab' as const,
 				href: '/portfolio/',
 			},
 			{
-				title: 'VR 360 Interactive Safety Training',
-				meta: 'Enterprise · Training',
-				body: 'Interactive workplace safety experience. Relevant capability: scenario-based training and intuitive user interactions.',
+				title: 'Open Health VR Training',
+				meta: 'Healthcare | Clinical Simulation',
+				body: 'Interactive virtual clinic featuring patient assessments, medical data panels, guided inspections, and simulated clinical decision-making workflows.',
 				image: 'vr' as const,
 				href: '/portfolio/',
 			},
 			{
 				title: 'KSU Stanford VR Learning',
-				meta: 'Education · Learning',
-				body: 'Immersive learning with 360 video training. Relevant capability: designing accessible learning experiences and digital environments.',
+				meta: 'Education | Immersive Training',
+				body: 'Immersive academic and corporate environments featuring 360-degree video, multilingual subtitles, interactive playback controls and guided learning.',
 				image: 'ridge' as const,
 				href: '/portfolio/',
 			},
@@ -303,143 +313,143 @@ export const digitalTwinPage = {
 	},
 	why: {
 		eyebrow: 'Why Euphoria XR',
-		title: 'A Partner Focused on Practical Outcomes',
-		lead: 'Connect immersive design with technical discovery, validation and project-specific integration planning.',
+		title: 'Why Choose Our Digital Twin Developers',
+		lead: 'We combine spatial computing expertise with disciplined software engineering and integration.',
 		items: [
 			{
-				title: 'Outcome-Led Strategy',
-				body: 'Start with the decision or workflow that matters, then agree the success criteria and minimum useful model.',
+				title: 'Outcome-Driven Development',
+				body: 'We identify operational priorities and measurable success criteria before defining the features and scope of your twin.',
 				icon: '/digital-twin/icons/chart.png',
 			},
 			{
-				title: 'Immersive Visualization',
-				body: 'Draw on our established 3D, AR and VR experience to make complex information easier to navigate.',
+				title: 'Immersive Technology Expertise',
+				body: 'Our AR, VR, and real-time 3D expertise makes complex engineering information accessible through interactive spatial interfaces.',
 				icon: '/digital-twin/icons/eye.png',
 			},
 			{
-				title: 'Fit-for-Purpose Architecture',
-				body: 'Assess existing software, data quality and deployment needs before selecting technology or integrations.',
+				title: 'Custom Software Architecture',
+				body: 'We select architecture and integration methods around existing infrastructure, data availability, and performance.',
 				icon: '/digital-twin/icons/bolt.png',
 			},
 			{
 				title: 'Security & Data Governance',
-				body: 'Plan least-privilege access, network boundaries, data ownership, logging and safe handling of sensitive information.',
+				body: 'We address authentication, role-based permissions, secure data exchange, and information ownership during system design.',
 				icon: '/digital-twin/icons/shield.png',
 			},
 			{
-				title: 'Validation & Model Fidelity',
-				body: 'Compare model behavior with observed data and clarify limitations, uncertainty and refresh frequency.',
+				title: 'Model Accuracy & Validation',
+				body: 'We test simulated behavior against measured asset data and document acceptable accuracy thresholds.',
 				icon: '/digital-twin/icons/check.png',
 			},
 			{
-				title: 'Lifecycle Planning',
-				body: 'Define ownership of models, assets, software and data mappings so the solution can evolve with operations.',
+				title: 'Scalable Digital Twin Architecture',
+				body: 'We structure asset models and data interfaces to accommodate additional equipment, changing workflows, and future integrations.',
 				icon: '/digital-twin/icons/cloud.png',
 			},
 		],
 	},
 	engagement: {
-		eyebrow: 'Engagement',
-		title: 'Start with the right scope.',
-		lead: 'Choose a starting point that matches your data readiness and business decision.',
+		eyebrow: 'Engagement Models',
+		title: 'Flexible Digital Twin Development Engagements',
+		lead: 'Choose an engagement based on your project maturity, technical requirements, and budget.',
 		items: [
 			{
 				label: '01',
-				title: 'Discovery workshop',
-				body: 'Assess use case, data readiness and scope.',
+				title: 'Digital Twin Consulting',
+				body: 'Define objectives, integration requirements, and technical feasibility.',
 			},
 			{
 				label: '02',
-				title: 'Proof of concept',
-				body: 'Validate a focused digital model and workflow.',
+				title: 'Proof of Concept',
+				body: 'Test model behavior and essential data connections.',
 			},
 			{
 				label: '03',
-				title: 'Production project',
-				body: 'Agree integrations, validation and deployment.',
+				title: 'Full-Scale Development',
+				body: 'Develop, integrate, validate, and deploy.',
 			},
 		],
-		cta: { href: '/contact/', label: 'Discuss Your Digital Twin Project' },
+		cta: { href: '/contact/', label: 'Find the Right Development Approach' },
 	},
 	related: {
-		title: 'Explore Related Immersive Development Services',
+		title: 'Look Into Our Complementary Development Services',
 		items: [
 			{
 				href: '/services/extended-reality-development/',
 				label: 'Extended Reality Development',
-				body: 'Custom AR, VR, MR and WebXR solutions across platforms.',
+				body: 'Custom XR applications combining immersive visualization and spatial interactions.',
 			},
 			{
 				href: '/services/apple-vision-pro-development/',
 				label: 'Apple Vision Pro Development',
-				body: 'Spatial computing and native visionOS experiences.',
+				body: 'Native visionOS applications for immersive spatial experiences.',
 			},
 			{
 				href: '/services/ai-development-company/',
 				label: 'AI Development',
-				body: 'Intelligent systems that support analytics and adaptive experiences.',
+				body: 'AI-powered applications for predictive analytics, intelligent automation, and decision-making.',
 			},
 			{
 				href: '/services/augmented-reality-development-company/',
 				label: 'Augmented Reality Development',
-				body: 'Interactive digital content for the physical world.',
+				body: 'Interactive AR applications connecting digital information with physical environments.',
 			},
 		],
 	},
 	faqs: {
 		eyebrow: 'Answers',
-		title: 'Digital Twin Development FAQs',
-		lead: 'Direct answers to common technical and commercial questions.',
+		title: 'Frequently Asked Questions',
+		lead: 'Direct answers to common technical and commercial questions about digital twin development.',
 		items: [
 			{
-				question: 'What is digital twin development?',
+				question: 'How much does custom digital twin development cost?',
 				answer:
-					'It is the process of designing a digital model of a real-world asset, system or process and connecting it to relevant data so its state can be maintained at a suitable refresh rate.',
-			},
-			{
-				question: 'What is the difference between a digital twin and a 3D model?',
-				answer:
-					'A 3D model primarily represents geometry. A digital twin also connects to real-world information and updates to reflect relevant changes in the represented entity.',
-			},
-			{
-				question: 'What types of digital twins can businesses build?',
-				answer:
-					'Common scopes include components, individual assets, connected systems and processes. The right scope depends on the decision and available data.',
-			},
-			{
-				question: 'How much does digital twin development cost?',
-				answer:
-					'Cost depends on modeling detail, data access, integrations, simulation requirements, platform choices and validation. A discovery phase supports a meaningful estimate.',
+					'Digital twin development costs depend on asset complexity, modeling requirements, data integrations, simulation capabilities, and deployment platforms. We provide project-specific estimates after assessing your technical requirements and business objectives.',
 			},
 			{
 				question: 'How long does it take to develop a digital twin?',
 				answer:
-					'A focused prototype and an integrated production twin have different timelines. Data readiness, scope, complexity and testing determine the schedule.',
+					'The development timeline depends on project scope, asset complexity, data availability, and integration requirements. A proof of concept typically requires less development time than a fully integrated enterprise digital twin.',
 			},
 			{
-				question: 'Can a digital twin integrate with IoT and enterprise systems?',
+				question: 'What digital twin development services does Euphoria XR offer?',
 				answer:
-					'Yes, where compatible interfaces and permissions exist. Connections may include sensors, APIs, enterprise systems and historical data sources, subject to technical assessment.',
+					'Our services cover digital twin consulting, custom software development, 3D asset modeling, IoT integration, operational simulation, immersive visualization, analytics and deployment support.',
 			},
 			{
-				question: 'Do digital twins need real-time data?',
+				question: 'Can you integrate digital twins with our existing enterprise systems?',
 				answer:
-					'Not always. Update intervals should match the use case, from periodic synchronization to low-latency streams when the decision requires them.',
+					'Yes. We design digital twin integrations around existing ERP, SCADA, IoT and building management systems using compatible APIs, communication protocols and data exchange mechanisms.',
 			},
 			{
-				question: 'Can digital twins use AI and predictive analytics?',
+				question: 'Can you develop a digital twin using our existing CAD or BIM models?',
 				answer:
-					'Yes, suitable data and validated models can support anomaly detection or condition forecasts. The reliability of predictions must be tested for the intended application.',
+					'Yes. Existing CAD files, BIM models, point clouds, and engineering drawings can serve as the foundation for interactive digital twins, reducing the need to recreate asset geometry from scratch.',
 			},
 			{
-				question: 'Can digital twins work with AR or VR?',
+				question: 'What technologies do you use for digital twin development?',
 				answer:
-					'Yes. AR and VR can be optional visualization interfaces for a twin; they are not required for its underlying model or data synchronization.',
+					'Our technology approach includes Unity, Unreal Engine, WebXR, REST APIs, MQTT, OPC UA, and cloud infrastructure. Technology selection depends on visualization, simulation, connectivity, and deployment requirements.',
 			},
 			{
-				question: 'How do you keep a digital twin accurate and secure?',
+				question: 'Can you develop digital twins with AI and predictive maintenance capabilities?',
 				answer:
-					'Define validation criteria, monitor data quality, manage access, document model changes and review synchronization as assets and processes evolve.',
+					'Yes. Digital twins can incorporate machine learning, anomaly detection, and predictive analytics to support equipment monitoring and maintenance planning, depending on available operational data and model validation.',
+			},
+			{
+				question: 'Can Euphoria XR develop digital twins for AR, VR and spatial computing platforms?',
+				answer:
+					'Yes. We develop immersive interfaces for digital twins across supported AR, VR and spatial computing platforms, enabling interactive equipment inspection, facility exploration and engineering visualization.',
+			},
+			{
+				question: 'Do you provide ongoing digital twin maintenance and technical support?',
+				answer:
+					'Post-deployment support can include software updates, model revisions, integration maintenance, performance optimization and functionality expansion. Support arrangements are defined according to your operational requirements.',
+			},
+			{
+				question: 'How do I get started with Euphoria XR\'s digital twin development services?',
+				answer:
+					'Contact our team to discuss your assets, existing infrastructure, available data, and business objectives. We assess technical feasibility and recommend an appropriate development scope, architecture, and implementation roadmap.',
 			},
 		],
 	},
