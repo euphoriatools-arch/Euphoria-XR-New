@@ -79,7 +79,8 @@ body:has(.svc) {
 
 .svc-hero-frame {
 	position: relative;
-	height: clamp(640px, 100svh - 36px, 980px);
+	height: 120vh;
+	min-height: 120vh;
 	margin: 16px 16px 0;
 	overflow: hidden;
 	border-radius: 24px;
@@ -227,12 +228,12 @@ body:has(.svc) {
 @media (max-width: 899px) {
 	.svc-hero-frame {
 		height: auto;
-		min-height: clamp(640px, 100svh - 36px, 980px);
+		min-height: 0;
 	}
 
 	.svc-hero-copy {
 		position: relative;
-		min-height: inherit;
+		min-height: 0;
 		padding: 28px 18px 22px;
 		gap: 28px;
 		justify-content: space-between;
@@ -3831,7 +3832,14 @@ h2.svc-section-title.dt-related-title span {
 }
 
 .sc-design-copy .svc-lead {
-	max-width: 42ch;
+	max-width: 52ch;
+	margin: 18px 0 0;
+	color: rgba(0, 0, 0, 0.58);
+	font-size: 16px;
+	font-weight: 400;
+	letter-spacing: 0;
+	line-height: 1.55;
+	opacity: 1;
 }
 
 .sc-design-points {
@@ -4085,6 +4093,56 @@ h2.svc-section-title.dt-related-title span {
 	font-size: clamp(2rem, 4vw, 3.1rem);
 	line-height: 1.05;
 	letter-spacing: -0.045em;
+}
+
+h2.svc-section-title.sg-title-compact {
+	max-width: 22ch;
+	font-size: clamp(1.85rem, 3.6vw, 2.75rem);
+	line-height: 1.08;
+	letter-spacing: -0.04em;
+}
+
+.sg-stack-head {
+	display: grid !important;
+	gap: 18px !important;
+	max-width: min(100%, 42rem);
+	grid-template-columns: 1fr !important;
+	align-items: start !important;
+}
+
+h2.svc-section-title.sg-stack-title {
+	width: max-content;
+	max-width: 100% !important;
+	margin: 0;
+	font-size: clamp(2rem, 4vw, 3.1rem) !important;
+	line-height: 1.05 !important;
+	letter-spacing: -0.045em;
+}
+
+h2.svc-section-title.sg-stack-title span {
+	display: block;
+	width: max-content;
+	max-width: 100%;
+	white-space: nowrap;
+}
+
+.sg-stack-head > p {
+	margin: 0 !important;
+	padding-top: 0 !important;
+	max-width: 52ch !important;
+	font-size: 16px;
+	line-height: 1.55;
+}
+
+@media (max-width: 699px) {
+	h2.svc-section-title.sg-stack-title {
+		width: 100%;
+	}
+
+	h2.svc-section-title.sg-stack-title span {
+		white-space: normal;
+		width: auto;
+	}
 }
 
 .sg-services-lead {

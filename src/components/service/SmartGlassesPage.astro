@@ -69,7 +69,7 @@ const talkBenefits = page.benefits.slice(0, 6);
 				{sg.intro.eyebrow}
 			</p>
 			<div class="u3-intro-head">
-				<h2 id="sg-intro-title" class="svc-section-title" data-reveal>{sg.intro.title}</h2>
+				<h2 id="sg-intro-title" class="svc-section-title sg-title-compact" data-reveal>{sg.intro.title}</h2>
 				<div class="u3-intro-copy" data-reveal>
 					<p>{sg.intro.body}</p>
 					<p>{sg.intro.bodyExact}</p>
@@ -169,8 +169,11 @@ const talkBenefits = page.benefits.slice(0, 6);
 				<span class="svc-use-arrow" aria-hidden="true">→</span>
 				{sg.services.eyebrow}
 			</p>
-			<div class="sg-services-head" data-reveal>
-				<h2 id="sg-services-title" class="svc-section-title">{sg.services.title}</h2>
+			<div class="sg-services-head sg-stack-head" data-reveal>
+				<h2 id="sg-services-title" class="svc-section-title sg-stack-title">
+					<span>Smart Glasses App</span>
+					<span>Development Services</span>
+				</h2>
 				<p class="sg-services-lead">{sg.services.lead}</p>
 			</div>
 			<ul class="sg-services-list">
@@ -204,7 +207,7 @@ const talkBenefits = page.benefits.slice(0, 6);
 					<span class="svc-use-arrow" aria-hidden="true">→</span>
 					{sg.productDesign.eyebrow}
 				</p>
-				<h2 id="sg-design-title" class="svc-section-title">{sg.productDesign.title}</h2>
+				<h2 id="sg-design-title" class="svc-section-title sg-title-compact">{sg.productDesign.title}</h2>
 				<p class="svc-lead">{sg.productDesign.body}</p>
 				<ul class="sc-design-points">
 					{sg.productDesign.points.map((point) => <li>{point}</li>)}
@@ -232,8 +235,11 @@ const talkBenefits = page.benefits.slice(0, 6);
 				<span class="svc-use-arrow" aria-hidden="true">→</span>
 				{sg.aiGlasses.eyebrow}
 			</p>
-			<div class="sg-ai-head" data-reveal>
-				<h2 id="sg-ai-title" class="svc-section-title">{sg.aiGlasses.title}</h2>
+			<div class="sg-ai-head sg-stack-head" data-reveal>
+				<h2 id="sg-ai-title" class="svc-section-title sg-stack-title">
+					<span>Intelligent Applications for</span>
+					<span>AI-Powered Smart Glasses</span>
+				</h2>
 				<p class="sg-ai-lead">{sg.aiGlasses.lead}</p>
 			</div>
 			<div class="sg-ai-grid">
@@ -312,8 +318,11 @@ const talkBenefits = page.benefits.slice(0, 6);
 				<span class="svc-use-arrow" aria-hidden="true">→</span>
 				{sg.engineering.eyebrow}
 			</p>
-			<div class="sg-eng-head" data-reveal>
-				<h2 id="sg-eng-title" class="svc-section-title">{sg.engineering.title}</h2>
+			<div class="sg-eng-head sg-stack-head" data-reveal>
+				<h2 id="sg-eng-title" class="svc-section-title sg-stack-title">
+					<span>Smart Glasses Engineering Built for</span>
+					<span>Real-World Performance</span>
+				</h2>
 				<p class="sg-eng-lead">{sg.engineering.lead}</p>
 			</div>
 			<ul class="sg-eng-grid">
@@ -337,8 +346,11 @@ const talkBenefits = page.benefits.slice(0, 6);
 				<span class="svc-use-arrow" aria-hidden="true">→</span>
 				{sg.applications.eyebrow}
 			</p>
-			<div class="sg-solutions-head" data-reveal>
-				<h2 id="sg-app-title" class="svc-section-title">{sg.applications.title}</h2>
+			<div class="sg-solutions-head sg-stack-head" data-reveal>
+				<h2 id="sg-app-title" class="svc-section-title sg-stack-title">
+					<span>Enterprise Wearable Software</span>
+					<span>Built for Real Work</span>
+				</h2>
 				<p class="sg-solutions-lead">{sg.applications.lead}</p>
 			</div>
 			<ul class="sg-solutions-grid">
@@ -376,8 +388,11 @@ const talkBenefits = page.benefits.slice(0, 6);
 				<span class="svc-use-arrow" aria-hidden="true">→</span>
 				{sg.ecosystem.eyebrow}
 			</p>
-			<div class="sg-eco-head" data-reveal>
-				<h2 id="sg-eco-title" class="svc-section-title">{sg.ecosystem.title}</h2>
+			<div class="sg-eco-head sg-stack-head" data-reveal>
+				<h2 id="sg-eco-title" class="svc-section-title sg-stack-title">
+					<span>Smart Glasses App Development</span>
+					<span>for Leading Platforms</span>
+				</h2>
 				<p class="sg-eco-lead">{sg.ecosystem.lead}</p>
 			</div>
 			<div class="sg-eco-wrap" data-reveal>
@@ -422,8 +437,11 @@ const talkBenefits = page.benefits.slice(0, 6);
 				<span class="svc-use-arrow" aria-hidden="true">→</span>
 				{sg.industries.eyebrow}
 			</p>
-			<div class="sg-ind-head" data-reveal>
-				<h2 id="sg-ind-title" class="svc-section-title">{sg.industries.title}</h2>
+			<div class="sg-ind-head sg-stack-head" data-reveal>
+				<h2 id="sg-ind-title" class="svc-section-title sg-stack-title">
+					<span>Smart Glasses Development</span>
+					<span>Across Industries</span>
+				</h2>
 				<p class="sg-ind-lead">{sg.industries.lead}</p>
 			</div>
 			<ul class="sg-ind-grid">
@@ -505,8 +523,11 @@ const talkBenefits = page.benefits.slice(0, 6);
 				<span class="svc-use-arrow" aria-hidden="true">→</span>
 				{sg.architecture.eyebrow}
 			</p>
-			<div class="sg-arch-head" data-reveal>
-				<h2 id="sg-arch-title" class="svc-section-title">{sg.architecture.title}</h2>
+			<div class="sg-arch-head sg-stack-head" data-reveal>
+				<h2 id="sg-arch-title" class="svc-section-title sg-stack-title">
+					<span>Smart Glasses Software Architecture</span>
+					<span>for Connected Applications</span>
+				</h2>
 				<p class="sg-arch-lead">{sg.architecture.lead}</p>
 			</div>
 			<ol class="sg-arch-steps">
@@ -583,23 +604,40 @@ const talkBenefits = page.benefits.slice(0, 6);
 		</div>
 	</section>
 
-	<section class="svc-band svc-band-dark sg-related" aria-labelledby="sg-related-title">
+	<section class="svc-band svc-band-dark sg-related xr-related-band" aria-labelledby="sg-related-title">
 		<div class="svc-wrap">
 			<p class="svc-use-label">
 				<span class="svc-use-arrow" aria-hidden="true">→</span>
 				{sg.related.eyebrow}
 			</p>
-			<h2 id="sg-related-title" class="svc-section-title" data-reveal>{sg.related.title}</h2>
-			<ul class="vp-related-grid mq-related-grid">
+			<h2 id="sg-related-title" class="svc-section-title xr-related-title" data-reveal>
+				<span>Explore Our Related</span>
+				<span>Development Services</span>
+			</h2>
+			<ul class="svc-headsets-grid xr-related-grid">
 				{
-					sg.related.items.map((item) => (
+					sg.related.items.map((item, index) => (
 						<li>
-							<a class="vp-related-card" href={item.href} data-reveal>
-								<span class="vp-related-plus" aria-hidden="true">+</span>
-								<span class="vp-related-copy">
-									<strong>{item.label}</strong>
-									<em>{item.body}</em>
+							<a class="svc-headset" href={item.href} data-headset-card data-reveal tabindex="0">
+								<span class="svc-headset-plus" aria-hidden="true">+</span>
+								{'image' in item && item.image ? (
+									<img
+										class="svc-headset-media"
+										src={item.image}
+										alt=""
+										width="640"
+										height="800"
+										loading="lazy"
+										decoding="async"
+									/>
+								) : null}
+								<span class="svc-headset-brand" aria-hidden="true">
+									{String(index + 1).padStart(2, '0')}. {item.label}
 								</span>
+								<div class="svc-headset-panel">
+									<h3>{item.label}</h3>
+									<p>{item.body}</p>
+								</div>
 							</a>
 						</li>
 					))
@@ -614,7 +652,7 @@ const talkBenefits = page.benefits.slice(0, 6);
 				<span class="svc-use-arrow" aria-hidden="true">→</span>
 				{sg.faq.eyebrow}
 			</p>
-			<h2 id="sg-faq-title" class="svc-giant svc-giant-dark" data-reveal>{sg.faq.title}</h2>
+			<h2 id="sg-faq-title" class="svc-section-title sg-title-compact svc-giant-dark" data-reveal>{sg.faq.title}</h2>
 			<p class="svc-faq-lead">{sg.faq.lead}</p>
 			<div class="svc-faq">
 				{
@@ -723,10 +761,39 @@ const talkBenefits = page.benefits.slice(0, 6);
 		}
 	}
 
+	function bindHeadsets() {
+		const cards = document.querySelectorAll<HTMLElement>('[data-headset-card]');
+		if (!cards.length) return;
+		const fineHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+		const closeAll = (except?: HTMLElement) => {
+			cards.forEach((card) => {
+				if (card === except) return;
+				card.classList.remove('is-open');
+			});
+		};
+		cards.forEach((card) => {
+			if (card.dataset.bound === 'true') return;
+			card.dataset.bound = 'true';
+			card.addEventListener('click', (event) => {
+				if (fineHover) return;
+				const open = !card.classList.contains('is-open');
+				if (open) {
+					event.preventDefault();
+					closeAll(card);
+					card.classList.add('is-open');
+					return;
+				}
+				closeAll();
+			});
+		});
+	}
+
 	bindProgress();
 	pinEdgeBlur();
+	bindHeadsets();
 	document.addEventListener('astro:page-load', () => {
 		bindProgress();
 		pinEdgeBlur();
+		bindHeadsets();
 	});
 </script>
