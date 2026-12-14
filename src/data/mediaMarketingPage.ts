@@ -137,7 +137,7 @@ export const mediaMarketingPage = {
 				title: 'Project Poke',
 				body: 'AR-Based Social Gaming/Adventure Experience',
 				image: '/media-marketing/images/case-poke.webp',
-				href: '/our-work/',
+				href: '/portfolio/',
 			},
 		],
 	},
@@ -145,7 +145,7 @@ export const mediaMarketingPage = {
 		title: 'Benefits of AR/VR Marketing',
 		ctaHeading: 'Launch Immersive Campaigns That Make Your Brand Unforgettable',
 		ctaBody: 'Create AR and VR marketing experiences that make concept ideas a reality, audience interaction, and memories.',
-		cta: { href: '/our-work/', label: 'Explore our AR VR Journey' },
+		cta: { href: '/portfolio/', label: 'Explore our AR VR Journey' },
 		image: '/media-marketing/images/benefits.webp',
 	},
 	stats: [
