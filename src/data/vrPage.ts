@@ -76,7 +76,7 @@ export const vrPageExtras = {
 		{
 			title: 'VR for Advertising',
 			body: 'We create immersive VR campaigns, interactive brand experiences, and product demonstrations that encourage audience engagement and participation.',
-			href: '/ar-vr-media-and-marketing/',
+			href: '/industries/ar-vr-media-and-marketing/',
 		},
 		{
 			title: 'VR for Retail',

@@ -104,7 +104,7 @@ export const industryPages: MarketingPage[] = [
 		},
 	},
 	{
-		slug: 'ar-vr-media-and-marketing',
+		slug: 'industries/ar-vr-media-and-marketing',
 		kind: 'industry',
 		h1: 'AR VR Media and Marketing',
 		title: 'AR VR Media and Marketing Campaign Services | EuphoriaXR',

@@ -120,7 +120,7 @@ export const mrPageExtras = {
 		{
 			title: 'MR for Events & Media',
 			body: 'Keynote augmentation, immersive brand activations, and spatially integrated storytelling in live venues.',
-			href: '/ar-vr-media-and-marketing/',
+			href: '/industries/ar-vr-media-and-marketing/',
 		},
 		{
 			title: 'MR for Logistics',

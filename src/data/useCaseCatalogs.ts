@@ -486,7 +486,7 @@ function pick(slug: string, page: MarketingPage): Omit<UseCaseSection, 'label'> 
 		};
 	}
 
-	if (slug === 'ar-vr-media-and-marketing') {
+	if (slug === 'industries/ar-vr-media-and-marketing') {
 		return {
 			headline: 'Media and marketing XR should be shareable, measurable, and finished for the flight you booked.',
 			lead: 'EuphoriaXR produces campaign AR, filters, and branded experiences while your team keeps the idea, the cutdowns, and the reporting.',

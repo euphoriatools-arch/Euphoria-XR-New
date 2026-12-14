@@ -31,6 +31,8 @@ export default defineConfig({
 		'/vr-simulators': '/services/vr-simulators/',
 		'/digital-twin-development': '/services/digital-twin-development/',
 		'/ar-vr-immersive-interactive-museums': '/industries/museums/',
+		'/ar-vr-media-and-marketing': '/industries/ar-vr-media-and-marketing/',
+		'/ar-vr-media-and-marketing/': '/industries/ar-vr-media-and-marketing/',
 	},
 	integrations: [
 		mdx(),

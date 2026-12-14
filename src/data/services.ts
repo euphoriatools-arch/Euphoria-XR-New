@@ -337,7 +337,7 @@ export const servicePages: MarketingPage[] = [
 			{ question: 'Do users need an app?', answer: 'No. WebAR runs from the browser. We test the devices your audience actually carries and design around the ones that struggle.' },
 			{ question: 'Can the same code power a business card?', answer: 'Yes. An AR business card is a focused version of this work. We can start there or with a wider campaign.' },
 		],
-		related: ['services/webar-business-card', 'services/branded-ar-filters', 'ar-vr-media-and-marketing'],
+		related: ['services/webar-business-card', 'services/branded-ar-filters', 'industries/ar-vr-media-and-marketing'],
 		keywords: { primary: 'augmented reality qr code', secondary: ['ar qr code'] },
 	},
 	{
@@ -385,7 +385,7 @@ export const servicePages: MarketingPage[] = [
 			{ question: 'How many cards can share one scene?', answer: 'As many as you want. One scene can serve a whole team, or each person can have a name and a reel.' },
 			{ question: 'Is this the same as a campaign QR code?', answer: 'The technology is related. An AR business card is designed for a handoff. A wider augmented reality QR code campaign is planned for the street, a pack, or a poster.' },
 		],
-		related: ['services/webar-development', 'services/branded-ar-filters', 'ar-vr-media-and-marketing'],
+		related: ['services/webar-development', 'services/branded-ar-filters', 'industries/ar-vr-media-and-marketing'],
 		keywords: { primary: 'ar business card', secondary: [] },
 	},
 	{
@@ -694,7 +694,7 @@ export const servicePages: MarketingPage[] = [
 					'Yes. EuphoriaXR offers post-launch support based on project requirements, including bug fixes, performance improvements, content updates, device compatibility, and technical maintenance.',
 			},
 		],
-		related: ['services/webar-development', 'services/branded-ar-filters', 'ar-vr-media-and-marketing'],
+		related: ['services/webar-development', 'services/branded-ar-filters', 'industries/ar-vr-media-and-marketing'],
 		keywords: {
 			primary: 'augmented reality development company',
 			secondary: ['ar app development company', 'augmented reality app development company', 'ar development company'],
@@ -1048,7 +1048,7 @@ export const servicePages: MarketingPage[] = [
 			{ question: 'Which chains do you use?', answer: 'We choose with you from fees, audience, and who has to custody what. The choice is in the brief before contracts are written.' },
 			{ question: 'Can our agency lead the brand?', answer: 'Yes. We often build while a creative agency leads the story. The immersive agency page describes that split.' },
 		],
-		related: ['services/augmented-reality-development-company', 'ar-vr-media-and-marketing', 'ar-vr-development-solutions-for-creative-agencies'],
+		related: ['services/augmented-reality-development-company', 'industries/ar-vr-media-and-marketing', 'ar-vr-development-solutions-for-creative-agencies'],
 		keywords: {
 			primary: 'nft marketplace development company',
 			secondary: ['nft marketplace development'],
@@ -1099,7 +1099,7 @@ export const servicePages: MarketingPage[] = [
 			{ question: 'Can a filter match a real product color?', answer: 'We match from a sample or a graded reference and test on more than one phone. Exact print color and a screen will never be identical, and we will show you the difference.' },
 			{ question: 'How does this connect to an AR QR code?', answer: 'The filter can be the scene behind an augmented reality QR code on a pack or a poster, so social and print tell the same story.' },
 		],
-		related: ['services/webar-development', 'ar-vr-media-and-marketing', 'ar-vr-fashion-retail'],
+		related: ['services/webar-development', 'industries/ar-vr-media-and-marketing', 'ar-vr-fashion-retail'],
 		keywords: { primary: 'branded ar filters', secondary: [] },
 	},
 	{

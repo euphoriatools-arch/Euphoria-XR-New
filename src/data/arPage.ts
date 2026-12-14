@@ -89,7 +89,7 @@ export const arPageExtras = {
 		{
 			title: 'AR for Advertising',
 			body: 'We create interactive AR advertising experiences that transform posters, product packaging, and promotional materials into engaging campaigns with digital animations and branded interactions.',
-			href: '/ar-vr-media-and-marketing/',
+			href: '/industries/ar-vr-media-and-marketing/',
 		},
 		{
 			title: 'AR for Retail',

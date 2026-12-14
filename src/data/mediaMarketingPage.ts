@@ -1,4 +1,4 @@
-export const mediaMarketingSlug = 'ar-vr-media-and-marketing';
+export const mediaMarketingSlug = 'industries/ar-vr-media-and-marketing';
 
 export function isMediaMarketingPage(slug: string) {
 	return slug === mediaMarketingSlug;
