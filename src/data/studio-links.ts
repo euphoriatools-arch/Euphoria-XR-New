@@ -67,7 +67,7 @@ export const studioGroups: StudioGroup[] = [
 		title: 'Retail, media, and agencies',
 		links: [
 			{ href: '/ar-vr-fashion-retail/', label: 'Virtual try-on' },
-			{ href: '/ar-vr-media-and-marketing/', label: 'AR in advertising' },
+			{ href: '/ar-vr-media-and-marketing/', label: 'Media & Marketing' },
 			{ href: '/ar-vr-development-solutions-for-creative-agencies/', label: 'Immersive agency solutions' },
 		],
 	},

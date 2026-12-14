@@ -21,10 +21,23 @@ interface Props {
 	noindex?: boolean;
 	overlayHeader?: boolean;
 	headerTone?: 'light' | 'dark';
+	hideOffices?: boolean;
+	hideFooter?: boolean;
 	jsonLd?: Array<Record<string, unknown> | undefined>;
 }
 
-const { title, description, image, type, noindex = false, overlayHeader = false, headerTone = 'dark', jsonLd = [] } = Astro.props;
+const {
+	title,
+	description,
+	image,
+	type,
+	noindex = false,
+	overlayHeader = false,
+	headerTone = 'dark',
+	hideOffices = false,
+	hideFooter = false,
+	jsonLd = [],
+} = Astro.props;
 ---
 
 <!doctype html>
@@ -56,8 +69,8 @@ const { title, description, image, type, noindex = false, overlayHeader = false,
 		<main id="main" data-header={overlayHeader ? 'overlay' : 'solid'}>
 			<slot />
 		</main>
-		<GlobalOffices />
-		<Footer />
+		{!hideOffices && <GlobalOffices />}
+		{!hideFooter && <Footer />}
 		<script>
 			import { initReveal } from '../scripts/reveal';
 

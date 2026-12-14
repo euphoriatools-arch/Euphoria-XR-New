@@ -1,0 +1,213 @@
+---
+import Breadcrumbs from '../ui/Breadcrumbs.astro';
+import ContactForm from '../forms/ContactForm.astro';
+import { mediaMarketingPage } from '../../data/mediaMarketingPage';
+import type { MarketingPage } from '../../data/types';
+import '../../styles/service.css';
+
+interface Props {
+	page: MarketingPage;
+}
+
+const { page } = Astro.props;
+const m = mediaMarketingPage;
+const crumbs = [
+	{ name: 'Home', href: '/' },
+	{ name: page.navLabel, href: `/${page.slug}/` },
+];
+---
+
+<div class="svc mm-page">
+	<div class="svc-crumbs">
+		<Breadcrumbs items={crumbs} />
+	</div>
+
+	<section class="mm-hero" aria-labelledby="svc-title">
+		<img class="mm-hero-bg" src={m.heroImage} alt="" width="1400" height="800" loading="eager" fetchpriority="high" decoding="async" aria-hidden="true" />
+		<div class="mm-hero-shade" aria-hidden="true"></div>
+		<div class="mm-hero-inner">
+			<h1 id="svc-title">{m.heroTitle}</h1>
+			<p>{m.summary}</p>
+			<a class="mm-btn" href={m.heroCta.href}>{m.heroCta.label}</a>
+		</div>
+	</section>
+
+	<section class="mm-why" aria-labelledby="mm-why-title">
+		<div class="mm-wrap mm-why-grid">
+			<div class="mm-why-copy">
+				<h2 id="mm-why-title">{m.why.title}</h2>
+				<p>{m.why.body}</p>
+			</div>
+			<figure class="mm-why-media">
+				<video
+					controls
+					playsinline
+					preload="metadata"
+					poster={m.why.poster}
+					title={m.why.videoTitle}
+					width="1280"
+					height="720"
+				>
+					<source src={m.why.video} type="video/mp4" />
+				</video>
+			</figure>
+		</div>
+	</section>
+
+	<section class="mm-solutions" aria-labelledby="mm-sol-title">
+		<div class="mm-wrap">
+			<h2 id="mm-sol-title">{m.solutions.title}</h2>
+			<ul class="mm-sol-list">
+				{
+					m.solutions.items.map((item, index) => (
+						<li class:list={['mm-sol-item', index % 2 === 1 && 'mm-sol-flip']}>
+							<div class="mm-sol-copy">
+								<h3>
+									<span>{index + 1}.</span> {item.title}
+								</h3>
+								<p>{item.body}</p>
+							</div>
+							<img src={item.image} alt={item.title} width="1024" height="1024" loading="lazy" decoding="async" />
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+
+	<section class="mm-banner" aria-labelledby="mm-cta-vr">
+		<div class="mm-wrap">
+			<div class="mm-banner-card">
+				<div class="mm-banner-copy">
+					<h2 id="mm-cta-vr">{m.ctaVr.heading}</h2>
+					<p>{m.ctaVr.body}</p>
+					<a class="mm-btn" href={m.ctaVr.cta.href}>{m.ctaVr.cta.label}</a>
+				</div>
+				<img src={m.ctaVr.image} alt={m.ctaVr.imageAlt} width="1024" height="678" loading="lazy" decoding="async" />
+			</div>
+		</div>
+	</section>
+
+	<section class="mm-process" aria-labelledby="mm-process-title">
+		<div class="mm-process-bg" style={`background-image:url('${m.process.image}')`} aria-hidden="true"></div>
+		<div class="mm-wrap">
+			<header class="mm-process-head">
+				<h2 id="mm-process-title">{m.process.title}</h2>
+				<p>{m.process.lead}</p>
+			</header>
+			<ol class="mm-process-grid">
+				{
+					m.process.steps.map((step) => (
+						<li>
+							<article>
+								<span class="mm-process-flag" aria-hidden="true">
+									<span>{step.n}</span>
+								</span>
+								<h3>{step.title}</h3>
+								<p>{step.body}</p>
+							</article>
+						</li>
+					))
+				}
+			</ol>
+		</div>
+	</section>
+
+	<section class="mm-banner" aria-labelledby="mm-cta-ar">
+		<div class="mm-wrap">
+			<div class="mm-banner-card">
+				<div class="mm-banner-copy">
+					<h2 id="mm-cta-ar">{m.ctaAr.heading}</h2>
+					<p>{m.ctaAr.body}</p>
+					<a class="mm-btn" href={m.ctaAr.cta.href}>{m.ctaAr.cta.label}</a>
+				</div>
+				<img class="mm-banner-img-half" src={m.ctaAr.image} alt={m.ctaAr.imageAlt} width="720" height="768" loading="lazy" decoding="async" />
+			</div>
+		</div>
+	</section>
+
+	<section class="mm-cases" aria-labelledby="mm-cases-title">
+		<div class="mm-wrap">
+			<h2 id="mm-cases-title">{m.caseStudies.title}</h2>
+			<ul class="mm-cases-grid">
+				{
+					m.caseStudies.items.map((item) => (
+						<li>
+							<article class="mm-case-card">
+								<img src={item.image} alt={item.title} width="640" height="800" loading="lazy" decoding="async" />
+								<div class="mm-case-body">
+									<h3>{item.title}</h3>
+									<p>{item.body}</p>
+									<a href={item.href}>
+										View Project <span aria-hidden="true">→</span>
+									</a>
+								</div>
+							</article>
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+
+	<section class="mm-benefits" aria-labelledby="mm-benefits-title">
+		<div class="mm-wrap">
+			<h2 id="mm-benefits-title">{m.benefits.title}</h2>
+			<div class="mm-benefits-card">
+				<div class="mm-benefits-copy">
+					<h3>{m.benefits.ctaHeading}</h3>
+					<p>{m.benefits.ctaBody}</p>
+					<a class="mm-btn" href={m.benefits.cta.href}>{m.benefits.cta.label}</a>
+				</div>
+				<img src={m.benefits.image} alt="" width="1024" height="576" loading="lazy" decoding="async" />
+			</div>
+		</div>
+	</section>
+
+	<section class="svc-band svc-faq-band" aria-labelledby="mm-faq-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				FAQ
+			</p>
+			<h2 id="mm-faq-title" class="svc-giant svc-giant-dark">Frequently Asked Questions</h2>
+			<p class="svc-faq-lead">{m.faqLead}</p>
+			<div class="svc-faq">
+				{
+					m.faqs.map((faq) => (
+						<details>
+							<summary>
+								<span>{faq.question}</span>
+								<span class="svc-faq-toggle" aria-hidden="true"></span>
+							</summary>
+							<p>{faq.answer}</p>
+						</details>
+					))
+				}
+			</div>
+		</div>
+	</section>
+
+	<section class="mm-talk" aria-labelledby="mm-talk-title">
+		<div class="mm-wrap mm-talk-grid">
+			<div class="mm-stats">
+				<h2>Company's stats</h2>
+				<ul class="mm-stats-grid">
+					{
+						m.stats.map((stat) => (
+							<li>
+								<strong>{stat.value}</strong>
+								<span>{stat.label}</span>
+							</li>
+						))
+					}
+				</ul>
+			</div>
+			<div class="mm-talk-form">
+				<h2 id="mm-talk-title">{m.talk.title}</h2>
+				<p>{m.talk.sub}</p>
+				<ContactForm layout="panel" />
+			</div>
+		</div>
+	</section>
+</div>
