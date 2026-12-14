@@ -1,15 +1,26 @@
 ---
-import { processIntro, processSteps } from '../../data/process';
+import { processIntro, processSteps as defaultSteps, type ProcessStep } from '../../data/process';
 import '../../styles/process.css';
 
-const total = String(processSteps.length).padStart(2, '0');
+interface Props {
+	title?: string;
+	body?: string;
+	steps?: ProcessStep[];
+}
+
+const {
+	title = processIntro.title,
+	body = processIntro.body,
+	steps = defaultSteps,
+} = Astro.props;
+const total = String(steps.length).padStart(2, '0');
 ---
 
 <section id="eup-scroll-process" aria-labelledby="eup-process-title">
 	<div class="eup-wrap">
 		<header class="eup-intro">
-			<h2 id="eup-process-title">{processIntro.title}</h2>
-			<p>{processIntro.body}</p>
+			<h2 id="eup-process-title">{title}</h2>
+			<p>{body}</p>
 		</header>
 		<div class="eup-grid">
 			<div class="eup-left">
@@ -17,7 +28,7 @@ const total = String(processSteps.length).padStart(2, '0');
 					<span class="eup-progress-fill"></span>
 				</div>
 				{
-					processSteps.map((step, index) => (
+					steps.map((step, index) => (
 						<article class="eup-process-step" data-index={index}>
 							<div class="eup-step-index">
 								{String(index + 1).padStart(2, '0')}/{total}
@@ -36,7 +47,7 @@ const total = String(processSteps.length).padStart(2, '0');
 
 			<aside class="eup-visual-stage" aria-hidden="true">
 				{
-					processSteps.map((step, index) => (
+					steps.map((step, index) => (
 						<figure class:list={['eup-visual', { 'is-active': index === 0 }]} data-visual={index}>
 							<img src={step.image} alt="" loading={index === 0 ? 'eager' : 'lazy'} decoding="async" />
 						</figure>

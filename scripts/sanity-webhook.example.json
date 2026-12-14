@@ -1,0 +1,15 @@
+{
+  "name": "Rebuild EuphoriaXR site on post publish",
+  "url": "REPLACE_WITH_VERCEL_OR_NETLIFY_DEPLOY_HOOK",
+  "dataset": "production",
+  "httpMethod": "POST",
+  "apiVersion": "v2021-03-25",
+  "includeDrafts": false,
+  "rule": {
+    "on": ["create", "update", "delete"],
+    "filter": "_type == \"post\""
+  },
+  "headers": {
+    "Content-Type": "application/json"
+  }
+}

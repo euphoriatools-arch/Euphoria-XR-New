@@ -21,13 +21,13 @@
 - [NFT and metaverse development](https://euphoriaxr.com/services/nft-makers-metaverse-development-company/): Marketplace, mint, and membership experiences tied to a real product.
 - [Branded AR filters](https://euphoriaxr.com/services/branded-ar-filters/): Face, world, and product filters for social and your own link.
 - [Apple Vision Pro development](https://euphoriaxr.com/services/apple-vision-pro-development/): Custom visionOS applications for enterprise training, product visualization, spatial collaboration, and immersive digital experiences.
-- [Meta Quest development](https://euphoriaxr.com/services/meta-quest-development/): Custom Meta Quest apps for VR training, mixed reality workflows, immersive games, and scalable enterprise deployment.
-- [Samsung Galaxy XR development](https://euphoriaxr.com/services/samsung-galaxy-xr-development/): Build spatial applications, immersive 3D experiences and mixed reality solutions for Samsung Galaxy XR.
-- [Extended Reality development](https://euphoriaxr.com/services/extended-reality-development/): Build immersive digital experiences that connect people, products and environments with custom AR, VR, MR and WebXR solutions.
-- [Digital Twin development](https://euphoriaxr.com/services/digital-twin-development/): Connect physical assets, operational data and virtual models for simulation, monitoring and informed decisions.
+- [Meta Quest development](https://euphoriaxr.com/services/meta-quest-development/): We engineer custom VR and mixed reality applications for Meta Quest, helping enterprises, startups, and global brands transform complex workflows into standalone XR software.
+- [Samsung Galaxy XR development](https://euphoriaxr.com/services/samsung-galaxy-xr-development/): EuphoriaXR develops custom Android XR applications, spatial interfaces, and immersive 3D experiences for Samsung Galaxy XR.
+- [Extended Reality development](https://euphoriaxr.com/services/extended-reality-development/): Euphoria XR develops custom extended reality applications for enterprises and brands, combining AR, VR, MR and WebXR across multiple platforms.
+- [Digital Twin development](https://euphoriaxr.com/services/digital-twin-development/): We develop custom digital twin solutions that connect physical assets, operational data, and interactive 3D environments for monitoring, simulation, and informed decisions.
 - [Unity 3D development](https://euphoriaxr.com/services/unity-3d-development/): Custom Unity applications, XR, simulations, games and digital twins shaped around your users and devices.
 - [Spatial computing](https://euphoriaxr.com/services/spatial-computing/): Spatial applications for intuitive 3D interactions, immersive workflows and connected digital products.
-- [Smart glasses app development](https://euphoriaxr.com/services/smart-glasses-app-development/): Hands-free applications for AI glasses, AR glasses and enterprise smart glasses workflows.
+- [Smart glasses](https://euphoriaxr.com/services/smart-glasses-app-development/): Partner with EuphoriaXR for custom smart glasses app development, from AI-powered wearable applications to enterprise AR solutions and deployment.
 
 ## Industries
 

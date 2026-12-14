@@ -13,7 +13,14 @@
     "preview": "astro preview",
     "check": "node scripts/check-built-site.mjs",
     "assets": "node scripts/generate-assets.mjs",
-    "astro": "astro"
+    "astro": "astro",
+    "studio": "npm --prefix studio run dev",
+    "studio:install": "npm --prefix studio install",
+    "studio:deploy": "npm --prefix studio run deploy",
+    "migrate:blog": "node scripts/migrate-blog-to-sanity.mjs",
+    "seed:main-pages": "node scripts/seed-main-pages-to-sanity.mjs",
+    "seed:pages-projects": "node scripts/seed-pages-projects-to-sanity.mjs",
+    "sanity:ping-rebuild": "node scripts/ping-sanity-rebuild.mjs"
   },
   "dependencies": {
     "@astrojs/mdx": "^8.1.1",
@@ -24,6 +31,9 @@
     "@fontsource/poppins": "^5.3.0",
     "@fontsource/roboto": "^5.3.0",
     "@fontsource/space-grotesk": "^5.3.0",
+    "@portabletext/to-html": "^2.0.17",
+    "@sanity/client": "^7.28.0",
+    "@sanity/image-url": "^1.2.0",
     "@tailwindcss/vite": "^4.3.3",
     "astro": "^7.4.2",
     "swiper": "^14.4.0",

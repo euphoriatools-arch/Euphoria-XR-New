@@ -1,4 +1,8 @@
 import listing from '../data/blog/blogs-listing.json';
+import { isSanityConfigured, getSanityClient } from './sanity/client';
+import { portableTextToHtml } from './sanity/portableText';
+import { postsQuery } from './sanity/queries';
+import type { SanityPost } from './sanity/types';
 
 type PostJson = {
 	slug: string;
@@ -28,9 +32,11 @@ export type BlogPost = {
 	categories: string[];
 	primaryCategory: string;
 	image: string;
+	socialImage?: string;
 	readingTime: number;
 	toc: string[];
 	html: string;
+	noIndex?: boolean;
 };
 
 export type BlogTabId = 'all' | 'augmented-reality' | 'virtual-reality' | 'artificial-intelligence';
@@ -118,7 +124,7 @@ function cleanHref(raw: string | null) {
 	return value;
 }
 
-function cleanHtml(input: string) {
+export function cleanHtml(input: string) {
 	let droppedAnchors = 0;
 	let html = input
 		.replace(/<svg[\s\S]*?<\/svg>/gi, '')
@@ -196,43 +202,100 @@ function toIso(value: string) {
 	return trimmed;
 }
 
-let cache: BlogPost[] | undefined;
-
-export function loadPosts() {
-	if (cache) return cache;
-	const posts = Object.entries(records).map(([path, data]) => {
-		const slug = fileSlug(path);
-		const htmlPath = Object.keys(bodies).find((key) => fileSlug(key) === slug);
-		if (!htmlPath) throw new Error(`Missing blog HTML for ${slug}`);
-		return {
-			slug: data.slug,
-			title: data.title,
-			seoTitle: data.seo_title,
-			description: data.meta_description,
-			date: toIso(data.date),
-			modified: toIso(data.modified),
-			author: data.author,
-			authorRole: data.author_role,
-			categories: data.categories,
-			primaryCategory: data.primary_category,
-			image: data.featured_image,
-			readingTime: data.reading_time_min,
-			toc: data.toc,
-			html: cleanHtml(bodies[htmlPath]),
-		} satisfies BlogPost;
-	});
-	cache = posts.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.title.localeCompare(b.title)));
-	return cache;
+function estimateReadingTime(html: string) {
+	const words = html.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
+	return Math.max(1, Math.round(words / 220));
 }
 
-export function getPost(slug: string) {
-	const post = loadPosts().find((item) => item.slug === slug);
+function mapSanityPost(post: SanityPost): BlogPost {
+	// Prefer Studio Content (Portable Text) when editors paste from Docs;
+	// fall back to migrated WordPress HTML only when Content is empty.
+	const fromEditor = portableTextToHtml(post.body).trim();
+	const rawHtml = fromEditor || post.bodyHtml?.trim() || '';
+	const html = cleanHtml(rawHtml);
+	const image = post.image || post.featuredImageUrl || '';
+	if (!image) throw new Error(`Sanity post "${post.slug}" is missing a featured image`);
+	return {
+		slug: post.slug,
+		title: post.title,
+		seoTitle: post.seoTitle || post.title,
+		description: post.metaDescription || post.excerpt || '',
+		date: toIso(post.cardDate || post.publishedAt),
+		modified: toIso(post.modifiedAt || post.publishedAt),
+		author: post.author?.name || blogAuthor.name,
+		authorRole: post.author?.role || blogAuthor.role,
+		categories: post.categories?.filter(Boolean) || [],
+		primaryCategory: post.primaryCategory || post.categories?.[0] || 'Latest Blogs',
+		image,
+		socialImage: post.socialImage || undefined,
+		readingTime: post.readingTime || estimateReadingTime(html),
+		toc: post.toc || [],
+		html,
+		noIndex: Boolean(post.noIndex),
+	};
+}
+
+function loadLocalPosts(): BlogPost[] {
+	return Object.entries(records)
+		.map(([path, data]) => {
+			const slug = fileSlug(path);
+			const htmlPath = Object.keys(bodies).find((key) => fileSlug(key) === slug);
+			if (!htmlPath) throw new Error(`Missing blog HTML for ${slug}`);
+			return {
+				slug: data.slug,
+				title: data.title,
+				seoTitle: data.seo_title,
+				description: data.meta_description,
+				date: toIso(data.date),
+				modified: toIso(data.modified),
+				author: data.author,
+				authorRole: data.author_role,
+				categories: data.categories,
+				primaryCategory: data.primary_category,
+				image: data.featured_image,
+				readingTime: data.reading_time_min,
+				toc: data.toc,
+				html: cleanHtml(bodies[htmlPath]),
+			} satisfies BlogPost;
+		})
+		.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.title.localeCompare(b.title)));
+}
+
+let cache: BlogPost[] | undefined;
+let cachePromise: Promise<BlogPost[]> | undefined;
+
+export async function loadPosts() {
+	if (cache) return cache;
+	if (!cachePromise) {
+		cachePromise = (async () => {
+			if (isSanityConfigured()) {
+				try {
+					const remote = await getSanityClient().fetch<SanityPost[]>(postsQuery);
+					if (remote.length > 0) {
+						cache = remote
+							.map(mapSanityPost)
+							.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.title.localeCompare(b.title)));
+						return cache;
+					}
+				} catch (error) {
+					console.warn('Sanity blog fetch failed; using local posts fallback.', error);
+				}
+			}
+			cache = loadLocalPosts();
+			return cache;
+		})();
+	}
+	return cachePromise;
+}
+
+export async function getPost(slug: string) {
+	const post = (await loadPosts()).find((item) => item.slug === slug);
 	if (!post) throw new Error(`Missing blog post ${slug}`);
 	return post;
 }
 
-export function postsForTab(tab: BlogTabId) {
-	const posts = loadPosts();
+export async function postsForTab(tab: BlogTabId) {
+	const posts = await loadPosts();
 	if (tab === 'all') return posts;
 	const match = blogTabs.find((item) => item.id === tab);
 	const category = match && 'category' in match ? match.category : '';
@@ -259,16 +322,16 @@ export function tocLinks(post: BlogPost) {
 		.map((label) => ({ label, id: headingId(label) }));
 }
 
-export function nextPost(post: BlogPost) {
-	const posts = loadPosts();
+export async function nextPost(post: BlogPost) {
+	const posts = await loadPosts();
 	const group = posts.filter((item) => item.primaryCategory === post.primaryCategory);
 	const index = group.findIndex((item) => item.slug === post.slug);
 	if (index >= 0 && group[index + 1]) return group[index + 1];
 	return posts.find((item) => item.slug !== post.slug);
 }
 
-export function relatedPosts(post: BlogPost) {
-	const posts = loadPosts().filter((item) => item.slug !== post.slug);
+export async function relatedPosts(post: BlogPost) {
+	const posts = (await loadPosts()).filter((item) => item.slug !== post.slug);
 	const same = posts.filter((item) => item.primaryCategory === post.primaryCategory);
 	const rest = posts.filter((item) => item.primaryCategory !== post.primaryCategory);
 	return [...same, ...rest].slice(0, 6);

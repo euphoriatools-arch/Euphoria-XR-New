@@ -13,7 +13,7 @@ interface Props {
 const { tab } = Astro.props;
 const current = blogTabs.find((item) => item.id === tab);
 if (!current) throw new Error(`Unknown blog tab ${tab}`);
-const posts = postsForTab(tab);
+const posts = await postsForTab(tab);
 const crumbs = [
 	{ name: 'Home', href: '/' },
 	{ name: 'EXR Blogs', href: '/exr-blogs/' },

@@ -23,6 +23,21 @@ npm run preview
 
 Astro 7 requires Node `>=22.23.4`. `npm run build` was verified on Node 22.23.4.
 
+## Sanity CMS (blog)
+
+Blog posts can be edited in Sanity Studio. Until `PUBLIC_SANITY_PROJECT_ID` is set (and Sanity has posts), the site keeps using local JSON/HTML in `src/data/blog/posts/`.
+
+```sh
+cp .env.example .env
+# fill PUBLIC_SANITY_PROJECT_ID + SANITY_API_WRITE_TOKEN
+
+npm run studio:install
+npm run studio
+npm run migrate:blog
+```
+
+Deploy Studio + publish webhooks: [`scripts/sanity-deploy-webhook.md`](scripts/sanity-deploy-webhook.md).
+
 ## Edit `src/config/site.ts`
 
 This file is the only place for the brand name, domain, default title and description, social image, Twitter handle, email, phone, address, social links, founding year, and the contact form endpoint.

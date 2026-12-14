@@ -68,6 +68,7 @@ const industryGroupDefs: GroupDef[] = [
 	{ title: 'Retail and Fashion', slugs: ['ar-vr-fashion-retail'] },
 	{ title: 'Government', slugs: ['ar-vr-development-solutions-for-government-agencies'] },
 	{ title: 'Creative Agencies', slugs: ['ar-vr-development-solutions-for-creative-agencies'] },
+	{ title: 'Museums & Culture', slugs: ['industries/museums'] },
 ];
 
 function linkFor(slug: string, pages: MarketingPage[]): NavLink {

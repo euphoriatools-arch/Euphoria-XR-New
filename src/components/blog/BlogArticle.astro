@@ -27,8 +27,8 @@ const shareLinks = [
 	{ label: 'Share on LinkedIn', href: `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(pageUrl)}` },
 ];
 const topicHref = categoryHref(post.primaryCategory);
-const next = nextPost(post);
-const related = relatedPosts(post);
+const next = await nextPost(post);
+const related = await relatedPosts(post);
 const toc = tocLinks(post);
 ---
 

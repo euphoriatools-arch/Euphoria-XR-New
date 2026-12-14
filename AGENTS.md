@@ -8,6 +8,10 @@ astro dev --background
 
 Manage the background server with `astro dev stop`, `astro dev status`, and `astro dev logs`.
 
+## Sanity CMS
+
+Blog content can come from Sanity. Studio lives in `studio/`. Root scripts: `npm run studio`, `npm run migrate:blog`, `npm run studio:deploy`. Setup steps: `scripts/sanity-deploy-webhook.md`. Without `PUBLIC_SANITY_PROJECT_ID`, the site falls back to `src/data/blog/posts/`.
+
 ## Documentation
 
 Full documentation: https://docs.astro.build
