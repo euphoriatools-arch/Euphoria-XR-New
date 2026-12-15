@@ -5,7 +5,7 @@ export const industryPages: MarketingPage[] = [
 		slug: 'industries/training-education',
 		kind: 'industry',
 		h1: 'AR VR Training Education',
-		title: 'AR VR Training Education for Schools & Teams | EuphoriaXR',
+		title: 'AR VR Training and Education for Schools | EuphoriaXR',
 		description:
 			'EuphoriaXR builds AR VR training education with VR for education, AR learning applications, virtual classrooms, and VR training simulations for teams.',
 		summary:
