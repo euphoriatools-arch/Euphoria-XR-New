@@ -1,4 +1,4 @@
-export const mediaMarketingSlug = 'industries/ar-vr-media-and-marketing';
+export const mediaMarketingSlug = 'industries/media-marketing';
 
 export function isMediaMarketingPage(slug: string) {
 	return slug === mediaMarketingSlug;
@@ -11,14 +11,17 @@ export const mediaMarketingPage = {
 	heroCta: { href: '/contact/', label: 'Start Your Project Today' },
 	heroImage: '/media-marketing/images/hero.webp',
 	why: {
-		title: 'Immersive & Interactive AR VR Marketing Solutions We Build for Brands',
+		eyebrow: 'Media & Marketing',
+		title: 'What Is AR and VR in Media & Marketing?',
 		body: 'VR and AR marketing is an application of immersive technology that allows people to experience a brand message and/or story, rather than just seeing it. Today, businesses can more quickly communicate and convey complex information, boost engagement levels, and create memorable digital experiences that span events, ads, websites, retail, training, and social platforms all over the world, using virtual environments, augmented overlays, 3D interactions, and interactive campaigns.',
 		video: '/media-marketing/videos/why-solutions.mp4',
 		poster: '/media-marketing/images/intro.webp',
 		videoTitle: 'Immersive AR VR marketing solutions',
 	},
 	solutions: {
-		title: 'Solution We Provide in Media & Marketing',
+		eyebrow: 'Solutions',
+		title: 'Immersive & Interactive AR/VR Marketing Solutions We Build For Brands',
+		lead: 'Illustrated use cases show how XR can power campaigns people try, share, and remember. Explore EuphoriaXR solutions built for media and marketing brands.',
 		items: [
 			{
 				title: 'AR packaging',

@@ -91,12 +91,12 @@ export const mrPageExtras = {
 		{
 			title: 'MR for Architecture & Construction',
 			body: 'BIM alignment, on-site model comparison, and early detection of planning conflicts at true scale.',
-			href: '/ar-vr-training-education/',
+			href: '/industries/training-education/',
 		},
 		{
 			title: 'MR for Healthcare',
 			body: 'Surgical planning, anatomical visualization, and immersive clinical preparation with spatially aligned 3D models.',
-			href: '/ar-vr-medical-healthcare/',
+			href: '/industries/healthcare/',
 		},
 		{
 			title: 'MR for Energy & Utilities',
@@ -105,7 +105,7 @@ export const mrPageExtras = {
 		{
 			title: 'MR for Education',
 			body: 'Interactive spatial learning modules, immersive classroom simulations, and desk-scale model exploration.',
-			href: '/ar-vr-training-education/',
+			href: '/industries/training-education/',
 		},
 		{
 			title: 'MR for Defense & Government',
@@ -115,12 +115,12 @@ export const mrPageExtras = {
 		{
 			title: 'MR for Retail & Commerce',
 			body: 'In-store product previews, true-scale placement, and immersive customer experiences in real spaces.',
-			href: '/ar-vr-fashion-retail/',
+			href: '/industries/fashion-retail/',
 		},
 		{
 			title: 'MR for Events & Media',
 			body: 'Keynote augmentation, immersive brand activations, and spatially integrated storytelling in live venues.',
-			href: '/industries/ar-vr-media-and-marketing/',
+			href: '/industries/media-marketing/',
 		},
 		{
 			title: 'MR for Logistics',

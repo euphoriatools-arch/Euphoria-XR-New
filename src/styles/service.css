@@ -6113,7 +6113,10 @@ h2.svc-section-title.sg-stack-title span {
 	line-height: 1.08;
 	letter-spacing: -0.035em;
 	font-weight: 800;
-	text-wrap: balance;
+}
+
+.mm-hero-inner h1 span {
+	display: block;
 }
 
 .mm-hero-inner > p {
@@ -6665,5 +6668,559 @@ h2.svc-section-title.sg-stack-title span {
 
 	.mm-hero {
 		min-height: 78vh;
+	}
+}
+
+/* Industry series solutions head — Experience-style label + 60px title */
+.mm-page .fr-solutions > .mm-wrap > .fr-sol-head,
+.mm-page .mm-solutions > .mm-wrap > .fr-sol-head {
+	max-width: 1200px;
+	margin: 0 0 clamp(40px, 6vw, 64px);
+	text-align: left;
+}
+
+.mm-page .fr-solutions .fr-sol-head .svc-use-label,
+.mm-page .mm-solutions .fr-sol-head .svc-use-label {
+	color: #fff !important;
+	margin: 0 0 20px;
+}
+
+.mm-page .fr-solutions .fr-sol-head .svc-use-arrow,
+.mm-page .mm-solutions .fr-sol-head .svc-use-arrow {
+	background: #fff !important;
+	background-color: #fff !important;
+	color: #000 !important;
+}
+
+.mm-page .fr-solutions > .mm-wrap > .fr-sol-head > h2,
+.mm-page .mm-solutions > .mm-wrap > .fr-sol-head > h2 {
+	margin: 0 !important;
+	max-width: none !important;
+	text-align: left !important;
+	font-size: 60px !important;
+	font-weight: 800 !important;
+	line-height: 1.1 !important;
+	letter-spacing: -0.035em;
+	color: #fff !important;
+}
+
+.mm-page .fr-solutions .fr-sol-lead,
+.mm-page .mm-solutions .fr-sol-lead {
+	margin: 18px 0 0;
+	max-width: 52em;
+	color: rgba(255, 255, 255, 0.75);
+	font-size: clamp(16px, 1.4vw, 18px);
+	line-height: 1.55;
+}
+
+@media (max-width: 900px) {
+	.mm-page .fr-solutions > .mm-wrap > .fr-sol-head > h2,
+	.mm-page .mm-solutions > .mm-wrap > .fr-sol-head > h2 {
+		font-size: clamp(1.75rem, 6vw, 60px) !important;
+	}
+}
+
+/* Industry series AR CTA image — 1920×1080 */
+.fr-page section[aria-labelledby='fr-cta-ar'] .mm-banner-card,
+.fr-page section[aria-labelledby='te-cta-ar'] .mm-banner-card,
+.fr-page section[aria-labelledby='hc-cta-ar'] .mm-banner-card {
+	grid-template-columns: 1fr 1fr;
+	align-items: center;
+}
+
+.fr-page section[aria-labelledby='fr-cta-ar'] .mm-banner-card > img.fr-cta-ar-img,
+.fr-page section[aria-labelledby='te-cta-ar'] .mm-banner-card > img.fr-cta-ar-img,
+.fr-page section[aria-labelledby='hc-cta-ar'] .mm-banner-card > img.fr-cta-ar-img {
+	display: block !important;
+	width: 100% !important;
+	max-width: none !important;
+	aspect-ratio: 16 / 9 !important;
+	height: auto !important;
+	object-fit: cover !important;
+	border-radius: 18px;
+	justify-self: stretch;
+}
+
+/* Industry series solution cards: larger white titles */
+.mm-page .mm-solutions .mm-sol-copy h3,
+.mm-page .fr-solutions .mm-sol-copy h3 {
+	font-size: clamp(1.7rem, 3vw, 2.35rem) !important;
+	line-height: 1.2 !important;
+	margin-bottom: 16px !important;
+	color: #fff !important;
+}
+
+.mm-page .mm-solutions .mm-sol-copy p,
+.mm-page .fr-solutions .mm-sol-copy p {
+	font-size: 1.1rem !important;
+}
+
+/* Fashion Retail solution images: 1920×1080 */
+.fr-page .mm-solutions .mm-sol-item img,
+.fr-page .fr-solutions .mm-sol-item img {
+	aspect-ratio: 16 / 9 !important;
+	width: 100% !important;
+	height: auto !important;
+	max-height: none !important;
+	object-fit: cover !important;
+	border-radius: 22px;
+}
+
+/* Industry series hero: wide inner + 60px one-line title */
+.mm-page .mm-hero-inner {
+	width: min(1200px, calc(100% - 32px));
+}
+
+.mm-page .mm-hero-inner h1,
+.mm-page .mm-hero-inner h1.hx-display {
+	width: 100%;
+	max-width: 100% !important;
+	margin: 0 auto 18px;
+	font-size: 60px !important;
+	font-weight: 800 !important;
+	line-height: 1.15 !important;
+	letter-spacing: -0.035em;
+	color: #fff;
+	text-align: center;
+	white-space: nowrap !important;
+}
+
+.mm-page .mm-hero-inner h1 span {
+	display: inline !important;
+	white-space: nowrap !important;
+}
+
+@media (max-width: 900px) {
+	.mm-page .mm-hero-inner h1,
+	.mm-page .mm-hero-inner h1.hx-display {
+		font-size: clamp(1.75rem, 7vw, 60px) !important;
+		white-space: normal !important;
+	}
+}
+
+/* Fashion Retail — What Is section (light split) */
+.fr-why {
+	background: #f5f5f5;
+	color: #111;
+	padding: clamp(64px, 9vw, 120px) 0;
+}
+
+.fr-why-grid {
+	display: grid;
+	grid-template-columns: 1.05fr 0.95fr;
+	gap: clamp(32px, 5vw, 64px);
+	align-items: center;
+}
+
+.mm-page .fr-why .svc-use-label,
+.fr-why-copy .svc-use-label {
+	color: #111 !important;
+	margin-bottom: 20px;
+}
+
+.mm-page .fr-why .svc-use-arrow,
+.fr-why .svc-use-arrow {
+	background: #000 !important;
+	background-color: #000 !important;
+	color: #fff !important;
+}
+
+.fr-why-copy .svc-section-title {
+	max-width: 14ch;
+	margin: 0;
+	color: #111;
+}
+
+.fr-why-copy .svc-lead {
+	max-width: 38em;
+	margin-top: 22px;
+	color: rgba(0, 0, 0, 0.72);
+	opacity: 1;
+	font-size: clamp(17px, 1.6vw, 20px);
+	font-weight: 500;
+	letter-spacing: -0.02em;
+	line-height: 1.45;
+}
+
+.fr-why-media {
+	margin: 0;
+	border-radius: 18px;
+	overflow: hidden;
+	background: #e8e8e8;
+}
+
+.fr-why-media img,
+.fr-why-media video {
+	display: block;
+	width: 100%;
+	aspect-ratio: 16 / 10;
+	object-fit: cover;
+	background: #000;
+}
+
+@media (max-width: 900px) {
+	.fr-why-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.fr-why-media {
+		order: -1;
+	}
+
+	.fr-why-copy .svc-section-title {
+		max-width: 18ch;
+	}
+}
+
+/* Fashion Retail benefits — PDF stacked rows + red neon tunnel */
+.fr-benefits-list {
+	position: relative;
+	isolation: isolate;
+	overflow: hidden;
+	background: #050505;
+	padding: clamp(72px, 10vw, 120px) 0;
+}
+
+.fr-benefits-glow {
+	position: absolute;
+	inset: 0;
+	z-index: 0;
+	pointer-events: none;
+	background:
+		radial-gradient(ellipse 45% 80% at 0% 50%, rgba(255, 37, 61, 0.28), transparent 70%),
+		radial-gradient(ellipse 45% 80% at 100% 50%, rgba(255, 37, 61, 0.28), transparent 70%),
+		linear-gradient(90deg, transparent 0%, rgba(255, 37, 61, 0.08) 18%, transparent 35%),
+		linear-gradient(270deg, transparent 0%, rgba(255, 37, 61, 0.08) 18%, transparent 35%);
+}
+
+.fr-benefits-list > .mm-wrap {
+	position: relative;
+	z-index: 1;
+	width: min(980px, calc(100% - 40px));
+}
+
+.fr-benefits-head {
+	max-width: 760px;
+	margin: 0 auto clamp(40px, 5vw, 56px);
+	text-align: center;
+}
+
+.fr-benefits-head h2 {
+	margin: 0 0 14px;
+	font-size: clamp(1.85rem, 3.4vw, 2.6rem);
+	letter-spacing: -0.03em;
+	line-height: 1.15;
+	color: #fff;
+	font-weight: 800;
+}
+
+.fr-benefits-head p {
+	margin: 0;
+	color: rgba(255, 255, 255, 0.78);
+	line-height: 1.65;
+	font-size: clamp(15px, 1.4vw, 17px);
+}
+
+.fr-benefits-grid {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 18px;
+}
+
+.fr-benefits-card {
+	display: grid;
+	grid-template-columns: auto 1fr;
+	gap: 22px;
+	align-items: start;
+	padding: clamp(22px, 3vw, 28px) clamp(22px, 3vw, 32px);
+	border: 1px solid rgba(255, 255, 255, 0.14);
+	border-radius: 18px;
+	background: rgba(12, 12, 12, 0.92);
+	box-shadow: 0 0 0 1px rgba(255, 37, 61, 0.04);
+}
+
+.fr-benefits-n {
+	position: static;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 56px;
+	height: 56px;
+	min-width: 56px;
+	padding: 0;
+	border-radius: 999px;
+	background: var(--mm-red, #ff253d);
+	color: #fff;
+	font-weight: 800;
+	font-size: 1.05rem;
+	letter-spacing: -0.02em;
+	line-height: 1;
+}
+
+.fr-benefits-copy h3 {
+	margin: 0 0 8px;
+	font-size: clamp(1.2rem, 2vw, 1.45rem);
+	color: #fff;
+	font-weight: 700;
+	letter-spacing: -0.02em;
+	line-height: 1.25;
+}
+
+.fr-benefits-copy p {
+	margin: 0;
+	color: rgba(255, 255, 255, 0.72);
+	line-height: 1.65;
+	font-size: clamp(0.95rem, 1.2vw, 1.05rem);
+}
+
+@media (max-width: 640px) {
+	.fr-benefits-card {
+		grid-template-columns: 1fr;
+		justify-items: start;
+		gap: 16px;
+	}
+}
+
+/* Training Education — roadmap uses road graphic + HTML headings */
+.te-roadmap .mm-process-bg {
+	opacity: 0.55;
+	background-size: contain;
+	background-repeat: no-repeat;
+	background-position: center 70%;
+	filter: none;
+}
+
+.te-roadmap .mm-process-bg::after {
+	background: linear-gradient(180deg, rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.55) 45%, rgba(0, 0, 0, 0.8));
+}
+
+.te-roadmap .mm-process-grid {
+	grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+@media (max-width: 1100px) {
+	.te-roadmap .mm-process-grid {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 700px) {
+	.te-roadmap .mm-process-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+/* Healthcare — Why Choose (split list + media) */
+.hc-benefits {
+	background: #000;
+	padding: clamp(56px, 8vw, 96px) 0;
+}
+
+.hc-benefits-grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+	gap: clamp(28px, 4vw, 56px);
+	align-items: center;
+}
+
+.hc-benefits-copy h2 {
+	margin: 0 0 clamp(28px, 3.5vw, 40px);
+	font-size: clamp(1.85rem, 3.4vw, 2.65rem);
+	font-weight: 800;
+	letter-spacing: -0.03em;
+	line-height: 1.15;
+	color: #fff;
+}
+
+.hc-benefits-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.hc-benefits-list > li + li {
+	border-top: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.hc-benefits-item {
+	display: grid;
+	grid-template-columns: auto 1fr;
+	gap: 16px;
+	align-items: start;
+	padding: 18px 0;
+}
+
+.hc-benefits-icon {
+	display: inline-flex;
+	width: 48px;
+	height: 48px;
+	min-width: 48px;
+	margin-top: 2px;
+}
+
+.hc-benefits-icon img {
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+}
+
+.hc-benefits-item h3 {
+	margin: 0 0 6px;
+	font-size: clamp(1.05rem, 1.7vw, 1.25rem);
+	font-weight: 700;
+	letter-spacing: -0.02em;
+	line-height: 1.25;
+	color: #fff;
+}
+
+.hc-benefits-item p {
+	margin: 0;
+	color: rgba(255, 255, 255, 0.72);
+	font-size: clamp(0.92rem, 1.15vw, 1.02rem);
+	line-height: 1.55;
+}
+
+.hc-benefits-media {
+	margin: 0;
+	border-radius: 18px;
+	overflow: hidden;
+	background: #000;
+}
+
+.hc-benefits-media img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	min-height: 520px;
+	object-fit: cover;
+	object-position: center top;
+}
+
+@media (max-width: 900px) {
+	.hc-benefits-grid {
+		grid-template-columns: 1fr;
+		gap: 32px;
+	}
+
+	.hc-benefits-media img {
+		min-height: 360px;
+		max-height: 520px;
+	}
+}
+
+/* Healthcare — development process (white card stack) */
+.hc-process {
+	background: #000;
+	padding: clamp(40px, 6vw, 72px) 0;
+}
+
+.hc-process-card {
+	max-width: 920px;
+	margin-inline: auto;
+	padding: clamp(28px, 4vw, 48px);
+	border-radius: 22px;
+	background: #fff;
+	color: #111;
+	box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+}
+
+.hc-process-head {
+	text-align: center;
+	max-width: 720px;
+	margin: 0 auto clamp(28px, 4vw, 40px);
+}
+
+.hc-process-head h2 {
+	margin: 0 0 12px;
+	font-size: clamp(1.55rem, 3vw, 2.15rem);
+	font-weight: 800;
+	letter-spacing: -0.03em;
+	line-height: 1.2;
+	color: #111;
+}
+
+.hc-process-head p {
+	margin: 0;
+	color: rgba(0, 0, 0, 0.62);
+	font-size: clamp(15px, 1.35vw, 17px);
+	line-height: 1.55;
+}
+
+.hc-process-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	gap: 14px;
+}
+
+.hc-process-step {
+	display: grid;
+	grid-template-columns: auto 1fr;
+	gap: 18px;
+	align-items: center;
+	padding: clamp(16px, 2.2vw, 22px) clamp(16px, 2.4vw, 24px);
+	border: 1.5px solid var(--mm-red, #ff253d);
+	border-radius: 14px;
+	background: #fff;
+}
+
+.hc-process-dot {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 52px;
+	height: 52px;
+	min-width: 52px;
+	border-radius: 999px;
+	background: var(--mm-red, #ff253d);
+	position: relative;
+	overflow: hidden;
+}
+
+.hc-process-dot img {
+	width: 26px;
+	height: 26px;
+	object-fit: contain;
+	filter: brightness(0) invert(1);
+}
+
+.hc-process-copy {
+	padding-left: 8px;
+	border-left: 1px solid rgba(0, 0, 0, 0.12);
+	padding-left: 18px;
+}
+
+.hc-process-copy h3 {
+	margin: 0 0 6px;
+	font-size: clamp(1.05rem, 1.8vw, 1.25rem);
+	font-weight: 800;
+	letter-spacing: -0.02em;
+	color: #111;
+}
+
+.hc-process-copy p {
+	margin: 0;
+	color: rgba(0, 0, 0, 0.68);
+	font-size: clamp(0.92rem, 1.2vw, 1rem);
+	line-height: 1.55;
+}
+
+@media (max-width: 640px) {
+	.hc-process-step {
+		gap: 14px;
+	}
+
+	.hc-process-dot {
+		width: 42px;
+		height: 42px;
+		min-width: 42px;
+	}
+
+	.hc-process-dot::after {
+		display: none;
 	}
 }

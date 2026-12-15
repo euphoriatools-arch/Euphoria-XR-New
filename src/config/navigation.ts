@@ -62,10 +62,10 @@ const serviceGroupDefs: GroupDef[] = [
 ];
 
 const industryGroupDefs: GroupDef[] = [
-	{ title: 'Education and Training', slugs: ['ar-vr-training-education'] },
-	{ title: 'Healthcare', slugs: ['ar-vr-medical-healthcare'] },
-	{ title: 'Media and Marketing', slugs: ['industries/ar-vr-media-and-marketing'] },
-	{ title: 'Retail and Fashion', slugs: ['ar-vr-fashion-retail'] },
+	{ title: 'Education and Training', slugs: ['industries/training-education'] },
+	{ title: 'Healthcare', slugs: ['industries/healthcare'] },
+	{ title: 'Media and Marketing', slugs: ['industries/media-marketing'] },
+	{ title: 'Retail and Fashion', slugs: ['industries/fashion-retail'] },
 	{ title: 'Government', slugs: ['ar-vr-development-solutions-for-government-agencies'] },
 	{ title: 'Creative Agencies', slugs: ['ar-vr-development-solutions-for-creative-agencies'] },
 	{ title: 'Museums & Culture', slugs: ['industries/museums'] },

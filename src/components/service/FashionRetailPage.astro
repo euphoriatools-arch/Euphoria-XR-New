@@ -1,0 +1,215 @@
+---
+import Breadcrumbs from '../ui/Breadcrumbs.astro';
+import ContactForm from '../forms/ContactForm.astro';
+import { fashionRetailPage } from '../../data/fashionRetailPage';
+import type { MarketingPage } from '../../data/types';
+import '../../styles/service.css';
+
+interface Props {
+	page: MarketingPage;
+}
+
+const { page } = Astro.props;
+const m = fashionRetailPage;
+const crumbs = [
+	{ name: 'Home', href: '/' },
+	{ name: page.navLabel, href: `/${page.slug}/` },
+];
+---
+
+<div class="svc mm-page fr-page">
+	<div class="svc-crumbs">
+		<Breadcrumbs items={crumbs} />
+	</div>
+
+	<section class="mm-hero" aria-labelledby="svc-title">
+		<img class="mm-hero-bg" src={m.heroImage} alt="" width="1400" height="800" loading="eager" fetchpriority="high" decoding="async" aria-hidden="true" />
+		<div class="mm-hero-shade" aria-hidden="true"></div>
+		<div class="mm-hero-inner">
+			<h1 id="svc-title">{m.heroTitle}</h1>
+			<p>{m.summary}</p>
+			<a class="mm-btn" href={m.heroCta.href}>{m.heroCta.label}</a>
+		</div>
+	</section>
+
+	<section class="fr-why" aria-labelledby="fr-why-title">
+		<div class="mm-wrap fr-why-grid">
+			<div class="fr-why-copy">
+				<p class="svc-use-label">
+					<span class="svc-use-arrow" aria-hidden="true">→</span>
+					{m.why.eyebrow}
+				</p>
+				<h2 id="fr-why-title" class="svc-section-title">{m.why.title}</h2>
+				<p class="svc-lead">{m.why.body}</p>
+			</div>
+			<figure class="fr-why-media">
+				<img src={m.why.image} alt={m.why.imageAlt} width="1024" height="678" loading="lazy" decoding="async" />
+			</figure>
+		</div>
+	</section>
+
+	<section class="mm-solutions fr-solutions" aria-labelledby="fr-sol-title">
+		<div class="mm-wrap">
+			<header class="fr-sol-head">
+				<p class="svc-use-label">
+					<span class="svc-use-arrow" aria-hidden="true">→</span>
+					{m.solutions.eyebrow}
+				</p>
+				<h2 id="fr-sol-title">{m.solutions.title}</h2>
+				<p class="fr-sol-lead">{m.solutions.lead}</p>
+			</header>
+			<ul class="mm-sol-list">
+				{
+					m.solutions.items.map((item, index) => (
+						<li class:list={['mm-sol-item', index % 2 === 1 && 'mm-sol-flip']}>
+							<div class="mm-sol-copy">
+								<h3>
+									<span>{index + 1}.</span> {item.title}
+								</h3>
+								<p>{item.body}</p>
+							</div>
+							<img src={item.image} alt={item.title} width="1920" height="1080" loading="lazy" decoding="async" />
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+
+	<section class="mm-banner" aria-labelledby="fr-cta-vr">
+		<div class="mm-wrap">
+			<div class="mm-banner-card">
+				<div class="mm-banner-copy">
+					<h2 id="fr-cta-vr">{m.ctaVr.heading}</h2>
+					<p>{m.ctaVr.body}</p>
+					<a class="mm-btn" href={m.ctaVr.cta.href}>{m.ctaVr.cta.label}</a>
+				</div>
+				<img src={m.ctaVr.image} alt={m.ctaVr.imageAlt} width="1024" height="678" loading="lazy" decoding="async" />
+			</div>
+		</div>
+	</section>
+
+	<section class="fr-benefits-list" aria-labelledby="fr-benefits-title">
+		<div class="fr-benefits-glow" aria-hidden="true"></div>
+		<div class="mm-wrap">
+			<header class="fr-benefits-head">
+				<h2 id="fr-benefits-title">{m.benefits.title}</h2>
+				<p>{m.benefits.lead}</p>
+			</header>
+			<ol class="fr-benefits-grid">
+				{
+					m.benefits.items.map((item) => (
+						<li>
+							<article class="fr-benefits-card">
+								<span class="fr-benefits-n" aria-hidden="true">
+									{item.n}
+								</span>
+								<div class="fr-benefits-copy">
+									<h3>{item.title}</h3>
+									<p>{item.body}</p>
+								</div>
+							</article>
+						</li>
+					))
+				}
+			</ol>
+		</div>
+	</section>
+
+	<section class="mm-banner" aria-labelledby="fr-cta-ar">
+		<div class="mm-wrap">
+			<div class="mm-banner-card">
+				<div class="mm-banner-copy">
+					<h2 id="fr-cta-ar">{m.ctaAr.heading}</h2>
+					<p>{m.ctaAr.body}</p>
+					<a class="mm-btn" href={m.ctaAr.cta.href}>{m.ctaAr.cta.label}</a>
+				</div>
+				<img class="fr-cta-ar-img" src={m.ctaAr.image} alt={m.ctaAr.imageAlt} width="1920" height="1080" loading="lazy" decoding="async" />
+			</div>
+		</div>
+	</section>
+
+	<section class="mm-cases" aria-labelledby="fr-cases-title">
+		<div class="mm-wrap">
+			<h2 id="fr-cases-title">{m.caseStudies.title}</h2>
+			<ul class="mm-cases-grid">
+				{
+					m.caseStudies.items.map((item) => (
+						<li>
+							<article class="mm-case-card">
+								<img src={item.image} alt={item.title} width="640" height="800" loading="lazy" decoding="async" />
+								<div class="mm-case-body">
+									<h3>{item.title}</h3>
+									<p>{item.body}</p>
+									<a href={item.href}>
+										View Project <span aria-hidden="true">→</span>
+									</a>
+								</div>
+							</article>
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+
+	<section class="svc-band svc-faq-band" aria-labelledby="fr-faq-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				FAQ
+			</p>
+			<h2 id="fr-faq-title" class="svc-giant svc-giant-dark">Frequently Asked Questions</h2>
+			<p class="svc-faq-lead">{m.faqLead}</p>
+			<div class="svc-faq">
+				{
+					m.faqs.map((faq) => (
+						<details>
+							<summary>
+								<span>{faq.question}</span>
+								<span class="svc-faq-toggle" aria-hidden="true"></span>
+							</summary>
+							<p>{faq.answer}</p>
+						</details>
+					))
+				}
+			</div>
+		</div>
+	</section>
+
+	<section class="mm-banner" aria-labelledby="fr-bottom-cta">
+		<div class="mm-wrap">
+			<div class="mm-banner-card">
+				<div class="mm-banner-copy">
+					<h2 id="fr-bottom-cta">{m.bottomCta.heading}</h2>
+					<p>{m.bottomCta.body}</p>
+					<a class="mm-btn" href={m.bottomCta.cta.href}>{m.bottomCta.cta.label}</a>
+				</div>
+				<img src={m.bottomCta.image} alt={m.bottomCta.imageAlt} width="1024" height="576" loading="lazy" decoding="async" />
+			</div>
+		</div>
+	</section>
+
+	<section class="mm-talk" aria-labelledby="fr-talk-title">
+		<div class="mm-wrap mm-talk-grid">
+			<div class="mm-stats">
+				<h2>Company's stats</h2>
+				<ul class="mm-stats-grid">
+					{
+						m.stats.map((stat) => (
+							<li>
+								<strong>{stat.value}</strong>
+								<span>{stat.label}</span>
+							</li>
+						))
+					}
+				</ul>
+			</div>
+			<div class="mm-talk-form">
+				<h2 id="fr-talk-title">{m.talk.title}</h2>
+				<p>{m.talk.sub}</p>
+				<ContactForm layout="panel" />
+			</div>
+		</div>
+	</section>
+</div>

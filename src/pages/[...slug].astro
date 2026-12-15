@@ -11,6 +11,9 @@ import SpatialComputingPage from '../components/service/SpatialComputingPage.ast
 import SmartGlassesPage from '../components/service/SmartGlassesPage.astro';
 import MuseumsPage from '../components/service/MuseumsPage.astro';
 import MediaMarketingPage from '../components/service/MediaMarketingPage.astro';
+import FashionRetailPage from '../components/service/FashionRetailPage.astro';
+import TrainingEducationPage from '../components/service/TrainingEducationPage.astro';
+import HealthcarePage from '../components/service/HealthcarePage.astro';
 import BlogArticle from '../components/blog/BlogArticle.astro';
 import { marketingPages } from '../data/pages';
 import { isVisionProPage } from '../data/visionProPage';
@@ -23,6 +26,9 @@ import { isSpatialComputingPage } from '../data/spatialComputingPage';
 import { isSmartGlassesPage } from '../data/smartGlassesPage';
 import { isMuseumsPage } from '../data/museumsPage';
 import { isMediaMarketingPage } from '../data/mediaMarketingPage';
+import { isFashionRetailPage } from '../data/fashionRetailPage';
+import { isTrainingEducationPage } from '../data/trainingEducationPage';
+import { isHealthcarePage } from '../data/healthcarePage';
 import { loadPosts } from '../lib/blog';
 import { absoluteUrl } from '../lib/urls';
 import { blogPostingSchema, breadcrumbSchema, serviceSchema } from '../lib/schema';
@@ -124,6 +130,12 @@ const crumbs = post
 				<MuseumsPage page={page!} />
 			) : isMediaMarketingPage(page!.slug) ? (
 				<MediaMarketingPage page={page!} />
+			) : isFashionRetailPage(page!.slug) ? (
+				<FashionRetailPage page={page!} />
+			) : isTrainingEducationPage(page!.slug) ? (
+				<TrainingEducationPage page={page!} />
+			) : isHealthcarePage(page!.slug) ? (
+				<HealthcarePage page={page!} />
 			) : (
 				<ServicePage page={page!} />
 			)}

@@ -51,7 +51,7 @@ export const studioGroups: StudioGroup[] = [
 	{
 		title: 'Training and simulation',
 		links: [
-			{ href: '/ar-vr-training-education/', label: 'VR for education / AR & VR training' },
+			{ href: '/industries/training-education/', label: 'Training & Education' },
 			{ href: '/services/virtual-reality-training/', label: 'VR training simulation' },
 			{ href: '/services/vr-simulators/', label: 'VR simulators' },
 		],
@@ -59,15 +59,15 @@ export const studioGroups: StudioGroup[] = [
 	{
 		title: 'Healthcare and government',
 		links: [
-			{ href: '/ar-vr-medical-healthcare/', label: 'VR medical training' },
+			{ href: '/industries/healthcare/', label: 'Healthcare' },
 			{ href: '/ar-vr-development-solutions-for-government-agencies/', label: 'VR military & government training' },
 		],
 	},
 	{
 		title: 'Retail, media, and agencies',
 		links: [
-			{ href: '/ar-vr-fashion-retail/', label: 'Virtual try-on' },
-			{ href: '/industries/ar-vr-media-and-marketing/', label: 'Media & Marketing' },
+			{ href: '/industries/fashion-retail/', label: 'Fashion Retail' },
+			{ href: '/industries/media-marketing/', label: 'Media & Marketing' },
 			{ href: '/ar-vr-development-solutions-for-creative-agencies/', label: 'Immersive agency solutions' },
 		],
 	},

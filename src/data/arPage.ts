@@ -79,22 +79,22 @@ export const arPageExtras = {
 		{
 			title: 'AR for Education',
 			body: 'We develop AR learning applications that help students examine 3D models, explore scientific concepts, and interact with educational content in real-world settings.',
-			href: '/ar-vr-training-education/',
+			href: '/industries/training-education/',
 		},
 		{
 			title: 'AR for Healthcare',
 			body: 'Our AR solutions support medical education, anatomical visualization, and healthcare demonstrations by displaying interactive 3D information alongside real-world objects and environments.',
-			href: '/ar-vr-medical-healthcare/',
+			href: '/industries/healthcare/',
 		},
 		{
 			title: 'AR for Advertising',
 			body: 'We create interactive AR advertising experiences that transform posters, product packaging, and promotional materials into engaging campaigns with digital animations and branded interactions.',
-			href: '/industries/ar-vr-media-and-marketing/',
+			href: '/industries/media-marketing/',
 		},
 		{
 			title: 'AR for Retail',
 			body: 'We develop AR shopping experiences that let customers preview furniture, virtually try on products, compare variations, and explore items before purchasing.',
-			href: '/ar-vr-fashion-retail/',
+			href: '/industries/fashion-retail/',
 		},
 		{
 			title: 'AR for Real Estate',

@@ -31,12 +31,13 @@
 
 ## Industries
 
-- [VR for education](https://euphoriaxr.com/ar-vr-training-education/): Lessons students can walk through, with the teacher still in charge.
-- [VR medical training](https://euphoriaxr.com/ar-vr-medical-healthcare/): Clinical rehearsal for procedures, devices, and hard conversations.
-- [AR in advertising](https://euphoriaxr.com/ar-vr-media-and-marketing/): Campaign AR for print, packaging, and out-of-home that you can measure.
-- [Virtual try-on for retail](https://euphoriaxr.com/ar-vr-fashion-retail/): Try jewelry on for scale and metal before the purchase.
+- [Training & Education](https://euphoriaxr.com/industries/training-education/): Immersive AR/VR training for education, enterprise, and workforce learning.
+- [Healthcare](https://euphoriaxr.com/industries/healthcare/): AR/VR for medical training, patient education, therapy, surgical planning, and clinical collaboration.
+- [Media & Marketing](https://euphoriaxr.com/industries/media-marketing/): Immersive AR/VR marketing for product launches, brand activations, and campaigns that convert attention into action.
+- [Fashion Retail](https://euphoriaxr.com/industries/fashion-retail/): AR and VR fashion retail with virtual try-on, smart mirrors, WebAR shopping, and virtual showrooms.
 - [VR military training](https://euphoriaxr.com/ar-vr-development-solutions-for-government-agencies/): Scored rehearsals for procedures, equipment, and team communication.
 - [Immersive agency partnerships](https://euphoriaxr.com/ar-vr-development-solutions-for-creative-agencies/): The build partner creative agencies use for AR, VR, and WebAR.
+- [Museums](https://euphoriaxr.com/industries/museums/): Interactive museum experiences that make history, art, and culture feel present.
 
 ## Portfolio
 

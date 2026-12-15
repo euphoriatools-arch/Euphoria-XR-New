@@ -66,22 +66,22 @@ export const vrPageExtras = {
 		{
 			title: 'VR for Education',
 			body: 'We develop immersive learning environments that help students explore complex subjects, practice skills, and engage with interactive educational content.',
-			href: '/ar-vr-training-education/',
+			href: '/industries/training-education/',
 		},
 		{
 			title: 'VR for Healthcare',
 			body: 'Our VR solutions support medical training, anatomy visualization, clinical simulations, and procedural learning within controlled virtual environments.',
-			href: '/ar-vr-medical-healthcare/',
+			href: '/industries/healthcare/',
 		},
 		{
 			title: 'VR for Advertising',
 			body: 'We create immersive VR campaigns, interactive brand experiences, and product demonstrations that encourage audience engagement and participation.',
-			href: '/industries/ar-vr-media-and-marketing/',
+			href: '/industries/media-marketing/',
 		},
 		{
 			title: 'VR for Retail',
 			body: 'We develop virtual showrooms, interactive product demonstrations, and shopping experiences that help customers explore products before purchasing.',
-			href: '/ar-vr-fashion-retail/',
+			href: '/industries/fashion-retail/',
 		},
 		{
 			title: 'VR for Government',

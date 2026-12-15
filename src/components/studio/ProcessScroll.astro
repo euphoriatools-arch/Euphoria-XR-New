@@ -59,18 +59,21 @@ const total = String(steps.length).padStart(2, '0');
 </section>
 
 <script>
-	const root = document.querySelector<HTMLElement>('#eup-scroll-process');
-	if (root && root.dataset.ready !== '1') {
-		root.dataset.ready = '1';
+	const PROCESS_KEY = '__eupProcessScroll';
 
-		const steps = Array.from(root.querySelectorAll<HTMLElement>('.eup-process-step'));
-		const visuals = Array.from(root.querySelectorAll<HTMLElement>('.eup-visual'));
-		const fill = root.querySelector<HTMLElement>('.eup-progress-fill');
+	function initProcessScroll() {
+		const root = document.querySelector('#eup-scroll-process');
+		if (!root) return;
+
+		const existing = window[PROCESS_KEY];
+		if (existing && typeof existing.destroy === 'function') existing.destroy();
+
 		let active = -1;
 		let ticking = false;
+		let destroyed = false;
 
-		const setActive = (index: number) => {
-			if (index === active || index < 0 || index >= steps.length) return;
+		const setActive = (index, steps, visuals) => {
+			if (destroyed || index === active || index < 0 || index >= steps.length) return;
 			active = index;
 			steps.forEach((el, i) => el.classList.toggle('is-active', i === index));
 			visuals.forEach((el, i) => el.classList.toggle('is-active', i === index));
@@ -78,6 +81,12 @@ const total = String(steps.length).padStart(2, '0');
 
 		const update = () => {
 			ticking = false;
+			if (destroyed) return;
+			const steps = Array.from(root.querySelectorAll('.eup-process-step'));
+			const visuals = Array.from(root.querySelectorAll('.eup-visual'));
+			const fill = root.querySelector('.eup-progress-fill');
+			if (!steps.length) return;
+
 			const vh = window.innerHeight || document.documentElement.clientHeight;
 			const targetY = vh * 0.52;
 			let nearest = 0;
@@ -93,9 +102,9 @@ const total = String(steps.length).padStart(2, '0');
 				}
 			});
 
-			setActive(nearest);
+			setActive(nearest, steps, visuals);
 
-			if (!fill || steps.length === 0) return;
+			if (!fill) return;
 			const first = steps[0].getBoundingClientRect();
 			const last = steps[steps.length - 1].getBoundingClientRect();
 			const start = first.top + window.scrollY;
@@ -114,7 +123,20 @@ const total = String(steps.length).padStart(2, '0');
 
 		window.addEventListener('scroll', requestUpdate, { passive: true });
 		window.addEventListener('resize', requestUpdate);
-		setActive(0);
+
+		window[PROCESS_KEY] = {
+			destroy() {
+				destroyed = true;
+				window.removeEventListener('scroll', requestUpdate);
+				window.removeEventListener('resize', requestUpdate);
+			},
+		};
+
+		active = -1;
+		setActive(0, Array.from(root.querySelectorAll('.eup-process-step')), Array.from(root.querySelectorAll('.eup-visual')));
 		update();
 	}
+
+	initProcessScroll();
+	document.addEventListener('astro:page-load', initProcessScroll);
 </script>

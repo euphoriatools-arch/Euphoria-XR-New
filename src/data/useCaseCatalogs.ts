@@ -470,7 +470,7 @@ function pick(slug: string, page: MarketingPage): Omit<UseCaseSection, 'label'> 
 		};
 	}
 
-	if (slug === 'ar-vr-training-education') {
+	if (slug === 'industries/training-education') {
 		return {
 			headline: 'Education XR works when the lesson is hard to visit, hard to repeat, or hard to picture from a slide.',
 			lead: 'EuphoriaXR builds classroom and lab experiences with teacher controls, a clear student task, and a path for the rest of the room to follow along.',
@@ -478,7 +478,7 @@ function pick(slug: string, page: MarketingPage): Omit<UseCaseSection, 'label'> 
 		};
 	}
 
-	if (slug === 'ar-vr-medical-healthcare') {
+	if (slug === 'industries/healthcare') {
 		return {
 			headline: 'Healthcare XR is for rehearsal, devices, and conversations that should not start on a live patient.',
 			lead: 'We design clinical simulations and training modules with scoring, debrief, and session lengths that fit real schedules.',
@@ -486,7 +486,7 @@ function pick(slug: string, page: MarketingPage): Omit<UseCaseSection, 'label'> 
 		};
 	}
 
-	if (slug === 'industries/ar-vr-media-and-marketing') {
+	if (slug === 'industries/media-marketing') {
 		return {
 			headline: 'Media and marketing XR should be shareable, measurable, and finished for the flight you booked.',
 			lead: 'EuphoriaXR produces campaign AR, filters, and branded experiences while your team keeps the idea, the cutdowns, and the reporting.',
@@ -494,7 +494,7 @@ function pick(slug: string, page: MarketingPage): Omit<UseCaseSection, 'label'> 
 		};
 	}
 
-	if (slug === 'ar-vr-fashion-retail') {
+	if (slug === 'industries/fashion-retail') {
 		return {
 			headline: 'Retail XR helps people decide: try-on, true scale, and product stories beside the cart.',
 			lead: 'We build try-on, showroom, and packaging experiences that connect to the catalog and stock you already run.',
