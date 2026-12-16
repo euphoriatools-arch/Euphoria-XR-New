@@ -333,6 +333,12 @@ button, input, select, textarea { font: inherit; color: inherit; }
 	box-shadow: 0 16px 32px rgba(0, 0, 0, 0.24);
 }
 
+.menu-pop-industries {
+	min-width: min(420px, calc(100vw - 48px));
+	max-height: min(70vh, 520px);
+	overflow: auto;
+}
+
 .mega-panel.is-open, .menu-pop.is-open {
 	opacity: 1;
 	visibility: visible;
@@ -1138,8 +1144,8 @@ h2.section-label {
 	max-width: var(--max);
 	margin: auto;
 	display: grid;
-	grid-template-columns: 1.1fr 1.3fr 1fr 0.7fr;
-	gap: 40px 32px;
+	grid-template-columns: 1.1fr 0.85fr 1fr 1fr 0.85fr;
+	gap: 40px 28px;
 }
 
 .footer-grid h2 {

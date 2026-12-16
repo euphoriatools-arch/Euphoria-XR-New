@@ -211,7 +211,7 @@ export const fashionRetailPage = {
 	],
 	faqLead: 'Practical answers about AR/VR fashion retail, virtual try-on, smart mirrors, WebAR shopping, and immersive brand experiences.',
 	talk: {
-		title: "Let's talk about your project",
-		sub: 'We are here to turn your ideas into reality.',
+		title: "Let's Build Your Fashion Retail Experience",
+		subRest: ' on AR VR fashion retail experiences.',
 	},
 } as const;

@@ -6872,6 +6872,23 @@ h2.svc-section-title.sg-stack-title span {
 	}
 }
 
+/* Gaming Entertainment — What Is media keeps transparent PNG/WebP, natural size */
+.ge-page .fr-why-media {
+	border-radius: 0;
+	overflow: visible;
+	background: transparent;
+}
+
+.ge-page .fr-why-media img {
+	width: auto;
+	max-width: 100%;
+	height: auto;
+	aspect-ratio: auto;
+	object-fit: contain;
+	background: transparent;
+	margin-inline: auto;
+}
+
 /* Fashion Retail benefits — PDF stacked rows + red neon tunnel */
 .fr-benefits-list {
 	position: relative;
@@ -7009,6 +7026,886 @@ h2.svc-section-title.sg-stack-title span {
 
 @media (max-width: 700px) {
 	.te-roadmap .mm-process-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+/* Gaming Entertainment — business model cards + platforms */
+.ge-model {
+	background: #000;
+	padding: clamp(56px, 8vw, 96px) 0;
+}
+
+.ge-model-head {
+	max-width: 820px;
+	margin: 0 auto clamp(32px, 4vw, 48px);
+	text-align: center;
+}
+
+.ge-model-head h2 {
+	margin: 0 0 14px;
+	font-size: clamp(1.7rem, 3.2vw, 2.4rem);
+	font-weight: 800;
+	letter-spacing: -0.03em;
+	line-height: 1.15;
+	color: #fff;
+}
+
+.ge-model-head p {
+	margin: 0;
+	color: rgba(255, 255, 255, 0.74);
+	font-size: clamp(15px, 1.35vw, 17px);
+	line-height: 1.6;
+}
+
+.ge-model-grid {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: clamp(16px, 2.4vw, 24px);
+}
+
+.ge-model-card {
+	overflow: hidden;
+	border-radius: 18px;
+	background: #111;
+	border: 1px solid rgba(255, 37, 61, 0.35);
+}
+
+.ge-model-card img {
+	display: block;
+	width: 100%;
+	aspect-ratio: 16 / 10;
+	object-fit: cover;
+}
+
+.ge-model-card h3 {
+	margin: 0;
+	padding: clamp(16px, 2.2vw, 22px) clamp(16px, 2.4vw, 22px);
+	font-size: clamp(1rem, 1.6vw, 1.2rem);
+	font-weight: 700;
+	letter-spacing: -0.02em;
+	line-height: 1.3;
+	color: #fff;
+	background: linear-gradient(180deg, rgba(255, 37, 61, 0.55), rgba(80, 8, 16, 0.95));
+}
+
+.ge-platforms {
+	background: #f5f5f5;
+	padding: clamp(56px, 8vw, 96px) 0;
+}
+
+.ge-platforms-grid {
+	display: grid;
+	grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+	gap: clamp(28px, 4vw, 56px);
+	align-items: center;
+}
+
+.ge-platforms-media {
+	margin: 0;
+}
+
+.ge-platforms-media img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+.ge-platforms-copy h2 {
+	margin: 0 0 24px;
+	font-size: clamp(1.7rem, 3vw, 2.35rem);
+	font-weight: 800;
+	letter-spacing: -0.03em;
+	line-height: 1.15;
+	color: #111;
+}
+
+.ge-platforms-list details {
+	border-top: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.ge-platforms-list details:last-child {
+	border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.ge-platforms-list summary {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	padding: 18px 0;
+	cursor: pointer;
+	list-style: none;
+	font-weight: 700;
+	font-size: clamp(1.05rem, 1.6vw, 1.2rem);
+	color: #111;
+}
+
+.ge-platforms-list summary::-webkit-details-marker {
+	display: none;
+}
+
+.ge-platforms-list details p {
+	margin: 0 0 18px;
+	color: rgba(0, 0, 0, 0.68);
+	line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+	.ge-model-grid,
+	.ge-platforms-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+.ge-page section[aria-labelledby='ge-bottom-cta'] .mm-banner-card > img {
+	border-radius: 18px;
+	overflow: hidden;
+}
+
+/* Manufacturing — even section rhythm */
+.mfg-page .fr-why,
+.mfg-page .mfg-challenges,
+.mfg-page .mm-solutions,
+.mfg-page .mfg-tech,
+.mfg-page .mfg-sectors,
+.mfg-page .mfg-benefits,
+.mfg-page .mfg-process,
+.mfg-page .mfg-enterprise,
+.mfg-page .mfg-planning,
+.mfg-page .mfg-why-choose,
+.mfg-page .mm-cases,
+.mfg-page .svc-faq-band,
+.mfg-page .svc-talk {
+	padding-block: clamp(64px, 8vw, 100px);
+}
+
+.mfg-page .mm-banner {
+	padding-block: clamp(40px, 5vw, 64px);
+}
+
+/* Same-bg stacks: avoid double padding looking like a hole */
+.mfg-page .mfg-challenges + .mm-solutions,
+.mfg-page .mfg-sectors + .mm-cases,
+.mfg-page .mm-cases + .mfg-benefits,
+.mfg-page .svc-faq-band + .mm-banner {
+	padding-block-start: clamp(28px, 3.5vw, 44px);
+}
+
+/* Manufacturing — shared section heads (series theme) */
+.mfg-page .mfg-section-head {
+	max-width: 900px;
+	margin: 0 0 clamp(32px, 4vw, 48px);
+	text-align: left;
+}
+
+.mfg-page .mfg-section-head .svc-use-label {
+	margin: 0 0 20px;
+}
+
+.mfg-page .mfg-section-head .svc-section-title {
+	max-width: none;
+	margin: 0;
+	font-size: clamp(1.85rem, 3.4vw, 2.6rem);
+	font-weight: 800;
+	letter-spacing: -0.03em;
+	line-height: 1.15;
+}
+
+.mfg-page .mfg-section-head .svc-lead {
+	max-width: 52em;
+	margin: 18px 0 0;
+	opacity: 1;
+	font-size: clamp(16px, 1.4vw, 18px);
+	font-weight: 500;
+	letter-spacing: -0.02em;
+	line-height: 1.55;
+}
+
+.mfg-page .mfg-section-head-light .svc-use-label {
+	color: #111 !important;
+}
+
+.mfg-page .mfg-section-head-light .svc-use-arrow {
+	background: #000 !important;
+	background-color: #000 !important;
+	color: #fff !important;
+}
+
+.mfg-page .mfg-section-head-light .svc-section-title {
+	color: #111;
+}
+
+.mfg-page .mfg-section-head-light .svc-lead {
+	color: rgba(0, 0, 0, 0.62);
+}
+
+.mfg-page .mfg-section-head-dark .svc-use-label {
+	color: #fff !important;
+}
+
+.mfg-page .mfg-section-head-dark .svc-use-arrow {
+	background: #fff !important;
+	background-color: #fff !important;
+	color: #000 !important;
+}
+
+.mfg-page .mfg-section-head-dark .svc-section-title {
+	color: #fff;
+}
+
+.mfg-page .mfg-section-head-dark .svc-lead {
+	color: rgba(255, 255, 255, 0.72);
+}
+
+.mfg-page .mm-cases .mfg-section-head {
+	max-width: 820px;
+	margin-left: auto;
+	margin-right: auto;
+	text-align: center;
+}
+
+.mfg-page .mm-cases .mfg-section-head .svc-use-label {
+	justify-content: center;
+}
+
+.mfg-page .mm-cases > .mm-wrap > h2 {
+	white-space: normal;
+}
+
+/* Manufacturing — business benefits (no numbers) */
+.mfg-benefits {
+	background: #000;
+	padding: clamp(64px, 8vw, 100px) 0;
+}
+
+.mfg-benefits-grid {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: clamp(14px, 2vw, 20px);
+}
+
+.mfg-benefits-card {
+	height: 100%;
+	padding: clamp(20px, 2.6vw, 28px);
+	border-radius: 18px;
+	border: 1px solid rgba(255, 255, 255, 0.12);
+	background: rgba(18, 18, 18, 0.92);
+}
+
+.mfg-benefits-mark {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 28px;
+	height: 28px;
+	margin-bottom: 14px;
+	color: var(--mm-red, #ff253d);
+	font-size: 1.05rem;
+	font-weight: 700;
+	line-height: 1;
+}
+
+.mfg-benefits-card h3 {
+	margin: 0 0 8px;
+	font-size: clamp(1.05rem, 1.6vw, 1.2rem);
+	font-weight: 700;
+	letter-spacing: -0.02em;
+	color: #fff;
+}
+
+.mfg-benefits-card p {
+	margin: 0;
+	color: rgba(255, 255, 255, 0.7);
+	font-size: clamp(0.92rem, 1.15vw, 1rem);
+	line-height: 1.55;
+}
+
+@media (max-width: 900px) {
+	.mfg-benefits-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+@media (min-width: 701px) and (max-width: 900px) {
+	.mfg-benefits-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+/* Manufacturing — challenges, tech, why-choose */
+.mfg-challenges,
+.mfg-why-choose {
+	background: #000;
+	padding: clamp(64px, 8vw, 100px) 0;
+}
+
+
+.mfg-page .mm-cases-grid {
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	width: 100%;
+	max-width: none;
+	margin-inline: 0;
+	gap: clamp(18px, 2.5vw, 28px);
+}
+
+.mfg-page .mm-case-card {
+	aspect-ratio: 16 / 9;
+	min-height: 0;
+}
+
+.mfg-challenges-grid,
+.mfg-why-choose-grid {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	gap: clamp(14px, 2vw, 20px);
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.mfg-challenge-card,
+.mfg-why-choose-card {
+	height: 100%;
+	padding: clamp(20px, 2.6vw, 28px);
+	border-radius: 18px;
+	border: 1px solid rgba(255, 255, 255, 0.12);
+	background: rgba(18, 18, 18, 0.92);
+}
+
+.mfg-challenge-icon,
+.mfg-why-choose-icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 48px;
+	height: 48px;
+	margin-bottom: 16px;
+	border-radius: 999px;
+	background: var(--mm-red, #ff253d);
+}
+
+.mfg-challenge-icon img,
+.mfg-why-choose-icon img {
+	width: 24px;
+	height: 24px;
+	object-fit: contain;
+	filter: brightness(0) invert(1);
+}
+
+.mfg-challenge-card h3,
+.mfg-why-choose-card h3 {
+	margin: 0 0 8px;
+	font-size: clamp(1.05rem, 1.6vw, 1.2rem);
+	font-weight: 700;
+	letter-spacing: -0.02em;
+	color: #fff;
+}
+
+.mfg-challenge-card p,
+.mfg-why-choose-card p {
+	margin: 0;
+	color: rgba(255, 255, 255, 0.7);
+	font-size: clamp(0.92rem, 1.15vw, 1rem);
+	line-height: 1.55;
+}
+
+/* Manufacturing — AR vs VR vs MR (light) */
+.mfg-tech {
+	background: #f4f4f4;
+	padding: clamp(64px, 8vw, 100px) 0;
+	color: #111;
+}
+
+
+.mfg-tech-grid {
+	list-style: none;
+	margin: 0 0 clamp(28px, 4vw, 40px);
+	padding: 0;
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: clamp(14px, 2vw, 20px);
+}
+
+.mfg-tech-card {
+	height: 100%;
+	padding: clamp(22px, 2.8vw, 28px);
+	border: 1px solid rgba(0, 0, 0, 0.08);
+	border-top: 4px solid var(--mm-red, #ff253d);
+	border-radius: 4px;
+	background: #fff;
+}
+
+.mfg-tech-card-title {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	margin: 0 0 12px;
+}
+
+.mfg-tech-card .mfg-tech-abbr {
+	display: block;
+	margin: 0;
+	font-size: clamp(2.1rem, 3.6vw, 2.75rem);
+	font-weight: 800;
+	letter-spacing: -0.04em;
+	line-height: 1;
+	color: var(--mm-red, #ff253d);
+}
+
+.mfg-tech-card .mfg-tech-name {
+	display: block;
+	font-size: clamp(1.05rem, 1.5vw, 1.2rem);
+	font-weight: 700;
+	letter-spacing: -0.02em;
+	line-height: 1.25;
+	color: #111;
+}
+
+.mfg-tech-card .mfg-tech-hook {
+	margin: 0 0 10px;
+	font-weight: 700;
+	font-size: clamp(0.95rem, 1.2vw, 1.05rem);
+	line-height: 1.4;
+	color: rgba(0, 0, 0, 0.72);
+}
+
+.mfg-tech-card .mfg-tech-body {
+	margin: 0;
+	color: rgba(0, 0, 0, 0.6);
+	font-size: clamp(0.92rem, 1.15vw, 1rem);
+	line-height: 1.55;
+	font-weight: 400;
+}
+
+.mfg-tech-cta {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: clamp(20px, 3vw, 36px);
+	padding: clamp(22px, 3vw, 32px) clamp(22px, 3.2vw, 36px);
+	border-radius: 12px;
+	background: var(--mm-red, #ff253d);
+	color: #fff;
+}
+
+.mfg-tech-cta-copy {
+	max-width: 52em;
+}
+
+.mfg-tech-cta-copy h3 {
+	margin: 0 0 8px;
+	font-size: clamp(1.2rem, 2.2vw, 1.55rem);
+	font-weight: 800;
+	letter-spacing: -0.02em;
+	line-height: 1.25;
+	color: #fff;
+}
+
+.mfg-tech-cta-copy p {
+	margin: 0;
+	color: rgba(255, 255, 255, 0.9);
+	font-size: clamp(0.95rem, 1.2vw, 1.05rem);
+	line-height: 1.55;
+}
+
+.mfg-tech-cta-btn {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	flex-shrink: 0;
+	padding: 14px 22px;
+	border-radius: 10px;
+	background: #111;
+	color: #fff;
+	font-weight: 700;
+	font-size: 0.95rem;
+	text-decoration: none;
+	white-space: nowrap;
+}
+
+.mfg-tech-cta-btn:hover {
+	background: #000;
+	color: #fff;
+}
+
+@media (max-width: 900px) {
+	.mfg-challenges-grid,
+	.mfg-tech-grid,
+	.mfg-why-choose-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.mfg-tech-cta {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+}
+
+.mfg-page .mm-banner-card > img {
+	border-radius: 18px;
+	overflow: hidden;
+}
+
+/* Manufacturing — sectors */
+.mfg-sectors {
+	background: #0a0a0a;
+	padding: clamp(64px, 8vw, 100px) 0;
+}
+
+
+.mfg-sectors-grid {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: clamp(14px, 2vw, 20px);
+}
+
+.mfg-sectors-card {
+	height: 100%;
+	padding: clamp(22px, 2.8vw, 28px);
+	border-radius: 14px;
+	border: 1px solid rgba(255, 255, 255, 0.1);
+	background: rgba(22, 22, 22, 0.95);
+}
+
+.mfg-sectors-icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 36px;
+	height: 36px;
+	margin-bottom: 16px;
+}
+
+.mfg-sectors-icon img {
+	width: 28px;
+	height: 28px;
+	object-fit: contain;
+	filter: brightness(0) saturate(100%) invert(24%) sepia(92%) saturate(2878%) hue-rotate(341deg) brightness(101%) contrast(104%);
+}
+
+.mfg-sectors-card h3 {
+	margin: 0 0 8px;
+	font-size: clamp(1.05rem, 1.6vw, 1.2rem);
+	font-weight: 700;
+	letter-spacing: -0.02em;
+	color: #fff;
+}
+
+.mfg-sectors-card p {
+	margin: 0;
+	color: rgba(255, 255, 255, 0.68);
+	font-size: clamp(0.92rem, 1.15vw, 1rem);
+	line-height: 1.55;
+}
+
+@media (max-width: 900px) {
+	.mfg-sectors-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+/* Manufacturing — development process (5 columns) */
+.mfg-process {
+	background: #f4f4f4;
+	padding: clamp(64px, 8vw, 100px) 0;
+	color: #111;
+}
+
+
+.mfg-process-grid {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	grid-template-columns: repeat(5, minmax(0, 1fr));
+	border-top: 3px solid var(--mm-red, #ff253d);
+}
+
+.mfg-process-grid > li {
+	padding: clamp(22px, 2.8vw, 28px) clamp(14px, 1.6vw, 20px) 0;
+	border-right: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.mfg-process-grid > li:last-child {
+	border-right: 0;
+}
+
+.mfg-process-n {
+	display: block;
+	margin: 0 0 10px;
+	font-size: clamp(1.85rem, 3vw, 2.4rem);
+	font-weight: 800;
+	letter-spacing: -0.04em;
+	line-height: 1;
+	color: var(--mm-red, #ff253d);
+}
+
+.mfg-process-step h3 {
+	margin: 0 0 10px;
+	font-size: clamp(1.05rem, 1.5vw, 1.2rem);
+	font-weight: 700;
+	letter-spacing: -0.02em;
+	color: #111;
+}
+
+.mfg-process-step p {
+	margin: 0;
+	color: rgba(0, 0, 0, 0.62);
+	font-size: clamp(0.88rem, 1.1vw, 0.98rem);
+	line-height: 1.55;
+}
+
+@media (max-width: 1000px) {
+	.mfg-process-grid {
+		grid-template-columns: 1fr;
+		border-top: 3px solid var(--mm-red, #ff253d);
+	}
+
+	.mfg-process-grid > li {
+		border-right: 0;
+		border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+		padding: 22px 0;
+	}
+
+	.mfg-process-grid > li:last-child {
+		border-bottom: 0;
+	}
+}
+
+/* Manufacturing — enterprise technology */
+.mfg-enterprise {
+	background: #0a0a0a;
+	padding: clamp(64px, 8vw, 100px) 0;
+	color: #fff;
+}
+
+
+.mfg-enterprise-flow {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	align-items: stretch;
+	gap: 0;
+}
+
+.mfg-enterprise-flow > li {
+	flex: 1 1 0;
+	min-width: 0;
+	display: flex;
+	align-items: stretch;
+}
+
+.mfg-enterprise-flow > li:not(:last-child)::after {
+	content: '→';
+	flex: 0 0 auto;
+	align-self: center;
+	padding: 0 clamp(8px, 1.2vw, 14px);
+	color: var(--mm-red, #ff253d);
+	font-size: 1.35rem;
+	font-weight: 700;
+	line-height: 1;
+}
+
+.mfg-enterprise-stage {
+	flex: 1;
+	padding: clamp(18px, 2.4vw, 24px);
+	border-radius: 12px;
+	background: #161616;
+	border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.mfg-enterprise-stage-n {
+	margin: 0 0 10px;
+	color: var(--mm-red, #ff253d);
+	font-size: 0.72rem;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+}
+
+.mfg-enterprise-stage h3 {
+	margin: 0 0 12px;
+	font-size: clamp(1.05rem, 1.5vw, 1.2rem);
+	font-weight: 700;
+	letter-spacing: -0.02em;
+	color: #fff;
+}
+
+.mfg-enterprise-stage ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	gap: 6px;
+}
+
+.mfg-enterprise-stage li {
+	position: relative;
+	padding-left: 14px;
+	color: rgba(255, 255, 255, 0.68);
+	font-size: clamp(0.9rem, 1.1vw, 0.98rem);
+	line-height: 1.45;
+}
+
+.mfg-enterprise-stage li::before {
+	content: '';
+	position: absolute;
+	left: 0;
+	top: 0.55em;
+	width: 5px;
+	height: 5px;
+	border-radius: 50%;
+	background: rgba(255, 255, 255, 0.35);
+}
+
+.mfg-enterprise-bar {
+	margin: clamp(14px, 2vw, 20px) 0 clamp(36px, 5vw, 52px);
+	padding: 14px clamp(16px, 2vw, 22px);
+	border-radius: 8px;
+	background: #161616;
+	border: 1px solid rgba(255, 255, 255, 0.08);
+	color: rgba(255, 255, 255, 0.62);
+	font-size: clamp(0.85rem, 1.1vw, 0.95rem);
+	line-height: 1.5;
+	text-align: center;
+	white-space: pre-wrap;
+}
+
+.mfg-enterprise-pillars {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: clamp(24px, 3.5vw, 40px);
+}
+
+.mfg-enterprise-pillar-rule {
+	display: block;
+	width: 36px;
+	height: 2px;
+	margin-bottom: 16px;
+	background: var(--mm-red, #ff253d);
+}
+
+.mfg-enterprise-pillar-icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 36px;
+	height: 36px;
+	margin-bottom: 14px;
+}
+
+.mfg-enterprise-pillar-icon img {
+	width: 28px;
+	height: 28px;
+	object-fit: contain;
+}
+
+.mfg-enterprise-pillar h3 {
+	margin: 0 0 10px;
+	font-size: clamp(1.05rem, 1.5vw, 1.2rem);
+	font-weight: 700;
+	letter-spacing: -0.02em;
+	color: #fff;
+}
+
+.mfg-enterprise-pillar p {
+	margin: 0;
+	color: rgba(255, 255, 255, 0.68);
+	font-size: clamp(0.92rem, 1.15vw, 1rem);
+	line-height: 1.55;
+}
+
+.mfg-enterprise-note {
+	margin: clamp(28px, 4vw, 40px) 0 0;
+	max-width: 58em;
+	color: rgba(255, 255, 255, 0.5);
+	font-size: 0.9rem;
+	line-height: 1.55;
+}
+
+@media (max-width: 900px) {
+	.mfg-enterprise-flow {
+		flex-direction: column;
+		gap: 4px;
+	}
+
+	.mfg-enterprise-flow > li {
+		flex-direction: column;
+	}
+
+	.mfg-enterprise-flow > li:not(:last-child)::after {
+		content: '↓';
+		padding: 8px 0 4px;
+		text-align: center;
+	}
+
+	.mfg-enterprise-pillars {
+		grid-template-columns: 1fr;
+		gap: 28px;
+	}
+
+	.mfg-enterprise-bar {
+		white-space: normal;
+		text-align: left;
+	}
+}
+
+/* Manufacturing — project cost and timeline */
+.mfg-planning {
+	background: #fff;
+	padding: clamp(64px, 8vw, 100px) 0;
+	color: #111;
+}
+
+
+.mfg-planning-grid {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: clamp(14px, 2vw, 20px);
+}
+
+.mfg-planning-card {
+	height: 100%;
+	padding: clamp(22px, 2.8vw, 28px) clamp(22px, 2.8vw, 28px) clamp(22px, 2.8vw, 28px) clamp(24px, 3vw, 32px);
+	border-radius: 4px;
+	background: #f2f2f2;
+	border-left: 3px solid var(--mm-red, #ff253d);
+}
+
+.mfg-planning-card h3 {
+	margin: 0 0 10px;
+	font-size: clamp(1.05rem, 1.5vw, 1.2rem);
+	font-weight: 700;
+	letter-spacing: -0.02em;
+	color: #111;
+}
+
+.mfg-planning-card p {
+	margin: 0;
+	color: rgba(0, 0, 0, 0.62);
+	font-size: clamp(0.92rem, 1.15vw, 1rem);
+	line-height: 1.55;
+}
+
+@media (max-width: 700px) {
+	.mfg-planning-grid {
 		grid-template-columns: 1fr;
 	}
 }

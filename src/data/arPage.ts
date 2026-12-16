@@ -97,12 +97,18 @@ export const arPageExtras = {
 			href: '/industries/fashion-retail/',
 		},
 		{
+			title: 'AR for Gaming',
+			body: 'We build AR gaming experiences, location-based play, and campaign filters that merge characters, challenges, and rewards with real-world environments.',
+			href: '/industries/gaming-entertainment/',
+		},
+		{
 			title: 'AR for Real Estate',
 			body: 'Our AR applications help property buyers visualize proposed buildings, explore interior layouts, and understand architectural designs within existing physical surroundings.',
 		},
 		{
 			title: 'AR for Manufacturing',
 			body: 'We build AR applications that display equipment information, assembly instructions, and maintenance guidance directly alongside machinery and industrial components.',
+			href: '/industries/manufacturing/',
 		},
 		{
 			title: 'AR for Automotive',

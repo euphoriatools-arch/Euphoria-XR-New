@@ -242,7 +242,7 @@ export const trainingEducationPage = {
 	faqLead:
 		'Practical answers about AR/VR training education, virtual classrooms, simulations, workforce learning, and immersive skill practice.',
 	talk: {
-		title: "Let's talk about your project",
-		sub: 'We are here to turn your ideas into reality.',
+		title: "Let's Build Your Training Education Experience",
+		subRest: ' on AR VR training education solutions.',
 	},
 } as const;

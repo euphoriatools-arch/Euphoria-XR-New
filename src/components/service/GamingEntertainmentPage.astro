@@ -1,0 +1,217 @@
+---
+import Breadcrumbs from '../ui/Breadcrumbs.astro';
+import ServiceTalkSection from './ServiceTalkSection.astro';
+import { gamingEntertainmentPage } from '../../data/gamingEntertainmentPage';
+import type { MarketingPage } from '../../data/types';
+import '../../styles/service.css';
+
+interface Props {
+	page: MarketingPage;
+}
+
+const { page } = Astro.props;
+const m = gamingEntertainmentPage;
+const crumbs = [
+	{ name: 'Home', href: '/' },
+	{ name: page.navLabel, href: `/${page.slug}/` },
+];
+---
+
+<div class="svc mm-page fr-page ge-page">
+	<div class="svc-crumbs">
+		<Breadcrumbs items={crumbs} />
+	</div>
+
+	<section class="mm-hero" aria-labelledby="svc-title">
+		<img class="mm-hero-bg" src={m.heroImage} alt="" width="1400" height="800" loading="eager" fetchpriority="high" decoding="async" aria-hidden="true" />
+		<div class="mm-hero-shade" aria-hidden="true"></div>
+		<div class="mm-hero-inner">
+			<h1 id="svc-title">{m.heroTitle}</h1>
+			<p>{m.summary}</p>
+			<a class="mm-btn" href={m.heroCta.href}>{m.heroCta.label}</a>
+		</div>
+	</section>
+
+	<section class="fr-why" aria-labelledby="ge-why-title">
+		<div class="mm-wrap fr-why-grid">
+			<div class="fr-why-copy">
+				<p class="svc-use-label">
+					<span class="svc-use-arrow" aria-hidden="true">→</span>
+					{m.why.eyebrow}
+				</p>
+				<h2 id="ge-why-title" class="svc-section-title">{m.why.title}</h2>
+				<p class="svc-lead">{m.why.body}</p>
+			</div>
+			<figure class="fr-why-media">
+				<img src={m.why.image} alt={m.why.imageAlt} width="768" height="515" loading="lazy" decoding="async" />
+			</figure>
+		</div>
+	</section>
+
+	<section class="mm-solutions fr-solutions" aria-labelledby="ge-sol-title">
+		<div class="mm-wrap">
+			<header class="fr-sol-head">
+				<p class="svc-use-label">
+					<span class="svc-use-arrow" aria-hidden="true">→</span>
+					{m.solutions.eyebrow}
+				</p>
+				<h2 id="ge-sol-title">{m.solutions.title}</h2>
+				<p class="fr-sol-lead">{m.solutions.lead}</p>
+			</header>
+			<ul class="mm-sol-list">
+				{
+					m.solutions.items.map((item, index) => (
+						<li class:list={['mm-sol-item', index % 2 === 1 && 'mm-sol-flip']}>
+							<div class="mm-sol-copy">
+								<h3>
+									<span>{index + 1}.</span> {item.title}
+								</h3>
+								<p>{item.body}</p>
+							</div>
+							<img src={item.image} alt={item.title} width="1920" height="1080" loading="lazy" decoding="async" />
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+
+	<section class="mm-banner" aria-labelledby="ge-cta-live">
+		<div class="mm-wrap">
+			<div class="mm-banner-card">
+				<div class="mm-banner-copy">
+					<h2 id="ge-cta-live">{m.ctaLive.heading}</h2>
+					<p>{m.ctaLive.body}</p>
+					<a class="mm-btn" href={m.ctaLive.cta.href}>{m.ctaLive.cta.label}</a>
+				</div>
+				<img src={m.ctaLive.image} alt={m.ctaLive.imageAlt} width="1024" height="678" loading="lazy" decoding="async" />
+			</div>
+		</div>
+	</section>
+
+	<section class="ge-model" aria-labelledby="ge-model-title">
+		<div class="mm-wrap">
+			<header class="ge-model-head">
+				<h2 id="ge-model-title">{m.businessModel.title}</h2>
+				<p>{m.businessModel.lead}</p>
+			</header>
+			<ul class="ge-model-grid">
+				{
+					m.businessModel.items.map((item) => (
+						<li>
+							<article class="ge-model-card">
+								<img src={item.image} alt="" width="1024" height="640" loading="lazy" decoding="async" />
+								<h3>{item.title}</h3>
+							</article>
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+
+	<section class="mm-banner" aria-labelledby="ge-cta-build">
+		<div class="mm-wrap">
+			<div class="mm-banner-card">
+				<div class="mm-banner-copy">
+					<h2 id="ge-cta-build">{m.ctaBuild.heading}</h2>
+					<p>{m.ctaBuild.body}</p>
+					<a class="mm-btn" href={m.ctaBuild.cta.href}>{m.ctaBuild.cta.label}</a>
+				</div>
+				<img src={m.ctaBuild.image} alt={m.ctaBuild.imageAlt} width="1920" height="1080" loading="lazy" decoding="async" />
+			</div>
+		</div>
+	</section>
+
+	<section class="mm-cases" aria-labelledby="ge-cases-title">
+		<div class="mm-wrap">
+			<h2 id="ge-cases-title">{m.caseStudies.title}</h2>
+			<ul class="mm-cases-grid">
+				{
+					m.caseStudies.items.map((item) => (
+						<li>
+							<article class="mm-case-card">
+								<img src={item.image} alt={item.title} width="640" height="800" loading="lazy" decoding="async" />
+								<div class="mm-case-body">
+									<h3>{item.title}</h3>
+									<p>{item.body}</p>
+									<a href={item.href}>
+										View Project <span aria-hidden="true">→</span>
+									</a>
+								</div>
+							</article>
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+
+	<section class="ge-platforms" aria-labelledby="ge-platforms-title">
+		<div class="mm-wrap ge-platforms-grid">
+			<figure class="ge-platforms-media">
+				<img src={m.platforms.image} alt={m.platforms.imageAlt} width="797" height="900" loading="lazy" decoding="async" />
+			</figure>
+			<div class="ge-platforms-copy">
+				<h2 id="ge-platforms-title">{m.platforms.title}</h2>
+				<div class="ge-platforms-list">
+					{
+						m.platforms.items.map((item) => (
+							<details>
+								<summary>
+									<span>{item.title}</span>
+									<span class="svc-faq-toggle" aria-hidden="true"></span>
+								</summary>
+								<p>{item.body}</p>
+							</details>
+						))
+					}
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="mm-banner" aria-labelledby="ge-bottom-cta">
+		<div class="mm-wrap">
+			<div class="mm-banner-card">
+				<div class="mm-banner-copy">
+					<h2 id="ge-bottom-cta">{m.bottomCta.heading}</h2>
+					<p>{m.bottomCta.body}</p>
+					<a class="mm-btn" href={m.bottomCta.cta.href}>{m.bottomCta.cta.label}</a>
+				</div>
+				<img src={m.bottomCta.image} alt={m.bottomCta.imageAlt} width="1024" height="571" loading="lazy" decoding="async" />
+			</div>
+		</div>
+	</section>
+
+	<section class="svc-band svc-faq-band" aria-labelledby="ge-faq-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				FAQ
+			</p>
+			<h2 id="ge-faq-title" class="svc-giant svc-giant-dark">Frequently Asked Questions</h2>
+			<p class="svc-faq-lead">{m.faqLead}</p>
+			<div class="svc-faq">
+				{
+					m.faqs.map((faq) => (
+						<details>
+							<summary>
+								<span>{faq.question}</span>
+								<span class="svc-faq-toggle" aria-hidden="true"></span>
+							</summary>
+							<p>{faq.answer}</p>
+						</details>
+					))
+				}
+			</div>
+		</div>
+	</section>
+
+	<ServiceTalkSection
+		titleId="ge-talk-title"
+		title={m.talk.title}
+		subRest={m.talk.subRest}
+		perks={page.benefits}
+	/>
+</div>

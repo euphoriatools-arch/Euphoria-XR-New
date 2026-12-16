@@ -235,7 +235,7 @@ export const healthcarePage = {
 	faqLead:
 		'Practical answers about AR/VR in healthcare, medical training, surgical planning, patient education, therapy, and clinical innovation.',
 	talk: {
-		title: "Let's talk about your project",
-		sub: 'We are here to turn your ideas into reality.',
+		title: "Let's Build Your Healthcare XR Experience",
+		subRest: ' on healthcare AR VR development.',
 	},
 } as const;

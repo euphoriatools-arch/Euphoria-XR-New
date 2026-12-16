@@ -31,10 +31,12 @@
 
 ## Industries
 
-- [Training & Education](https://euphoriaxr.com/industries/training-education/): Immersive AR/VR training for education, enterprise, and workforce learning.
-- [Healthcare](https://euphoriaxr.com/industries/healthcare/): AR/VR for medical training, patient education, therapy, surgical planning, and clinical collaboration.
+- [Training & Education](https://euphoriaxr.com/industries/training-education/): Immersive AR/VR training for education, enterprise, and workforce learning — safer practice, deeper retention, scalable delivery.
+- [Healthcare](https://euphoriaxr.com/industries/healthcare/): Immersive AR/VR for medical training, patient care, therapy, surgical planning, and clinical collaboration.
 - [Media & Marketing](https://euphoriaxr.com/industries/media-marketing/): Immersive AR/VR marketing for product launches, brand activations, and campaigns that convert attention into action.
-- [Fashion Retail](https://euphoriaxr.com/industries/fashion-retail/): AR and VR fashion retail with virtual try-on, smart mirrors, WebAR shopping, and virtual showrooms.
+- [Fashion Retail](https://euphoriaxr.com/industries/fashion-retail/): Virtual try-ons, interactive product visualization, and virtual showrooms that turn browsing into buying — so shoppers decide faster with fewer returns.
+- [Gaming Entertainment](https://euphoriaxr.com/industries/gaming-entertainment/): Experience gaming entertainment in a new way with EuphoriaXR AR/VR gaming solutions across platforms worldwide.
+- [Manufacturing](https://euphoriaxr.com/industries/manufacturing/): Prepare your workforce for complex tasks, simplify equipment maintenance, and visualize industrial operations with custom XR applications.
 - [VR military training](https://euphoriaxr.com/ar-vr-development-solutions-for-government-agencies/): Scored rehearsals for procedures, equipment, and team communication.
 - [Immersive agency partnerships](https://euphoriaxr.com/ar-vr-development-solutions-for-creative-agencies/): The build partner creative agencies use for AR, VR, and WebAR.
 - [Museums](https://euphoriaxr.com/industries/museums/): Interactive museum experiences that make history, art, and culture feel present.

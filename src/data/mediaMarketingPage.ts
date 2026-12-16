@@ -216,7 +216,7 @@ export const mediaMarketingPage = {
 	faqLead:
 		'Practical answers about AR/VR marketing, WebAR campaigns, filters, VR activations, and immersive brand experiences.',
 	talk: {
-		title: "Let's talk about your project",
-		sub: 'We are here to turn your ideas into reality.',
+		title: "Let's Build Your Media Marketing Experience",
+		subRest: ' on AR VR media and marketing.',
 	},
 } as const;

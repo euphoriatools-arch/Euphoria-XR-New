@@ -1,6 +1,6 @@
 ---
 import Breadcrumbs from '../ui/Breadcrumbs.astro';
-import ContactForm from '../forms/ContactForm.astro';
+import ServiceTalkSection from './ServiceTalkSection.astro';
 import { mediaMarketingPage } from '../../data/mediaMarketingPage';
 import type { MarketingPage } from '../../data/types';
 import '../../styles/service.css';
@@ -199,26 +199,10 @@ const crumbs = [
 		</div>
 	</section>
 
-	<section class="mm-talk" aria-labelledby="mm-talk-title">
-		<div class="mm-wrap mm-talk-grid">
-			<div class="mm-stats">
-				<h2>Company's stats</h2>
-				<ul class="mm-stats-grid">
-					{
-						m.stats.map((stat) => (
-							<li>
-								<strong>{stat.value}</strong>
-								<span>{stat.label}</span>
-							</li>
-						))
-					}
-				</ul>
-			</div>
-			<div class="mm-talk-form">
-				<h2 id="mm-talk-title">{m.talk.title}</h2>
-				<p>{m.talk.sub}</p>
-				<ContactForm layout="panel" />
-			</div>
-		</div>
-	</section>
+	<ServiceTalkSection
+		titleId="mm-talk-title"
+		title={m.talk.title}
+		subRest={m.talk.subRest}
+		perks={page.benefits}
+	/>
 </div>

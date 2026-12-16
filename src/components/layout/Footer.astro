@@ -1,5 +1,6 @@
 ---
 import { formatAddress, site } from '../../config/site';
+import { navigation } from '../../config/navigation';
 
 const year = new Date().getFullYear();
 const address = formatAddress();
@@ -20,11 +21,14 @@ const services = [
 	{ href: '/ar-vr-rental-services-and-solutions-for-events/', label: 'AR VR Rental Solutions' },
 ];
 
+const industries = navigation.industries.flatMap((group) =>
+	group.links.map((link) => ({ href: link.href, label: link.label })),
+);
+
 const company = [
 	{ href: '/about/', label: 'About Us' },
 	{ href: '/portfolio/', label: 'Our Work' },
 	{ href: '/contact/', label: 'Career' },
-	{ href: '/industries/training-education/', label: 'Industries' },
 	{ href: '/exr-blogs/', label: 'EXR Blogs' },
 	{ href: '/privacy-policy/', label: 'Privacy Policy' },
 ];
@@ -101,6 +105,19 @@ const social = [
 				<ul>
 					{
 						services.map((link) => (
+							<li>
+								<a href={link.href}>{link.label}</a>
+							</li>
+						))
+					}
+				</ul>
+			</nav>
+
+			<nav aria-label="Industries">
+				<h2>Industries</h2>
+				<ul>
+					{
+						industries.map((link) => (
 							<li>
 								<a href={link.href}>{link.label}</a>
 							</li>

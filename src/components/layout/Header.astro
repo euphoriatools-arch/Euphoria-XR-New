@@ -11,20 +11,8 @@ interface Props {
 const { overlay = false, tone = 'dark' } = Astro.props;
 const pathname = Astro.url.pathname;
 
-const menus = [
-	{
-		name: 'services',
-		label: 'Services',
-		groups: navigation.services,
-		columns: 4,
-	},
-	{
-		name: 'industries',
-		label: 'Industries',
-		groups: navigation.industries,
-		columns: 3,
-	},
-];
+const industryLinks = navigation.industries.flatMap((group) => group.links);
+const industriesCurrent = industryLinks.some((link) => link.href === pathname);
 ---
 
 <header id="top" class:list={['topbar', { overlay, 'is-light': tone === 'light' }]} data-header transition:persist="site-header">
@@ -33,34 +21,65 @@ const menus = [
 	</a>
 	<nav class="nav" aria-label="Main">
 		<div class="nav-desktop">
-			{
-				menus.map((menu) => {
-					const triggerId = `${menu.name}-trigger`;
-					const panelId = `menu-${menu.name}`;
-					const current = menu.groups.some((group) => group.links.some((link) => link.href === pathname));
-					return (
-						<div class:list={['nav-item', { 'is-current': current }]} data-menu={menu.name}>
-							<button
-								class="nav-trigger"
-								id={triggerId}
-								type="button"
-								aria-expanded="false"
-								aria-controls={panelId}
-								aria-haspopup="true"
-							>
-								{menu.label}
-							</button>
-							<MegaMenu
-								id={panelId}
-								labelId={triggerId}
-								groups={menu.groups}
-								columns={menu.columns}
-								pathname={pathname}
-							/>
-						</div>
-					);
-				})
-			}
+			{/* Services — separate mega menu tab */}
+			<div
+				class:list={[
+					'nav-item',
+					{
+						'is-current': navigation.services.some((group) =>
+							group.links.some((link) => link.href === pathname),
+						),
+					},
+				]}
+				data-menu="services"
+			>
+				<button
+					class="nav-trigger"
+					id="services-trigger"
+					type="button"
+					aria-expanded="false"
+					aria-controls="menu-services"
+					aria-haspopup="true"
+				>
+					Services
+				</button>
+				<MegaMenu
+					id="menu-services"
+					labelId="services-trigger"
+					groups={navigation.services}
+					columns={4}
+					pathname={pathname}
+				/>
+			</div>
+
+			{/* Industries — separate tab with all industry page links */}
+			<div class:list={['nav-item', { 'is-current': industriesCurrent }]} data-menu="industries">
+				<button
+					class="nav-trigger"
+					id="industries-trigger"
+					type="button"
+					aria-expanded="false"
+					aria-controls="menu-industries"
+					aria-haspopup="true"
+				>
+					Industries
+				</button>
+				<div class="menu-pop menu-pop-industries" id="menu-industries" aria-labelledby="industries-trigger">
+					<ul>
+						{
+							industryLinks.map((link) => (
+								<li>
+									<a href={link.href} aria-current={pathname === link.href ? 'page' : undefined}>
+										<span>{link.label}</span>
+										<small>{link.description}</small>
+									</a>
+								</li>
+							))
+						}
+					</ul>
+				</div>
+			</div>
+
 			<div class:list={['nav-item', { 'is-current': navigation.company.some((link) => link.href === pathname) }]} data-menu="company">
 				<button
 					class="nav-trigger"

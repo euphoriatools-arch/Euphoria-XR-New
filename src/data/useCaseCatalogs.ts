@@ -502,6 +502,22 @@ function pick(slug: string, page: MarketingPage): Omit<UseCaseSection, 'label'> 
 		};
 	}
 
+	if (slug === 'industries/gaming-entertainment') {
+		return {
+			headline: 'Gaming XR should feel fun first — then scale across platforms, streams, and real-world play.',
+			lead: 'EuphoriaXR builds VR games, AR experiences, and filters with multiplayer, campaigns, and retention loops studios can grow.',
+			items: marketingItems,
+		};
+	}
+
+	if (slug === 'industries/manufacturing') {
+		return {
+			headline: 'Manufacturing XR starts with one workflow — training, maintenance, or visualization you can measure.',
+			lead: 'EuphoriaXR builds industrial VR training, AR guidance, digital twins, and factory walkthroughs around approved procedures.',
+			items: medicalItems,
+		};
+	}
+
 	if (slug.includes('government')) {
 		return {
 			headline: 'Government and defense teams need scored practice for procedures that are rare, costly, or high-stakes.',

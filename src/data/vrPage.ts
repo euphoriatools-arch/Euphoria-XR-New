@@ -84,6 +84,11 @@ export const vrPageExtras = {
 			href: '/industries/fashion-retail/',
 		},
 		{
+			title: 'VR for Gaming',
+			body: 'We create immersive VR games with compelling gameplay, realistic environments, multiplayer support, and cross-platform entertainment experiences.',
+			href: '/industries/gaming-entertainment/',
+		},
+		{
 			title: 'VR for Government',
 			body: 'Our team creates VR simulations for safety training, emergency response, operational planning, and scenario-based learning across government organizations.',
 			href: '/ar-vr-development-solutions-for-government-agencies/',
@@ -91,6 +96,7 @@ export const vrPageExtras = {
 		{
 			title: 'VR for Manufacturing',
 			body: 'We build VR training simulations for equipment operation, workplace safety, assembly procedures, and industrial process visualization.',
+			href: '/industries/manufacturing/',
 		},
 		{
 			title: 'VR for Real Estate',

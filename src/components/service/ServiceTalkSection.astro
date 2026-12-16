@@ -1,0 +1,43 @@
+---
+import ContactForm from '../forms/ContactForm.astro';
+
+interface Props {
+	titleId: string;
+	title: string;
+	/** Text after the red “Partner with EuphoriaXR” span */
+	subRest: string;
+	perks: Array<string | { title: string }>;
+}
+
+const { titleId, title, subRest, perks } = Astro.props;
+const perkLabels = perks.map((item) => (typeof item === 'string' ? item : item.title)).slice(0, 6);
+---
+
+<section class="svc-band svc-band-dark svc-talk" aria-labelledby={titleId}>
+	<div class="svc-wrap svc-talk-grid">
+		<div class="cx-panel">
+			<p class="svc-form-title">Ready to <span>build?</span></p>
+			<ContactForm layout="panel" />
+		</div>
+		<div>
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				Start a project
+			</p>
+			<h2 id={titleId} class="svc-talk-heading">{title}</h2>
+			<p class="svc-talk-sub">
+				<span>Partner with EuphoriaXR</span>
+				{subRest}
+			</p>
+			{
+				perkLabels.length > 0 && (
+					<ul class="svc-perks">
+						{perkLabels.map((label) => (
+							<li>{label}</li>
+						))}
+					</ul>
+				)
+			}
+		</div>
+	</div>
+</section>

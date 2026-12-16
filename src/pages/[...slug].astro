@@ -14,6 +14,8 @@ import MediaMarketingPage from '../components/service/MediaMarketingPage.astro';
 import FashionRetailPage from '../components/service/FashionRetailPage.astro';
 import TrainingEducationPage from '../components/service/TrainingEducationPage.astro';
 import HealthcarePage from '../components/service/HealthcarePage.astro';
+import GamingEntertainmentPage from '../components/service/GamingEntertainmentPage.astro';
+import ManufacturingPage from '../components/service/ManufacturingPage.astro';
 import BlogArticle from '../components/blog/BlogArticle.astro';
 import { marketingPages } from '../data/pages';
 import { isVisionProPage } from '../data/visionProPage';
@@ -29,6 +31,8 @@ import { isMediaMarketingPage } from '../data/mediaMarketingPage';
 import { isFashionRetailPage } from '../data/fashionRetailPage';
 import { isTrainingEducationPage } from '../data/trainingEducationPage';
 import { isHealthcarePage } from '../data/healthcarePage';
+import { isGamingEntertainmentPage } from '../data/gamingEntertainmentPage';
+import { isManufacturingPage } from '../data/manufacturingPage';
 import { loadPosts } from '../lib/blog';
 import { absoluteUrl } from '../lib/urls';
 import { blogPostingSchema, breadcrumbSchema, serviceSchema } from '../lib/schema';
@@ -136,6 +140,10 @@ const crumbs = post
 				<TrainingEducationPage page={page!} />
 			) : isHealthcarePage(page!.slug) ? (
 				<HealthcarePage page={page!} />
+			) : isGamingEntertainmentPage(page!.slug) ? (
+				<GamingEntertainmentPage page={page!} />
+			) : isManufacturingPage(page!.slug) ? (
+				<ManufacturingPage page={page!} />
 			) : (
 				<ServicePage page={page!} />
 			)}

@@ -291,6 +291,140 @@ export const industryPages: MarketingPage[] = [
 		},
 	},
 	{
+		slug: 'industries/gaming-entertainment',
+		kind: 'industry',
+		h1: 'AR VR Gaming Entertainment',
+		title: 'AR VR Gaming and Entertainment Solutions | EuphoriaXR',
+		description:
+			'EuphoriaXR builds AR VR gaming entertainment with VR games, AR gaming apps, AR filters, live stream models, and player experiences for studios and brands.',
+		summary:
+			'Experience gaming entertainment in a new way with EuphoriaXR AR/VR gaming solutions across platforms worldwide.',
+		navLabel: 'Gaming Entertainment',
+		eyebrow: 'Gaming / Entertainment / XR',
+		serviceType: 'AR VR Gaming Entertainment',
+		image: 'vr',
+		intro: [
+			'AR VR gaming entertainment combines augmented and virtual reality for interactive play, competition, socialization, and branded entertainment across headsets and mobile.',
+			'EuphoriaXR builds VR games, AR gaming apps, AR filters, and live stream gaming experiences for studios, brands, venues, and gaming communities.',
+		],
+		benefits: [
+			{ title: 'Deeper immersion', body: 'VR worlds and spatial play create memorable moments flat screens cannot match.' },
+			{ title: 'Real-world reach', body: 'AR gaming and filters meet audiences on phones where they already share and play.' },
+			{ title: 'Brand activations', body: 'Campaign-ready experiences drive participation, UGC, and measurable engagement.' },
+			{ title: 'Scalable models', body: 'Live stream gaming, monetization, and retention strategies built into the experience plan.' },
+		],
+		process: [
+			{ title: 'Define the concept', body: 'Clarify gameplay, audience, platforms, and entertainment outcomes.' },
+			{ title: 'Build infrastructure', body: 'Design scalable streaming, multiplayer, and deployment foundations.' },
+			{ title: 'Create revenue streams', body: 'Align premium sales, in-game items, sponsorships, and live events.' },
+			{ title: 'Grow audiences', body: 'Ship retention loops, social features, and launch support that keep players returning.' },
+		],
+		useCases: [
+			{ title: 'VR gaming', body: 'Immersive games for headsets, venues, and branded entertainment.' },
+			{ title: 'AR gaming & filters', body: 'Location play, mobile campaigns, and social lenses people share.' },
+			{ title: 'Live stream experiences', body: 'Interactive entertainment formats built for creators and audiences.' },
+		],
+		deliverables: [
+			{ title: 'Game experience', body: 'VR, AR, or filter-based entertainment build for your platforms.' },
+			{ title: '3D & interaction', body: 'Environments, characters, controls, and multiplayer systems.' },
+			{ title: 'Launch kit', body: 'QA, device notes, and go-live support for campaigns or releases.' },
+			{ title: 'Growth plan', body: 'Retention, monetization, and streaming guidance for ongoing play.' },
+		],
+		faqs: [
+			{
+				question: 'What is AR/VR entertainment?',
+				answer:
+					'AR/VR entertainment uses augmented and virtual reality to create interactive games, live experiences, and branded play beyond traditional screens.',
+			},
+			{
+				question: 'How is AR different from VR in gaming?',
+				answer:
+					'AR overlays digital play onto the real world through phones or glasses. VR places players inside a fully virtual environment with a headset.',
+			},
+			{
+				question: 'Which platforms do you build for?',
+				answer: 'We build for Oculus/Meta Quest, HTC Vive, mobile AR, and related headset or campaign platforms based on your audience.',
+			},
+			{
+				question: 'How much does custom AR VR game development cost?',
+				answer: 'Pricing depends on scope, platforms, multiplayer needs, art direction, and timeline.',
+			},
+		],
+		related: ['services/virtual-reality-development-company', 'services/branded-ar-filters', 'services/webar-development'],
+		keywords: {
+			primary: 'ar vr gaming entertainment',
+			secondary: ['vr gaming', 'ar gaming', 'ar filters', 'live stream gaming'],
+		},
+	},
+	{
+		slug: 'industries/manufacturing',
+		kind: 'industry',
+		h1: 'AR VR Manufacturing Solutions',
+		title: 'AR VR Manufacturing Solutions for Industry | EuphoriaXR',
+		description:
+			'EuphoriaXR builds custom AR VR manufacturing solutions with industrial VR training, AR maintenance guidance, digital twins, and interactive factory tools.',
+		summary:
+			'Prepare your workforce for complex tasks, simplify equipment maintenance, and visualize industrial operations with custom XR applications.',
+		navLabel: 'Manufacturing',
+		eyebrow: 'Manufacturing / Industrial / XR',
+		serviceType: 'AR VR Manufacturing',
+		image: 'city',
+		intro: [
+			'AR and VR in manufacturing support workforce training, equipment maintenance, assembly, quality inspection, and industrial visualization — including industrial VR training and AR maintenance at the point of work.',
+			'EuphoriaXR develops digital twin factory planning tools, virtual factory walkthrough experiences, and interactive industrial applications for manufacturers and their partners.',
+		],
+		benefits: [
+			{ title: 'Training efficiency', body: 'Compare instructor hours, learner time, and time to demonstrated competency across cohorts.' },
+			{ title: 'Procedural consistency', body: 'Measure first-pass task completion and errors against approved procedures.' },
+			{ title: 'Safety readiness', body: 'Practice hazard recognition before supervised work on the production floor.' },
+			{ title: 'Production availability', body: 'Rehearse changeovers without occupying live equipment or interrupting lines.' },
+		],
+		process: [
+			{ title: 'Discover', body: 'Define priority tasks, success metrics, and approved procedures.' },
+			{ title: 'Design', body: 'Map scenarios, select hardware, and review an interactive prototype.' },
+			{ title: 'Develop', body: 'Build optimized models, simulation logic, and agreed connections.' },
+			{ title: 'Validate', body: 'Check SME-approved accuracy, usability, and device performance.' },
+			{ title: 'Deploy', body: 'Launch a site pilot with documentation, support, and measured rollout.' },
+		],
+		useCases: [
+			{ title: 'Industrial VR training', body: 'Role-specific practice before supervised work on the floor.' },
+			{ title: 'AR maintenance', body: 'Approved service steps and 3D references at the point of work.' },
+			{ title: 'Digital twin', body: 'Factory layouts, equipment placement, and production flow planning with a factory walkthrough option.' },
+		],
+		deliverables: [
+			{ title: 'Industrial XR experience', body: 'Training, maintenance, twin, or walkthrough build for your workflow.' },
+			{ title: '3D equipment assets', body: 'Optimized models from approved CAD for simulation and guidance.' },
+			{ title: 'Assessment & reporting', body: 'Completion, errors, and refresher tracking for instructors.' },
+			{ title: 'Pilot handoff', body: 'Documentation, device notes, and rollout support.' },
+		],
+		faqs: [
+			{
+				question: 'How are AR and VR used in manufacturing?',
+				answer:
+					'AR provides digital guidance during physical tasks, while VR recreates equipment and procedures for practice across training, maintenance, assembly, and inspection.',
+			},
+			{
+				question: 'Can augmented reality assist with equipment maintenance?',
+				answer:
+					'Yes. AR can display approved service steps and component references on tablets or wearables without bypassing isolation or supervision requirements.',
+			},
+			{
+				question: 'How do industrial digital twins work?',
+				answer:
+					'An industrial digital twin links a digital representation to information about a physical asset or process. A static 3D model alone is not a digital twin.',
+			},
+			{
+				question: 'How much does a custom industrial AR/VR solution cost?',
+				answer: 'Pricing depends on 3D assets, scenario complexity, devices, integrations, and validation. Start with a defined pilot.',
+			},
+		],
+		related: ['services/virtual-reality-training', 'services/digital-twin-development', 'services/vr-simulators'],
+		keywords: {
+			primary: 'ar vr manufacturing',
+			secondary: ['industrial vr training', 'ar maintenance', 'digital twin', 'factory walkthrough'],
+		},
+	},
+	{
 		slug: 'ar-vr-development-solutions-for-government-agencies',
 		kind: 'industry',
 		h1: 'VR Military Training for Government Teams',

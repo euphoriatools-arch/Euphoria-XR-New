@@ -68,6 +68,8 @@ export const studioGroups: StudioGroup[] = [
 		links: [
 			{ href: '/industries/fashion-retail/', label: 'Fashion Retail' },
 			{ href: '/industries/media-marketing/', label: 'Media & Marketing' },
+			{ href: '/industries/gaming-entertainment/', label: 'Gaming Entertainment' },
+			{ href: '/industries/manufacturing/', label: 'Manufacturing' },
 			{ href: '/ar-vr-development-solutions-for-creative-agencies/', label: 'Immersive agency solutions' },
 		],
 	},

@@ -37,6 +37,10 @@ export default defineConfig({
 		'/ar-vr-training-education/': '/industries/training-education/',
 		'/ar-vr-medical-healthcare': '/industries/healthcare/',
 		'/ar-vr-medical-healthcare/': '/industries/healthcare/',
+		'/ar-vr-gaming-entertainment': '/industries/gaming-entertainment/',
+		'/ar-vr-gaming-entertainment/': '/industries/gaming-entertainment/',
+		'/ar-vr-manufacturing': '/industries/manufacturing/',
+		'/ar-vr-manufacturing/': '/industries/manufacturing/',
 	},
 	integrations: [
 		mdx(),
