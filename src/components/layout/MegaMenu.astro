@@ -13,7 +13,6 @@ interface Props {
 
 const { id, labelId, groups, columns, pathname } = Astro.props;
 const feature = navigation.feature;
-const hideColumnLabels = groups.length > 1 && groups.every((group) => group.title === groups[0]?.title);
 ---
 
 <div
@@ -27,7 +26,7 @@ const hideColumnLabels = groups.length > 1 && groups.every((group) => group.titl
 			{
 				groups.map((group) => (
 					<div class="mega-col">
-						{!hideColumnLabels && <p class="mega-label">{group.title}</p>}
+						<p class="mega-label">{group.title}</p>
 						<ul>
 							{group.links.map((link) => (
 								<li>

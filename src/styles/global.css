@@ -311,15 +311,16 @@ button, input, select, textarea { font: inherit; color: inherit; }
 
 .mega-panel {
 	position: fixed;
-	top: var(--header);
-	left: 0;
-	right: 0;
+	top: calc(var(--header) + 8px);
+	left: clamp(12px, 2vw, 24px);
+	right: clamp(12px, 2vw, 24px);
 	padding: 28px clamp(22px, 5.4vw, 82px) 32px;
 	background: #000;
 	color: #fff;
-	border-top: 1px solid rgba(255, 255, 255, 0.08);
+	border: 1px solid rgba(255, 255, 255, 0.08);
+	border-radius: 20px;
 	box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
-	max-height: calc(100vh - var(--header));
+	max-height: calc(100vh - var(--header) - 24px);
 	overflow: auto;
 }
 
@@ -330,13 +331,8 @@ button, input, select, textarea { font: inherit; color: inherit; }
 	padding: 12px;
 	background: #000;
 	border: 1px solid rgba(255, 255, 255, 0.12);
+	border-radius: 16px;
 	box-shadow: 0 16px 32px rgba(0, 0, 0, 0.24);
-}
-
-.menu-pop-industries {
-	min-width: min(420px, calc(100vw - 48px));
-	max-height: min(70vh, 520px);
-	overflow: auto;
 }
 
 .mega-panel.is-open, .menu-pop.is-open {
@@ -359,15 +355,25 @@ button, input, select, textarea { font: inherit; color: inherit; }
 	gap: 28px 22px;
 }
 
-/* Headset Platforms group wraps to the next row under Services */
-.mega-columns .mega-col:nth-child(5) {
+/* Headset Platforms group wraps to the next row — Services mega menu only */
+#menu-services .mega-columns .mega-col:nth-child(5) {
 	grid-column: 1 / -1;
 }
 
-.mega-columns .mega-col:nth-child(5) ul {
+#menu-services .mega-columns .mega-col:nth-child(5) ul {
 	display: grid;
 	grid-template-columns: repeat(3, minmax(0, 1fr));
 	gap: 8px 22px;
+}
+
+/* Industries: keep every industry link visible in a full 3×3 mega grid */
+#menu-industries .mega-columns {
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	align-content: start;
+}
+
+#menu-industries .mega-col {
+	min-height: 0;
 }
 
 .mega-col, .menu-pop li, .drawer-group {

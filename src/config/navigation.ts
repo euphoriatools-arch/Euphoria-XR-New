@@ -61,32 +61,16 @@ const serviceGroupDefs: GroupDef[] = [
 	},
 ];
 
-/** Flat columns under the Industries tab (separate from Services). */
 const industryGroupDefs: GroupDef[] = [
-	{
-		title: 'Industries',
-		slugs: [
-			'industries/training-education',
-			'industries/healthcare',
-			'industries/media-marketing',
-		],
-	},
-	{
-		title: 'Industries',
-		slugs: [
-			'industries/fashion-retail',
-			'industries/gaming-entertainment',
-			'industries/manufacturing',
-		],
-	},
-	{
-		title: 'Industries',
-		slugs: [
-			'industries/museums',
-			'ar-vr-development-solutions-for-government-agencies',
-			'ar-vr-development-solutions-for-creative-agencies',
-		],
-	},
+	{ title: 'Education and Training', slugs: ['industries/training-education'] },
+	{ title: 'Healthcare', slugs: ['industries/healthcare'] },
+	{ title: 'Media and Marketing', slugs: ['industries/media-marketing'] },
+	{ title: 'Retail and Fashion', slugs: ['industries/fashion-retail'] },
+	{ title: 'Gaming and Entertainment', slugs: ['industries/gaming-entertainment'] },
+	{ title: 'Manufacturing', slugs: ['industries/manufacturing'] },
+	{ title: 'Government', slugs: ['ar-vr-development-solutions-for-government-agencies'] },
+	{ title: 'Creative Agencies', slugs: ['ar-vr-development-solutions-for-creative-agencies'] },
+	{ title: 'Museums & Culture', slugs: ['industries/museums'] },
 ];
 
 function linkFor(slug: string, pages: MarketingPage[]): NavLink {
