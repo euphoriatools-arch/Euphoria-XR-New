@@ -1,0 +1,544 @@
+---
+import Breadcrumbs from '../ui/Breadcrumbs.astro';
+import ServiceTalkSection from './ServiceTalkSection.astro';
+import { tourismHospitalityPage } from '../../data/tourismHospitalityPage';
+import type { MarketingPage } from '../../data/types';
+import '../../styles/service.css';
+
+interface Props {
+	page: MarketingPage;
+}
+
+const { page } = Astro.props;
+const m = tourismHospitalityPage;
+const crumbs = [
+	{ name: 'Home', href: '/' },
+	{ name: page.navLabel, href: `/${page.slug}/` },
+];
+---
+
+<div class="svc mm-page fr-page mfg-page th-page">
+	<div class="svc-crumbs">
+		<Breadcrumbs items={crumbs} />
+	</div>
+
+	<section class="mm-hero" aria-labelledby="svc-title">
+		<img class="mm-hero-bg" src={m.heroImage} alt="" width="1400" height="800" loading="eager" fetchpriority="high" decoding="async" aria-hidden="true" />
+		<div class="mm-hero-shade" aria-hidden="true"></div>
+		<div class="mm-hero-inner">
+			<h1 id="svc-title">{m.heroTitle}</h1>
+			<p>{m.summary}</p>
+			<a class="mm-btn" href={m.heroCta.href}>{m.heroCta.label}</a>
+		</div>
+	</section>
+
+	<section class="th-cap-strip" aria-label="Tourism capabilities">
+		<div class="mm-wrap th-cap-strip-inner">
+			<div class="th-cap-intro">
+				<p class="th-cap-heading">{m.capabilityStrip.heading}</p>
+				<p class="th-cap-body">{m.capabilityStrip.body}</p>
+			</div>
+			<ul class="th-cap-list">
+				{
+					m.capabilityStrip.items.map((item) => (
+						<li>
+							<span class="th-cap-icon" aria-hidden="true">
+								<img src={item.icon} alt="" width="28" height="28" loading="lazy" decoding="async" />
+							</span>
+							<span class="th-cap-label">{item.title}</span>
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+
+	<section class="th-industry" aria-labelledby="th-why-title">
+		<div class="mm-wrap">
+			<div class="th-industry-panel">
+				<header class="th-industry-head">
+					<p class="svc-use-label">
+						<span class="svc-use-arrow" aria-hidden="true">→</span>
+						{m.why.eyebrow}
+					</p>
+					<h2 id="th-why-title" class="svc-section-title">{m.why.title}</h2>
+					<p class="svc-lead">{m.why.lead}</p>
+				</header>
+				<ul class="th-industry-grid">
+					{
+						m.why.cards.map((card) => (
+							<li>
+								<article class="th-industry-card">
+									<img class="th-industry-media" src={card.image} alt={card.imageAlt} width="1920" height="1080" loading="lazy" decoding="async" />
+									<div class="th-industry-body">
+										<span class="th-industry-icon" aria-hidden="true">
+											<img src={card.icon} alt="" width="28" height="28" loading="lazy" decoding="async" />
+										</span>
+										<h3>{card.title}</h3>
+										<p>{card.body}</p>
+									</div>
+								</article>
+							</li>
+						))
+					}
+				</ul>
+			</div>
+		</div>
+	</section>
+
+	<section class="mfg-challenges" aria-labelledby="th-challenges-title">
+		<div class="mm-wrap">
+			<header class="mfg-section-head mfg-section-head-dark">
+				<p class="svc-use-label">
+					<span class="svc-use-arrow" aria-hidden="true">→</span>
+					{m.challenges.eyebrow}
+				</p>
+				<h2 id="th-challenges-title" class="svc-section-title">{m.challenges.title}</h2>
+				<p class="svc-lead">{m.challenges.lead}</p>
+			</header>
+			<ul class="mfg-challenges-grid">
+				{
+					m.challenges.items.map((item) => (
+						<li>
+							<article class="mfg-challenge-card">
+								<span class="mfg-challenge-icon" aria-hidden="true">
+									<img src={item.icon} alt="" width="28" height="28" loading="lazy" decoding="async" />
+								</span>
+								<h3>{item.title}</h3>
+								<p>{item.body}</p>
+							</article>
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+
+	<section class="mm-solutions fr-solutions" aria-labelledby="th-sol-title">
+		<div class="mm-wrap">
+			<header class="fr-sol-head">
+				<p class="svc-use-label">
+					<span class="svc-use-arrow" aria-hidden="true">→</span>
+					{m.solutions.eyebrow}
+				</p>
+				<h2 id="th-sol-title">{m.solutions.title}</h2>
+				<p class="fr-sol-lead">{m.solutions.lead}</p>
+			</header>
+			<ul class="mm-sol-list">
+				{
+					m.solutions.items.map((item, index) => (
+						<li class:list={['mm-sol-item', index % 2 === 1 && 'mm-sol-flip']}>
+							<div class="mm-sol-copy">
+								<h3>
+									<span>{index + 1}.</span> {item.title}
+								</h3>
+								<p>{item.body}</p>
+							</div>
+							<img src={item.image} alt={item.title} width="1920" height="1080" loading="lazy" decoding="async" />
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+
+	<section class="mfg-tech" aria-labelledby="th-tech-title">
+		<div class="mm-wrap">
+			<header class="mfg-section-head mfg-section-head-light">
+				<p class="svc-use-label">
+					<span class="svc-use-arrow" aria-hidden="true">→</span>
+					{m.tech.eyebrow}
+				</p>
+				<h2 id="th-tech-title" class="svc-section-title">{m.tech.title}</h2>
+				<p class="svc-lead">{m.tech.lead}</p>
+			</header>
+			<ul class="mfg-tech-grid th-tech-grid">
+				{
+					m.tech.items.map((item) => (
+						<li>
+							<article class="mfg-tech-card th-tech-card">
+								<span class="th-tech-icon" aria-hidden="true">
+									<img src={item.icon} alt="" width="36" height="36" loading="lazy" decoding="async" />
+								</span>
+								<h3 class="mfg-tech-name">{item.title}</h3>
+								<p class="mfg-tech-body">{item.body}</p>
+							</article>
+						</li>
+					))
+				}
+			</ul>
+			<div class="th-tech-cta">
+				<img
+					class="th-tech-cta-media"
+					src={m.tech.cta.image}
+					alt={m.tech.cta.imageAlt}
+					width="1920"
+					height="1080"
+					loading="lazy"
+					decoding="async"
+				/>
+				<div class="th-tech-cta-copy">
+					<h3>{m.tech.cta.heading}</h3>
+					<p>{m.tech.cta.body}</p>
+					<a class="th-tech-cta-btn" href={m.tech.cta.href}>
+						{m.tech.cta.label} <span aria-hidden="true">↗</span>
+					</a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="mfg-sectors" aria-labelledby="th-sectors-title">
+		<div class="mm-wrap">
+			<header class="mfg-section-head mfg-section-head-dark">
+				<p class="svc-use-label">
+					<span class="svc-use-arrow" aria-hidden="true">→</span>
+					{m.sectors.eyebrow}
+				</p>
+				<h2 id="th-sectors-title" class="svc-section-title">{m.sectors.title}</h2>
+				<p class="svc-lead">{m.sectors.lead}</p>
+			</header>
+			<ul class="mfg-sectors-grid re-sectors-grid">
+				{
+					m.sectors.items.map((item) => (
+						<li>
+							<article class="mfg-sectors-card re-sectors-card">
+								<img class="re-sectors-media" src={item.image} alt="" width="960" height="540" loading="lazy" decoding="async" />
+								<div class="re-sectors-body">
+									<span class="mfg-sectors-icon" aria-hidden="true">
+										<img src={item.icon} alt="" width="28" height="28" loading="lazy" decoding="async" />
+									</span>
+									<h3>{item.title}</h3>
+									<p>{item.body}</p>
+								</div>
+							</article>
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+
+	<section class="th-journey" aria-labelledby="th-journey-title">
+		<div class="mm-wrap">
+			<div class="th-journey-panel">
+				<header class="mfg-section-head mfg-section-head-light">
+					<p class="svc-use-label">
+						<span class="svc-use-arrow" aria-hidden="true">→</span>
+						{m.journey.eyebrow}
+					</p>
+					<h2 id="th-journey-title" class="svc-section-title">{m.journey.title}</h2>
+				</header>
+				<ol class="th-journey-grid">
+					{
+						m.journey.steps.map((step) => (
+							<li>
+								<article class="th-journey-card">
+									<span class="th-journey-icon" aria-hidden="true">
+										<img src={step.icon} alt="" width="32" height="32" loading="lazy" decoding="async" />
+									</span>
+									<h3>
+										<span class="th-journey-n">{step.n}</span>
+										<span class="th-journey-sep" aria-hidden="true">
+											/
+										</span>
+										<span class="th-journey-label">{step.title}</span>
+									</h3>
+									<p>{step.body}</p>
+								</article>
+							</li>
+						))
+					}
+				</ol>
+			</div>
+		</div>
+	</section>
+
+	<section class="re-agencies th-agencies" aria-labelledby="th-agencies-title">
+		<div class="mm-wrap">
+			<header class="mfg-section-head mfg-section-head-dark">
+				<p class="svc-use-label">
+					<span class="svc-use-arrow" aria-hidden="true">→</span>
+					{m.agencies.eyebrow}
+				</p>
+				<h2 id="th-agencies-title" class="svc-section-title">{m.agencies.title}</h2>
+				<p class="svc-lead">{m.agencies.lead}</p>
+			</header>
+			<ul class="re-agencies-grid">
+				{
+					m.agencies.items.map((item) => (
+						<li>
+							<article class="re-agencies-card">
+								<span class="re-agencies-icon" aria-hidden="true">
+									<img src={item.icon} alt="" width="28" height="28" loading="lazy" decoding="async" />
+								</span>
+								<h3>{item.title}</h3>
+								<p>{item.body}</p>
+							</article>
+						</li>
+					))
+				}
+			</ul>
+			<nav class="th-agencies-links" aria-label="Agency solutions">
+				{
+					m.agencies.links.map((link, i) => (
+						<span class="th-agencies-link-item">
+							{i > 0 ? <span class="th-agencies-sep" aria-hidden="true">|</span> : null}
+							<a href={link.href}>
+								{link.label} <span aria-hidden="true">↗</span>
+							</a>
+						</span>
+					))
+				}
+			</nav>
+		</div>
+	</section>
+
+	<section class="mm-cases" aria-labelledby="th-cases-title">
+		<div class="mm-wrap">
+			<header class="mfg-section-head mfg-section-head-dark">
+				<p class="svc-use-label">
+					<span class="svc-use-arrow" aria-hidden="true">→</span>
+					{m.caseStudies.eyebrow}
+				</p>
+				<h2 id="th-cases-title" class="svc-section-title">{m.caseStudies.title}</h2>
+				<p class="svc-lead">{m.caseStudies.lead}</p>
+			</header>
+			<ul class="mm-cases-grid th-cases-grid">
+				{
+					m.caseStudies.items.map((item) => (
+						<li>
+							<article class="mm-case-card th-case-card">
+								<img class="th-case-media" src={item.image} alt={item.title} width="1920" height="1080" loading="lazy" decoding="async" />
+								<div class="mm-case-body th-case-body">
+									<span class="th-case-icon" aria-hidden="true">
+										<img src={item.icon} alt="" width="28" height="28" loading="lazy" decoding="async" />
+									</span>
+									<h3>{item.title}</h3>
+									<p>{item.body}</p>
+								</div>
+							</article>
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+
+	<section class="th-outcomes" aria-labelledby="th-benefits-title">
+		<div class="mm-wrap">
+			<div class="th-outcomes-panel">
+				<header class="mfg-section-head mfg-section-head-light">
+					<p class="svc-use-label">
+						<span class="svc-use-arrow" aria-hidden="true">→</span>
+						{m.benefits.eyebrow}
+					</p>
+					<h2 id="th-benefits-title" class="svc-section-title">{m.benefits.title}</h2>
+					<p class="svc-lead">{m.benefits.lead}</p>
+				</header>
+				<ul class="th-outcomes-grid">
+					{
+						m.benefits.items.map((item) => (
+							<li>
+								<article class="th-outcomes-card">
+									<span class="th-outcomes-icon" aria-hidden="true">
+										<img src={item.icon} alt="" width="28" height="28" loading="lazy" decoding="async" />
+									</span>
+									<h3>{item.title}</h3>
+									<p>{item.body}</p>
+								</article>
+							</li>
+						))
+					}
+				</ul>
+				<p class="th-outcomes-note">{m.benefits.note}</p>
+			</div>
+		</div>
+	</section>
+
+	<section class="re-process" aria-labelledby="th-process-title">
+		<div class="mm-wrap">
+			<div class="re-process-panel">
+				<header class="mfg-section-head mfg-section-head-light">
+					<p class="svc-use-label">
+						<span class="svc-use-arrow" aria-hidden="true">→</span>
+						{m.process.eyebrow}
+					</p>
+					<h2 id="th-process-title" class="svc-section-title">{m.process.title}</h2>
+				</header>
+				<ol class="re-process-grid">
+					{
+						m.process.steps.map((step) => (
+							<li>
+								<article class="re-process-card">
+									<span class="re-process-n" aria-hidden="true">
+										{step.n}
+									</span>
+									<h3>{step.title}</h3>
+									<p>{step.body}</p>
+									<span class="re-process-tag">{step.tag}</span>
+								</article>
+							</li>
+						))
+					}
+				</ol>
+			</div>
+		</div>
+	</section>
+
+	<section class="mfg-enterprise" aria-labelledby="th-enterprise-title">
+		<div class="mm-wrap">
+			<header class="mfg-section-head mfg-section-head-dark">
+				<p class="svc-use-label">
+					<span class="svc-use-arrow" aria-hidden="true">→</span>
+					{m.enterprise.eyebrow}
+				</p>
+				<h2 id="th-enterprise-title" class="svc-section-title">{m.enterprise.title}</h2>
+				<p class="svc-lead">{m.enterprise.lead}</p>
+			</header>
+
+			<ol class="mfg-enterprise-flow">
+				{
+					m.enterprise.flow.map((stage) => (
+						<li>
+							<article class="mfg-enterprise-stage">
+								<p class="mfg-enterprise-stage-n">{stage.n}</p>
+								<h3>{stage.title}</h3>
+								<ul>
+									{stage.items.map((item) => (
+										<li>{item}</li>
+									))}
+								</ul>
+							</article>
+						</li>
+					))
+				}
+			</ol>
+			<p class="mfg-enterprise-bar">{m.enterprise.integrations}</p>
+
+			<ul class="mfg-enterprise-pillars">
+				{
+					m.enterprise.pillars.map((pillar) => (
+						<li>
+							<article class="mfg-enterprise-pillar">
+								<span class="mfg-enterprise-pillar-rule" aria-hidden="true"></span>
+								<span class="mfg-enterprise-pillar-icon" aria-hidden="true">
+									<img src={pillar.icon} alt="" width="28" height="28" loading="lazy" decoding="async" />
+								</span>
+								<h3>{pillar.title}</h3>
+								<p>{pillar.body}</p>
+							</article>
+						</li>
+					))
+				}
+			</ul>
+			<p class="mfg-enterprise-note">{m.enterprise.note}</p>
+		</div>
+	</section>
+
+	<section class="mfg-planning" aria-labelledby="th-planning-title">
+		<div class="mm-wrap">
+			<header class="mfg-section-head mfg-section-head-light">
+				<p class="svc-use-label">
+					<span class="svc-use-arrow" aria-hidden="true">→</span>
+					{m.planning.eyebrow}
+				</p>
+				<h2 id="th-planning-title" class="svc-section-title">{m.planning.title}</h2>
+				<p class="svc-lead">{m.planning.lead}</p>
+			</header>
+			<ul class="mfg-planning-grid">
+				{
+					m.planning.items.map((item) => (
+						<li>
+							<article class="mfg-planning-card th-planning-card">
+								<span class="th-planning-icon" aria-hidden="true">
+									<img src={item.icon} alt="" width="28" height="28" loading="lazy" decoding="async" />
+								</span>
+								<h3>{item.title}</h3>
+								<p>{item.body}</p>
+							</article>
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+
+	<section class="th-why" aria-labelledby="th-why-choose-title">
+		<div class="mm-wrap">
+			<header class="mfg-section-head mfg-section-head-dark th-why-head">
+				<p class="svc-use-label">
+					<span class="svc-use-arrow" aria-hidden="true">→</span>
+					{m.whyChoose.eyebrow}
+				</p>
+				<h2 id="th-why-choose-title" class="svc-section-title">{m.whyChoose.title}</h2>
+			</header>
+			<div class="th-why-grid">
+				<ul class="th-why-list">
+					{
+						m.whyChoose.items.map((item) => (
+							<li>
+								<article class="th-why-item">
+									<span class="th-why-icon" aria-hidden="true">
+										<img src={item.icon} alt="" width="36" height="36" loading="lazy" decoding="async" />
+									</span>
+									<div>
+										<h3>{item.title}</h3>
+										<p>{item.body}</p>
+									</div>
+								</article>
+							</li>
+						))
+					}
+				</ul>
+				<figure class="th-why-media">
+					<img src={m.whyChoose.image} alt={m.whyChoose.imageAlt} width="1920" height="1080" loading="lazy" decoding="async" />
+				</figure>
+			</div>
+		</div>
+	</section>
+
+	<section class="svc-band svc-faq-band" aria-labelledby="th-faq-title">
+		<div class="svc-wrap">
+			<p class="svc-use-label">
+				<span class="svc-use-arrow" aria-hidden="true">→</span>
+				FAQ
+			</p>
+			<h2 id="th-faq-title" class="svc-giant svc-giant-dark">Frequently Asked Questions</h2>
+			<p class="svc-faq-lead">{m.faqLead}</p>
+			<div class="svc-faq">
+				{
+					m.faqs.map((faq) => (
+						<details>
+							<summary>
+								<span>{faq.question}</span>
+								<span class="svc-faq-toggle" aria-hidden="true"></span>
+							</summary>
+							<p>{faq.answer}</p>
+						</details>
+					))
+				}
+			</div>
+		</div>
+	</section>
+
+	<section class="mm-banner" aria-labelledby="th-bottom-cta">
+		<div class="mm-wrap">
+			<div class="mm-banner-card">
+				<div class="mm-banner-copy">
+					<h2 id="th-bottom-cta">{m.bottomCta.heading}</h2>
+					<p>{m.bottomCta.body}</p>
+					<a class="mm-btn" href={m.bottomCta.cta.href}>{m.bottomCta.cta.label}</a>
+				</div>
+				<img src={m.bottomCta.image} alt={m.bottomCta.imageAlt} width="1024" height="576" loading="lazy" decoding="async" />
+			</div>
+		</div>
+	</section>
+
+	<ServiceTalkSection
+		titleId="th-talk-title"
+		title={m.talk.title}
+		subRest={m.talk.subRest}
+		perks={page.benefits}
+	/>
+</div>

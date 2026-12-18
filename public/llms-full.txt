@@ -1020,6 +1020,54 @@ An industrial digital twin links a digital representation to information about a
 
 Pricing depends on 3D assets, scenario complexity, devices, integrations, and validation. Start with a defined pilot.
 
+## Custom AR VR Solutions for Real Estate
+
+URL: https://euphoriaxr.com/industries/real-estate/
+
+AR and VR in real estate support property marketing, remote viewing, interactive presentations, and off-plan sales — including VR property tours and pre-construction visualization.
+
+EuphoriaXR develops WebAR for real estate, interactive 3D floor plans, and immersive gallery experiences for developers, agencies, and sales teams.
+
+### How are AR and VR used in real estate?
+
+AR overlays digital property models or furniture on real environments. VR lets users explore simulated or captured spaces for marketing, remote viewing, and off-plan sales.
+
+### Can VR showcase a property before construction begins?
+
+Yes. Approved drawings, CAD or BIM, and finish schedules can support an interactive proposed property when illustrative elements are clearly labeled.
+
+### Do buyers need a VR headset?
+
+Not necessarily. Many tours and interactive 3D experiences run in browsers. Headset and mobile AR modes need compatible devices and a fallback option.
+
+### How much does custom real estate AR/VR development cost?
+
+Pricing depends on property size, asset readiness, interaction depth, devices, and integrations. Start with a defined pilot and request a scoped estimate.
+
+## Custom AR VR Solutions for Tourism and Hospitality
+
+URL: https://euphoriaxr.com/industries/tourism-hospitality/
+
+AR and VR in tourism and hospitality support destination marketing, virtual hotel tours, augmented reality tourist guides, and immersive tourism experiences for travelers and guest-facing teams.
+
+EuphoriaXR develops WebAR for tourism, hospitality VR training, interactive destination previews, and visitor-center experiences for tourism boards, hotel groups, and agencies.
+
+### How are AR and VR used in tourism and hospitality?
+
+AR adds digital information to physical locations. VR provides remote exploration and training. Tourism boards and hotels use both for destination promotion, accommodation previews, visitor interpretation, and staff learning.
+
+### Do travelers need a VR headset?
+
+Not always. Many panoramic tours and WebAR experiences work on phones or browsers. Headsets are optional for more immersive formats when the audience and venue support them.
+
+### How much does custom tourism AR/VR development cost?
+
+Cost depends on locations, capture and licensing, interaction depth, devices, and integrations. Start with a defined pilot and request a scoped estimate.
+
+### Can experiences integrate with hotel booking systems?
+
+Yes for links and referral tracking. Deeper API integration depends on provider approval, authentication, and privacy requirements assessed during discovery.
+
 ## VR Military Training for Government Teams
 
 URL: https://euphoriaxr.com/ar-vr-development-solutions-for-government-agencies/

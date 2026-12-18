@@ -37,6 +37,8 @@
 - [Fashion Retail](https://euphoriaxr.com/industries/fashion-retail/): Virtual try-ons, interactive product visualization, and virtual showrooms that turn browsing into buying — so shoppers decide faster with fewer returns.
 - [Gaming Entertainment](https://euphoriaxr.com/industries/gaming-entertainment/): Experience gaming entertainment in a new way with EuphoriaXR AR/VR gaming solutions across platforms worldwide.
 - [Manufacturing](https://euphoriaxr.com/industries/manufacturing/): Prepare your workforce for complex tasks, simplify equipment maintenance, and visualize industrial operations with custom XR applications.
+- [Real Estate](https://euphoriaxr.com/industries/real-estate/): Virtual property tours, pre-construction visualization, interactive 3D floor plans, and immersive sales experiences for developers and agencies.
+- [Tourism & Hospitality](https://euphoriaxr.com/industries/tourism-hospitality/): Virtual destination tours, hotel previews, AR tourist guides, and hospitality training for tourism boards, hotels, and agencies.
 - [VR military training](https://euphoriaxr.com/ar-vr-development-solutions-for-government-agencies/): Scored rehearsals for procedures, equipment, and team communication.
 - [Immersive agency partnerships](https://euphoriaxr.com/ar-vr-development-solutions-for-creative-agencies/): The build partner creative agencies use for AR, VR, and WebAR.
 - [Museums](https://euphoriaxr.com/industries/museums/): Interactive museum experiences that make history, art, and culture feel present.

@@ -16,6 +16,14 @@ import TrainingEducationPage from '../components/service/TrainingEducationPage.a
 import HealthcarePage from '../components/service/HealthcarePage.astro';
 import GamingEntertainmentPage from '../components/service/GamingEntertainmentPage.astro';
 import ManufacturingPage from '../components/service/ManufacturingPage.astro';
+import RealEstatePage from '../components/service/RealEstatePage.astro';
+import TourismHospitalityPage from '../components/service/TourismHospitalityPage.astro';
+import EventsExhibitionsPage from '../components/service/EventsExhibitionsPage.astro';
+import AutomotivePage from '../components/service/AutomotivePage.astro';
+import AviationAerospacePage from '../components/service/AviationAerospacePage.astro';
+import SportsPage from '../components/service/SportsPage.astro';
+import LogisticsPage from '../components/service/LogisticsPage.astro';
+import EnergyPage from '../components/service/EnergyPage.astro';
 import BlogArticle from '../components/blog/BlogArticle.astro';
 import { marketingPages } from '../data/pages';
 import { isVisionProPage } from '../data/visionProPage';
@@ -33,6 +41,14 @@ import { isTrainingEducationPage } from '../data/trainingEducationPage';
 import { isHealthcarePage } from '../data/healthcarePage';
 import { isGamingEntertainmentPage } from '../data/gamingEntertainmentPage';
 import { isManufacturingPage } from '../data/manufacturingPage';
+import { isRealEstatePage } from '../data/realEstatePage';
+import { isTourismHospitalityPage } from '../data/tourismHospitalityPage';
+import { isEventsExhibitionsPage } from '../data/eventsExhibitionsPage';
+import { isAutomotivePage } from '../data/automotivePage';
+import { isAviationAerospacePage } from '../data/aviationAerospacePage';
+import { isSportsPage } from '../data/sportsPage';
+import { isLogisticsPage } from '../data/logisticsPage';
+import { isEnergyPage } from '../data/energyPage';
 import { loadPosts } from '../lib/blog';
 import { absoluteUrl } from '../lib/urls';
 import { blogPostingSchema, breadcrumbSchema, serviceSchema } from '../lib/schema';
@@ -144,6 +160,22 @@ const crumbs = post
 				<GamingEntertainmentPage page={page!} />
 			) : isManufacturingPage(page!.slug) ? (
 				<ManufacturingPage page={page!} />
+			) : isRealEstatePage(page!.slug) ? (
+				<RealEstatePage page={page!} />
+			) : isTourismHospitalityPage(page!.slug) ? (
+				<TourismHospitalityPage page={page!} />
+			) : isEventsExhibitionsPage(page!.slug) ? (
+				<EventsExhibitionsPage page={page!} />
+			) : isAutomotivePage(page!.slug) ? (
+				<AutomotivePage page={page!} />
+			) : isAviationAerospacePage(page!.slug) ? (
+				<AviationAerospacePage page={page!} />
+			) : isSportsPage(page!.slug) ? (
+				<SportsPage page={page!} />
+			) : isLogisticsPage(page!.slug) ? (
+				<LogisticsPage page={page!} />
+			) : isEnergyPage(page!.slug) ? (
+				<EnergyPage page={page!} />
 			) : (
 				<ServicePage page={page!} />
 			)}

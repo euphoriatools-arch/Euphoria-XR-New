@@ -518,6 +518,22 @@ function pick(slug: string, page: MarketingPage): Omit<UseCaseSection, 'label'> 
 		};
 	}
 
+	if (slug === 'industries/real-estate') {
+		return {
+			headline: 'Real estate XR starts with one property journey — tours, off-plan visualization, or a campaign touchpoint you can measure.',
+			lead: 'EuphoriaXR builds VR property tours, pre-construction visualization, WebAR listings, and interactive floor plans for developers and agencies.',
+			items: marketingItems,
+		};
+	}
+
+	if (slug === 'industries/tourism-hospitality') {
+		return {
+			headline: 'Tourism XR starts with one traveler moment — destination discovery, hotel preview, or an on-site guide you can measure.',
+			lead: 'EuphoriaXR builds VR destination tours, virtual hotel tours, AR tourist guides, and hospitality training for boards, hotels, and agencies.',
+			items: marketingItems,
+		};
+	}
+
 	if (slug.includes('government')) {
 		return {
 			headline: 'Government and defense teams need scored practice for procedures that are rare, costly, or high-stakes.',
